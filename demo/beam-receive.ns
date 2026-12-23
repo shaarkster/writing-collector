@@ -1,0 +1,17 @@
+// The Newton that demo/beam-send.ns beams to: receives the item and puts it away.
+HostInclude("common.ns");
+bmSym := '|HWCollect:cmrichmond|;
+bmIn := GetUnionSoup("InBox");
+SetUserConfig('zapCommToolId, "slir");
+call waitFor with ("beam: the application", func() GetRoot().(bmSym) and GetRoot().|beam:Newton|, func() begin
+	TransportNotify('|beam:Newton|, 'ReceiveRequest, [{cause: 'user}]);
+	Print("beam-receive: listening");
+	call waitFor with ("beam: the item in the In Box", func() bmIn:Query(nil):Entry(), func() begin
+		local app := GetRoot().(bmSym);
+		app:PutAwayScript(bmIn:Query(nil):Entry());
+		local c := app:Counts();
+		Print("beam: put away " & c.all & (if c.all = 10 then ": ok" else ": FAILED"));
+		Print("beam-receive: done");
+		HostQuit();
+	end, 100);
+end, 30);

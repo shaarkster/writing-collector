@@ -301,6 +301,16 @@ hcBase := {_proto: @protoApp, appSymbol: '|HWCollect:cmrichmond|, title: "Handwr
              & (if notes = 1 then " note" else " notes") & " in the Notepad.");
     end,
 
+  // a beam or a mail is done (hcFormat's SetupItem asks for this): once it has
+  // gone, its samples are marked sent.  completionScript cleared, the Newton
+  // then reports an error and logs the item as it does any other's
+  ItemCompletionScript: func(item)
+    begin
+      if item.state = 'sent and not item.error and item.body then routeFormat:MarkSent(item.body.aliases);
+      item.completionScript := nil;
+      nil;
+    end,
+
   // Put Away from the In Box (a beamed item): each sample not here already
   // (the same writer, number and time) added to the soup
   PutAwayScript: func(item)
@@ -949,6 +959,13 @@ hcTopNext := {_proto: hcNext, preallocatedContext: nil,
 // and turned into a string once, which a MessagePad's heap takes easily.
 hcFormat := {_proto: @protoFrameFormat, symbol: '|samplesFormat:HWCollect:cmrichmond|,
   title: "Handwriting samples", dataTypes: [|Array|: 'frame, 'text],
+
+  // the application is told when the item has gone (ItemCompletionScript)
+  SetupItem: func(item, targetInfo)
+    begin
+      inherited:SetupItem(item, targetInfo);
+      item.completionScript := true;
+    end,
 
   // the transport asks for the text as it sends: the samples are marked sent
   TextScript: func(item, target)

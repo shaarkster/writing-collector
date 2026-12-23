@@ -97,7 +97,7 @@ Tap the **envelope** button at the bottom right.
 |---|---|
 | **Copy to Notepad** | Puts all the samples you haven't sent into notes, up to ten in each |
 | **Mail** | Puts up to ten samples in an email. Your Newton must be set up for email. Repeat it until all are sent |
-| **Beam item** | Sends up to ten samples to another Newton that has the Writing Collector. They arrive in its In Box; tap **Put Away** there |
+| **Beam item** | Sends up to ten samples to another Newton that has the Writing Collector. They arrive in its In Box; tap **Put Away** there. Repeat it until all are sent |
 
 If you aren't sure, use **Copy to Notepad**. The app tells you how many samples it copied.
 

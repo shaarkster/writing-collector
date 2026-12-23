@@ -93,7 +93,7 @@ both):
 | `startTime`, `endTime` | the ink's, in ticks (sixtieths of a second); `made`, the entry's, in minutes (`Time()`) |
 | `writer` | a random twelve-digit number made once per device, to tell one writer's samples from another's - not who they are |
 | `n` | the sample's number for this writer (0, 1, ...; samples kept before it was added have none: `made` stands in) |
-| `sent` | when it was mailed (the mail format's `TextScript`), so the next mail takes the ones not yet sent |
+| `sent` | when it was mailed (the mail format's `TextScript`), beamed (`ItemCompletionScript`, once the beam has gone) or copied to the Notepad, so the next time takes the ones not yet sent |
 | `received` | on a Newton the samples were beamed to: when it put them away |
 | `hand`, `style`, `input` | the three choices as they were when the sample was kept (`style` is not in the settings entry: it is the session's) |
 | `licence` | `"CC BY 4.0"` - kept with every sample, so that samples under another licence later stay told apart |
@@ -223,7 +223,9 @@ built before then still breaks them.
   give it to `fromlog.py`; a quoted reply's `> ` is let be.
 - **Beam** (the same button): the target as a frame, to another Newton with
   the Writing Collector, whose `PutAwayScript` adds each sample it does not
-  have yet (the In Box's Put Away) - a MessagePad's samples gathered on the
+  have yet (the In Box's Put Away), ten at a time; the format's `SetupItem`
+  asks for `ItemCompletionScript`, which marks them sent once the beam has
+  gone and leaves a failed one's as they were - a MessagePad's samples gathered on the
   one that sends the mail or docks.
 - **Our own devices:** newton-re's `tools/dock/dock.py --soup
   HWCollect:cmrichmond -o samples.nsof --connect HOST:PORT` (or `--spawn` a newton) docks as the
@@ -288,6 +290,7 @@ three pages are made visible and two hidden.
   chosen, words written at a real pen's pace, Next, Mail, Beam and Copy to
   Notepad, the choices changed, the application opened again. `demo_check.py`
   reads the mail's and the note's text back and finds the sample the log has.
+  `demo/beam-send.ns` beams samples to a second Newton (`demo/beam-receive.ns`).
   `demo/hwcollect-dock.ns` then has the soup copied off, and `fromlog.py` reads it.
   `demo/sizes.ns`, at each of four screen sizes (240x320, 320x480, 480x320,
   438x584), reads every page to its end with the arrows and checks that no text

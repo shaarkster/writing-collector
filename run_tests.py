@@ -7,6 +7,7 @@ Purpose
     With --newton-re, a built checkout of the newton-re project, the app is
     used in a Newton as well, without a window: demo/hwcollect.ns uses it as
     a writer does and demo_check.py compares what comes out; then
+    demo/beam-send.ns beams samples to a second Newton (demo/beam-receive.ns);
     demo/hwcollect-dock.ns has the soup copied off, which fromlog.py reads.
 Output
     A line a step; the whole output of a step that fails; status 0 if all passed.
@@ -60,7 +61,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         for name in HELPERS:
             shutil.copy(os.path.join(root, "src", "host", "demo", name), tmp)
-        for name in ("hwcollect.ns", "hwcollect-dock.ns", "sizes.ns"):
+        for name in ("hwcollect.ns", "hwcollect-dock.ns", "sizes.ns", "beam-send.ns", "beam-receive.ns"):
             shutil.copy(os.path.join(HERE, "demo", name), tmp)
         pkg, store, soup = (os.path.join(tmp, n) for n in ("HWCollect.pkg", "hwcollect.store", "soup.nsof"))
         step("the package built for it", [py, "build.py", "-o", pkg], env, 60)
@@ -78,6 +79,12 @@ def main():
                  env, 90, (r"sizes: done, 0 failed", r"about read to its end: ok"), "FAILED|waited in vain")
         with concurrent.futures.ThreadPoolExecutor(4) as pool:
             list(pool.map(pages, SIZES))
+        step("samples beamed to another Newton",
+             [py, os.path.join(root, "tools", "host", "twonewtons.py"), newton, "--seconds", "100",
+              "--first", os.path.join(tmp, "beam-receive.ns"), "--second", os.path.join(tmp, "beam-send.ns"),
+              "--newton-arg=--package", "--newton-arg=" + pkg,
+              "--expect-first", "beam-receive: done", "--expect-second", "beam-send: done"],
+             env, 120, (r"both ended as expected",), "FAILED|waited in vain")
         step("the soup copied off", [py, os.path.join(root, "tools", "dock", "dock.py"), "--soup", "HWCollect:cmrichmond",
                                      "-o", soup, "--spawn", newton, "--serial-port", "0", "--store", store,
                                      "--headless", "120", "--script", os.path.join(tmp, "hwcollect-dock.ns")],

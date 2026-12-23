@@ -1,0 +1,43 @@
+// Twelve samples beamed to another Newton with the Writing Collector
+// (run_tests.py, with demo/beam-receive.ns on the other): the first ten are
+// marked sent once they have gone, not before, and the next beam has the
+// other two.  A beam that fails marks nothing.
+HostInclude("common.ns");
+bmSym := '|HWCollect:cmrichmond|;
+bmCheck := func(what, ok) Print("beam: " & what & (if ok then ": ok" else ": FAILED"));
+bmOut := GetUnionSoup("OutBox");
+SetUserConfig('zapCommToolId, "slir");		// (Sharp IR: no probe first)
+call waitFor with ("beam: the application", func() GetRoot().(bmSym) and GetRoot().|beam:Newton|, func() begin
+	local app := GetRoot().(bmSym);
+	app:Open();
+	local s := MakeBinary(8, 'stroke);
+	StuffWord(s, 0, 80); StuffWord(s, 2, 80); StuffWord(s, 4, 160); StuffWord(s, 6, 240);
+	for i := 0 to 11 do
+		app.soup:AddToDefaultStoreXmit({kind: 'sample, version: 2, prompt: "Hello.", strokes: [s], strokeTimes: [[0, 9]],
+			startTime: 1, endTime: 10, made: Time(), writer: "123456123456", hand: "right", style: "print", input: "pen",
+			licence: "CC BY 4.0", device: app:Device(), n: i}, bmSym);
+	// (as the routing slip makes and sends an item)
+	local info := app:GetTargetInfo('routing);
+	local item := {appSymbol: bmSym, title: info.target.title};
+	app.routeFormat:SetupItem(item, info);
+	call bmCheck with ("ten in the item", Length(item.body.samples) = 10);
+	app:ItemCompletionScript({state: 'ready, error: -1, body: item.body, completionScript: true});
+	call bmCheck with ("a failed beam marks none", app:Counts().sent = 0);
+	Send('beam, item);
+	call waitFor with ("beam: the Out Box", func() bmOut:Query(nil):Entry(), func() begin
+		local app := GetRoot().(bmSym);
+		call bmCheck with ("none marked while it waits", app:Counts().sent = 0);
+		app:Close();		// (it may be sent when the application is closed)
+		TransportNotify('|beam:Newton|, 'SendRequest, [{cause: 'user, item: bmOut:Query(nil):Entry()}]);
+		call waitFor with ("beam: gone", func() bmOut:Query(nil):Entry() = nil, func() begin
+			local app := GetRoot().(bmSym);
+			app:Open();
+			local c := app:Counts();
+			call bmCheck with ("ten marked sent, " & c.sent & " of " & c.all, c.sent = 10 and c.all = 12);
+			local rest := app:GetTargetInfo('routing).target.samples;
+			call bmCheck with ("the next beam has the other two", Length(rest) = 2 and rest[0].n = 10 and rest[1].n = 11);
+			Print("beam-send: done");
+			HostQuit();
+		end, 60);
+	end, 20);
+end, 30);
