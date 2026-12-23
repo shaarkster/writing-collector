@@ -29,6 +29,15 @@ hcSamples := func() begin
 	n
 end;
 
+// a slip's button pressed: its own script sent to it, as a tap does, so that
+// self is the button (the slip's method sent straight to the slip hid a slip
+// that did not close, until it was tried in Einstein)
+hcPress := func(slip, label) begin
+	local b := call viewLabelled with (slip, label);
+	if b then b:buttonClickScript()
+	else call wtCheck with ("hwcollect: the " & label & " button", nil, "(not found)");
+end;
+
 // the samples kept while the delete steps run
 hcKept := nil;
 
@@ -260,7 +269,7 @@ wtSteps := [
 		call wtCheck with ("hwcollect: twelve figures at most", StrEqual(slip.firstLine.entryLine.text, "1234 5678 9012"), slip.firstLine.entryLine.text);
 		SetValue(slip.firstLine.entryLine, 'text, "1234 5678 9012");
 		SetValue(slip.secondLine.entryLine, 'text, "1234 5678 9013");
-		slip:UseIt();
+		call hcPress with (slip, "Use it");
 		call wtCheck with ("hwcollect: two different numbers refused", slip.viewCObject and StrPos(slip.messageView.text, "differ", 0), "taken");
 		AddDelayedCall(done, nil, 600);
 	end,
@@ -270,7 +279,7 @@ wtSteps := [
 		local old := app.settings.writer;
 		local slip := app.sameView;
 		SetValue(slip.secondLine.entryLine, 'text, "1234-5678-9012");
-		slip:UseIt();
+		call hcPress with (slip, "Use it");
 		call wtCheck with ("hwcollect: the number taken", StrEqual(app.settings.writer, "123456789012") and StrEqual(app.settings.ownWriter, old) and not slip.viewCObject, app.settings.writer);
 		call wtCheck with ("hwcollect: the details page updated", StrEqual(app.detailsPage.writerView.text, "Writer number: 1234 5678 9012"), app.detailsPage.writerView.text);
 		AddDelayedCall(done, nil, 300);
@@ -324,7 +333,7 @@ wtSteps := [
 		local slip := GetRoot().(hcSym).deleteView;
 		Print("hwcollect: the delete slip says " & slip.countsView.text);
 		call wtCheck with ("hwcollect: the counts shown", StrPos(slip.countsView.text, "2 samples, 1 not yet sent", 0), slip.countsView.text);
-		slip:Delete(true);
+		call hcPress with (slip, "Delete all");
 		call wtCheck with ("hwcollect: Delete all asks again", slip.viewCObject and call hcSamples with () = 2, "deleted at once");
 		AddDelayedCall(done, nil, 600);
 	end,
@@ -332,8 +341,9 @@ wtSteps := [
 	func(done) begin
 		local app := GetRoot().(hcSym);
 		local slip := app.deleteView;
-		slip:Delete(nil);
+		call hcPress with (slip, "Delete sent");
 		call wtCheck with ("hwcollect: Delete sent left the unsent one", call hcSamples with () = 1, "count " & call hcSamples with ());
+		call wtCheck with ("hwcollect: the delete slip closed", not slip.viewCObject, "still open");
 		app:DoDelete();
 		AddDelayedCall(done, nil, 600);
 	end,
@@ -342,10 +352,11 @@ wtSteps := [
 		local slip := app.deleteView;
 		local old := Clone(app.settings.writer);
 		slip.newWriterBox:toggleCheck();
-		slip:Delete(true);
-		slip:Delete(true);
+		call hcPress with (slip, "Delete all");
+		call hcPress with (slip, "Delete all");
 		call wtCheck with ("hwcollect: Delete all, with a new number", call hcSamples with () = 0 and not StrEqual(app.settings.writer, old)
 			and StrLen(app.settings.writer) = 12, app.settings.writer);
+		call wtCheck with ("hwcollect: the delete slip closed again", not slip.viewCObject, "still open");
 		foreach f in hcKept do app.soup:AddToDefaultStoreXmit(f, app.appSymbol);
 		call wtCheck with ("hwcollect: the samples put back", call hcSamples with () = 2, "count " & call hcSamples with ());
 		AddDelayedCall(done, nil, 600);

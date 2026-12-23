@@ -661,7 +661,8 @@ hcSame := {_proto: @protoFloatNGo, viewJustify: vjParentCenterH,
           return nil;
         end;
       app:SetWriter(a);
-      self:Close();
+      // (not self: that is the button, when it is tapped)
+      app.sameView:Close();
     end,
   stepChildren: [|Array|:
     {_proto: @protoStaticText, viewJustify: 48, viewBounds: {left: 8, top: 6, right: -8, bottom: 22},
@@ -738,7 +739,7 @@ hcDelete := {_proto: @protoFloatNGo, viewJustify: vjParentCenterH + vjParentCent
         end;
       local renumber := newWriterBox.viewValue;
       local gone := app:DeleteSamples(all, renumber);
-      self:Close();
+      app.deleteView:Close();
       GetRoot():Notify(kNotifyAlert, "Writing Collector",
         NumberStr(gone) & (if gone = 1 then " sample" else " samples") & " deleted."
         & (if renumber then " Your new writer number is " & app:Grouped(app.settings.writer) & "." else ""));
