@@ -1,0 +1,200 @@
+// The Writing Collector's pages at one screen size (run_tests.py runs this
+// at each of a MessagePad 120/130's, a 2x00's, an eMate's and a tablet's,
+// on the store hwcollect.ns left): every page is read to its end by tapping
+// the button bar's arrows, the buttons stay where they are, on the page and
+// clear of the text and of each other, and nobody can agree before the end of
+// the text has been shown.  SIZES_OUT, when set, is a folder the pages'
+// pictures are written to.
+
+HostInclude("common.ns");			// tapAt, waitFor
+HostInclude("walkhelpers.ns");		// findView, wtCheck, wtNext
+HostInclude("apphelpers.ns");		// viewLabelled, tapButtonText
+
+wtName := "sizes";
+szSym := '|HWCollect:cmrichmond|;
+szOut := HostGetEnv("SIZES_OUT");
+szApp := func() GetRoot().(szSym);
+szShot := func(name) if szOut then ScreenSnapshot(szOut & "/" & name & ".pgm");
+
+// the button bar's arrows, at the screen's bottom right in either orientation
+szArrow := func(way) begin
+	local b := GetRoot():LocalBox();
+	call tapAt with (b.right - 12, b.bottom - (if way > 0 then 11 else 29));
+end;
+
+// boxes a and b have a point in common
+szMeet := func(a, b) a.left < b.right and b.left < a.right and a.top < b.bottom and b.top < a.bottom;
+
+// a page's buttons: on it, clear of the text and of each other
+szButtons := func(name, page, labels) begin
+	local boxes := [page.scroller:GlobalBox()], around := page:GlobalBox();
+	foreach l in labels do begin
+		local v := call viewLabelled with (page, l), ok := nil;
+		if v then begin
+			local b := v:GlobalBox();
+			ok := b.left >= around.left and b.right <= around.right and b.top >= around.top and b.bottom <= around.bottom;
+			foreach o in boxes do if call szMeet with (b, o) then ok := nil;
+			AddArraySlot(boxes, b);
+		end;
+		call wtCheck with (name & "'s button " & l, ok, "missing, off the page or covered");
+	end;
+	boxes
+end;
+
+// down to the end by the arrow, a picture of each screenful, and up again;
+// at(shown) is called at each stop; then done
+szRead := func(name, scroller, at, done) begin
+	local down, up, last := -1, n := 0;
+	down := func() begin
+		local y := scroller:Origin();
+		n := n + 1;
+		call szShot with (name & "-" & n);
+		if at then call at with (y >= scroller:Most());
+		if y = last or n > 12 then begin
+			call wtCheck with (name & " read to its end", y = scroller:Most() and y + scroller:LocalBox().bottom >= scroller.tops[Length(scroller.tops) - 1], y);
+			call wtCheck with (name & " in whole lines", y mod scroller.kLine = 0 and scroller:LocalBox().bottom mod scroller.kLine = 0, y);
+			last := -1;
+			AddDelayedCall(up, nil, 50);
+		end else begin
+			last := y;
+			call szArrow with (1);
+			AddDelayedCall(down, nil, 500);
+		end;
+	end;
+	up := func() begin
+		local y := scroller:Origin();
+		if y = last then begin
+			call wtCheck with (name & " back at its top", y = 0, y);
+			call done with ();
+		end else begin
+			last := y;
+			call szArrow with (-1);
+			AddDelayedCall(up, nil, 500);
+		end;
+	end;
+	call down with ();
+end;
+
+szSame := func(a, b) begin
+	local same := Length(a) = Length(b);
+	foreach i, x in a do if same and (x.left <> b[i].left or x.top <> b[i].top) then same := nil;
+	same
+end;
+
+szBoxes := nil;
+wtIndex := 0;
+wtSteps := [
+	// the agreement: the button is "More", and does no more than turn, until
+	// the end has been shown
+	func(done) begin
+		local app := call szApp with ();
+		app:Open();
+		call waitFor with ("sizes: open", func() app.viewCObject and app.settings, func() AddDelayedCall(func() begin
+			// (as on a Newton where nobody has agreed yet)
+			app.settings.agreed := nil;
+			EntryChange(app.settings);
+			app:Close();
+			AddDelayedCall(func() begin
+				app:Open();
+				call waitFor with ("sizes: open again", func() app.viewCObject and app.page = 'consent, func() AddDelayedCall(done, nil, 1000), 10);
+			end, nil, 500);
+		end, nil, 1000), 10);
+	end,
+	// (newton does not ask to turn the screen as a real low one does, for a
+	// slip that does not say it can be turned: so looked at here)
+	func(done) begin
+		local app := call szApp with ();
+		foreach slip in [app.aboutSlip, app.sameSlip, app.deleteSlip] do
+			call wtCheck with ("a slip opens on a low screen", slip.ReorientToScreen, nil);
+		call done with ();
+	end,
+	func(done) begin
+		local app := call szApp with (), taps := 0, press;
+		press := func() begin
+			local page := app.consentPage;
+			local ended := page.scroller:Origin() >= page.scroller:Most();
+			local text := page.agreeButton.text;
+			call wtCheck with ("the button says " & text, StrEqual(text, if ended then "I agree" else "More"), ended);
+			call szButtons with ("agreement", page, ["No thanks", text]);
+			call szShot with ("agree-" & taps);
+			taps := taps + 1;
+			if ended or taps > 12 then begin
+				call wtCheck with ("not agreed by reading", not app.settings.agreed and app.page = 'consent, app.page);
+				call done with ();
+			end else begin
+				call tapButtonText with (page, text);
+				AddDelayedCall(press, nil, 700);
+			end;
+		end;
+		call press with ();
+	end,
+	// the arrows beside the text: there only when it scrolls, and they do
+	func(done) begin
+		local page := (call szApp with ()).consentPage;
+		local scrolls := page.scroller:Most() > 0;
+		call wtCheck with ("arrows only when it scrolls", (if Visible(page.arrows) then true) = (if scrolls then true), scrolls);
+		if not scrolls then call done with ()
+		else begin
+			call wtCheck with ("the arrows clear of the text", not call szMeet with (page.arrows:GlobalBox(), page.scroller:GlobalBox()), nil);
+			local b := page.arrows:GlobalBox();
+			call tapAt with (b.left + 8, b.top + 8);
+			call waitFor with ("sizes: up by the arrow", func() page.scroller:Origin() = 0, func() begin
+				call tapAt with (b.left + 8, b.bottom - 8);
+				call waitFor with ("sizes: down by the arrow", func() page.scroller:Origin() = page.scroller:Most(), func() begin
+					call szArrow with (-1);
+					call waitFor with ("sizes: up by the button bar", func() page.scroller:Origin() = 0, func() AddDelayedCall(done, nil, 600), 4);
+				end, 4);
+			end, 4);
+		end;
+	end,
+	// (up again: it has been read, and still says so)
+	func(done) call szRead with ("agreement", (call szApp with ()).consentPage.scroller, func(ended)
+		call wtCheck with ("still I agree", StrEqual((call szApp with ()).consentPage.agreeButton.text, "I agree"), nil), done),
+	func(done) begin
+		call tapButtonText with (call szApp with (), "I agree");
+		call waitFor with ("sizes: agreed", func() (call szApp with ()).page = 'details and (call szApp with ()).settings.agreed, func() AddDelayedCall(done, nil, 700), 5);
+	end,
+	func(done) begin
+		local page := (call szApp with ()).detailsPage;
+		szBoxes := call szButtons with ("details", page, ["Same writer\u2026", "Start writing"]);
+		call szRead with ("details", page.scroller, func(ended)
+			call wtCheck with ("the buttons stay", call szSame with (szBoxes, call szButtons with ("details", page, ["Same writer\u2026", "Start writing"])), nil), done);
+	end,
+	// the same writer's slip: its lines and buttons clear of the keypad,
+	// whose 7, tapped, is written in the first line
+	func(done) begin
+		call tapButtonText with ((call szApp with ()).detailsPage, "Same writer\u2026");
+		call waitFor with ("sizes: the slip", func() (call szApp with ()).sameView.viewCObject, func() AddDelayedCall(done, nil, 700), 5);
+	end,
+	func(done) begin
+		call szShot with ("same-1");
+		call tapButtonText with ((call szApp with ()).sameView, "Keyboard");
+		AddDelayedCall(done, nil, 1000);
+	end,
+	func(done) begin
+		local slip := (call szApp with ()).sameView, pad := GetRoot().numericKeyboard, clear := true;
+		call szShot with ("same-2");
+		call wtCheck with ("the keypad", pad.viewCObject, "not open");
+		local b := pad:GlobalBox(), screen := GetRoot():LocalBox();
+		foreach v in [slip.firstLine, slip.secondLine, slip.messageView, call viewLabelled with (slip, "Keyboard"), call viewLabelled with (slip, "Use it")] do
+			if call szMeet with (b, v:GlobalBox()) then clear := nil;
+		call wtCheck with ("the keypad clear of the lines and buttons", clear and b.bottom <= screen.bottom, b);
+		call tapAt with (b.left + 18, b.top + 14);
+		call waitFor with ("sizes: 7 typed", func() StrEqual(slip.firstLine.entryLine.text, "7"), func() begin
+			slip:Close();
+			AddDelayedCall(done, nil, 500);
+		end, 4);
+	end,
+	func(done) begin
+		(call szApp with ()):DoInfoAbout();
+		call waitFor with ("sizes: About", func() (call szApp with ()).aboutView.viewCObject, func() AddDelayedCall(done, nil, 1000), 5);
+	end,
+	func(done) call szRead with ("about", (call szApp with ()).aboutView.scroller, nil, done),
+	func(done) begin
+		(call szApp with ()).aboutView:Close();
+		Print("sizes: done, " & wtFailures & " failed");
+		HostQuit();
+	end];
+
+call waitFor with ("sizes: the Newton", func() GetRoot().paperroll and GetRoot().paperroll.viewCObject and call szApp with (),
+	func() AddDelayedCall(wtNext, nil, 2000), 60);

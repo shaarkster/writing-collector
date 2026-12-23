@@ -5,8 +5,11 @@ own, `src/`) asks the writer to
 copy out short sentences and keeps the ink of each with the sentence, as
 training data for an open handwriting recognizer.
 It uses only what NewtonOS 2.x has, so the one package runs on a
-MessagePad 2x00 or eMate, in Einstein, and in newton-re's own builds
-(the desktop, the reMarkable, the Boox, Android).
+MessagePad 120 or 130 with NewtonOS 2.0, a MessagePad 2000 or 2100, an eMate, in
+Einstein, and in newton-re's own builds (the desktop, the reMarkable, the
+Boox, Android).  It has been used in Einstein and newton-re (NewtonOS 2.1), at
+those Newtons' screen sizes; on no real Newton yet, and NewtonOS 2.0 itself is
+untried.
 
 ## What the writer sees
 
@@ -21,6 +24,9 @@ the close box), with three pages between them.
    choice, 2026-12-18, "for now": a later change of licence would apply
    only to writing collected after it, so each sample keeps its own.)
    "No thanks" closes the application and nothing is kept; "I agree" goes on.
+   On a screen too small for the text the button is "More", which turns to the
+   next part, until the end has been shown: nobody agrees to what they have
+   not been shown.
 2. **Details:** first "What will you write this time?", a label picker of
    the way of writing (print, cursive, mixed).  It is asked each time the
    application is opened ("tap to choose"; "Start writing" waits for it) and
@@ -116,10 +122,21 @@ the times each stroke's `down,up` or `-`, the points in eighths of a pixel), whi
 `licence`, `text`, `strokes` as `[[x, y], ...]` per stroke, `strokeTimes`
 as `[down, up]` or null per stroke, `source`).
 
+## Fonts and small screens
+
+The text is in the Newton's own system fonts, as the built-in applications'
+is: `fontSystem10`, headings `fontSystem10Bold`, buttons and pickers as their
+prototypes have them; only the sentence to copy is larger.  When a page's text
+does not fit (`hcScroller`), the Newton's own scroll arrows
+(`protoUpDownScroller`) are shown beside it, and they and the button bar's
+arrows scroll it, a screenful less a line at a time; the buttons do not move.
+The slips have `ReorientToScreen`: without it a Newton whose application area
+is under 320 high asks to turn the screen before it opens them.
+
 ## The same writer on two Newtons
 
 The details page shows the writer number ("Writer number: 8150 2381
-5349").  "Same writer as another Newton…" (also "Writer number…" in the "i"
+5349").  "Same writer…" (also "Writer number…" in the "i"
 list) opens a slip where the number
 of the writer's other Newton is typed twice (spaces and dashes allowed);
 twelve figures, the same both times, and this Newton's new samples carry
@@ -272,3 +289,6 @@ three pages are made visible and two hidden.
   Notepad, the choices changed, the application opened again. `demo_check.py`
   reads the mail's and the note's text back and finds the sample the log has.
   `demo/hwcollect-dock.ns` then has the soup copied off, and `fromlog.py` reads it.
+  `demo/sizes.ns`, at each of four screen sizes (240x320, 320x480, 480x320,
+  438x584), reads every page to its end with the arrows and checks that no text
+  is cut, no button covered, and nobody can agree before the end.

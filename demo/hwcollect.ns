@@ -88,13 +88,13 @@ end;
 
 // the details page's style picker tapped and prefix picked in it
 hcPickStyle := func(prefix) func(done) begin
-	local b := GetRoot().(hcSym).detailsPage.styleButton:GlobalBox();
+	local b := GetRoot().(hcSym).detailsPage.scroller.styleButton:GlobalBox();
 	call tapAt with (b.left + 40, (b.top + b.bottom) div 2);
 	call waitFor with ("hwcollect: the style picker", func() call pickerUp with (), func() begin
 		call pickItem with (prefix);
 		call waitFor with ("hwcollect: " & prefix & " chosen", func() begin
 			local app := GetRoot().(hcSym);
-			app.sessionStyle and StrEqual(app.sessionStyle, prefix) and StrEqual(app.detailsPage.styleButton.entryLine.text, prefix)
+			app.sessionStyle and StrEqual(app.sessionStyle, prefix) and StrEqual(app.detailsPage.scroller.styleButton.entryLine.text, prefix)
 		end, func() AddDelayedCall(done, nil, 400), 5);
 	end, 5);
 end;
@@ -135,7 +135,7 @@ wtSteps := [
 	func(done) begin
 		local app := GetRoot().(hcSym);
 		call wtCheck with ("hwcollect: no style at opening", not app.sessionStyle
-			and StrEqual(app.detailsPage.styleButton.entryLine.text, "tap to choose"), app.sessionStyle);
+			and StrEqual(app.detailsPage.scroller.styleButton.entryLine.text, "tap to choose"), app.sessionStyle);
 		call tapButtonText with (app, "Start writing");
 		call waitFor with ("hwcollect: a style asked for", func() call viewWithText with ("Please choose first"), func() AddDelayedCall(done, nil, 600), 5);
 	end,
@@ -234,7 +234,7 @@ wtSteps := [
 	func(done) begin
 		local app := GetRoot().(hcSym);
 		app:ShowPage(app.detailsPage);
-		local t := app.detailsPage.writerView.text;
+		local t := app.detailsPage.scroller.writerView.text;
 		Print("hwcollect: details show " & t);
 		call wtCheck with ("hwcollect: the writer number shown", BeginsWith(t, "Writer number: ") and StrLen(t) = 29, t);
 		AddDelayedCall(done, nil, 600);
@@ -281,7 +281,7 @@ wtSteps := [
 		SetValue(slip.secondLine.entryLine, 'text, "1234-5678-9012");
 		call hcPress with (slip, "Use it");
 		call wtCheck with ("hwcollect: the number taken", StrEqual(app.settings.writer, "123456789012") and StrEqual(app.settings.ownWriter, old) and not slip.viewCObject, app.settings.writer);
-		call wtCheck with ("hwcollect: the details page updated", StrEqual(app.detailsPage.writerView.text, "Writer number: 1234 5678 9012"), app.detailsPage.writerView.text);
+		call wtCheck with ("hwcollect: the details page updated", StrEqual(app.detailsPage.scroller.writerView.text, "Writer number: 1234 5678 9012"), app.detailsPage.scroller.writerView.text);
 		AddDelayedCall(done, nil, 300);
 	end,
 	// the "i" list's own items: Writer number... opens the same slip
@@ -404,7 +404,7 @@ wtSteps := [
 		if cursive then EntryRemoveFromSoupXmit(cursive, app.appSymbol);
 		// opened again: the style asked for, the usual choices remembered
 		app:ShowPage(app.detailsPage);
-		app.detailsPage.handButton:pickActionScript(1);
+		app.detailsPage.scroller.handButton:pickActionScript(1);
 		app:Close();
 		AddDelayedCall(func() begin
 			GetRoot().(hcSym):Open();
@@ -413,7 +413,7 @@ wtSteps := [
 	end,
 	func(done) begin
 		local app := GetRoot().(hcSym);
-		local d := app.detailsPage;
+		local d := app.detailsPage.scroller;
 		call wtCheck with ("hwcollect: the style asked for again", not app.sessionStyle and StrEqual(d.styleButton.entryLine.text, "tap to choose"), app.sessionStyle);
 		call wtCheck with ("hwcollect: the usual choices remembered", StrEqual(d.handButton.entryLine.text, "left") and StrEqual(d.inputButton.entryLine.text, "pen"), d.handButton.entryLine.text);
 		d.handButton:pickActionScript(0);
