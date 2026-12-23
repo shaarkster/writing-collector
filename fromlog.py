@@ -31,7 +31,8 @@ Output
     machineType, ROMversion, ROMstage, screenWidth, screenHeight,
     screenResolutionX, screenResolutionY, newtonre} and "bounds" (each
     word's [left, top, right, bottom]).  A sample written twice (the same
-    writer and number in two logs) is kept once.
+    writer and number in two logs) is kept once.  One that is damaged, cut
+    short or under another licence is left out, and stderr says so.
 Invocation
     python3 fromlog.py newton.log|mail.eml [more ...] [-o samples.jsonl]
 """
@@ -42,7 +43,26 @@ from newton import nsof
 from newton.objects import Symbol
 
 LINE = re.compile(r'"?hwcollect: sample\|([^"\n]*)"?')
+LICENCE = "CC BY 4.0"
+DAMAGE = (ValueError, IndexError, TypeError, AttributeError, OverflowError)
 MORE = re.compile(r'^[-0-9,;| ]*"?$')		# (the rest of a sample's times and points)
+
+
+def skipped(why):
+    print("fromlog.py: skipped: %s" % why, file=sys.stderr)
+
+
+def whole(s):
+    """The sample, if it is all there and may be used; a ValueError if not."""
+    if s["licence"] != LICENCE:
+        raise ValueError("its licence is not " + LICENCE)
+    if not (isinstance(s["text"], str) and s["text"]):
+        raise ValueError("it has no sentence")
+    if not s["strokes"]:
+        raise ValueError("it has no ink")
+    if "strokeTimes" in s and len(s["strokeTimes"]) != len(s["strokes"]):
+        raise ValueError("its strokes and their times do not match")
+    return s
 
 
 def joined(text):
@@ -85,18 +105,27 @@ def samples(text):
         f = m.group(1).split("|")
         if len(f) not in (8, 9):
             continue
-        writer, n, hand, style, kind, licence, prompt = f[:7]
-        ink = f[-1]
-        strokes = []
-        for s in ink.split(";"):
-            pts = [[int(v) for v in p.split(",")] for p in s.split() if "," in p]
-            if pts:
-                strokes.append(pts)
-        s = {"writer": writer, "n": int(n), "hand": hand, "style": style, "input": kind,
-             "licence": licence, "text": prompt, "strokes": strokes}
-        if len(f) == 9:
-            s["strokeTimes"] = _times(f[7])
-        yield s
+        try:
+            yield whole(_logged(f))
+        except DAMAGE as e:
+            skipped("a sample of a log: %s" % e)
+
+
+def _logged(f):
+    """The sample of a log line's fields."""
+    writer, n, hand, style, kind, licence, prompt = f[:7]
+    strokes = []
+    for s in f[-1].split(";"):
+        pts = [[int(v) for v in p.split(",")] for p in s.split() if "," in p]
+        if any(len(p) != 2 for p in pts):
+            raise ValueError("a point is not x,y")
+        if pts:
+            strokes.append(pts)
+    s = {"writer": writer, "n": int(n), "hand": hand, "style": style, "input": kind,
+         "licence": licence, "text": prompt, "strokes": strokes}
+    if len(f) == 9:
+        s["strokeTimes"] = _times(f[7])
+    return s
 
 
 def _times(text):
@@ -157,7 +186,7 @@ def mail_texts(raw):
             if part.get_content_type() == "text/plain":
                 try:
                     texts.append(part.get_content())
-                except Exception:
+                except (LookupError, ValueError):
                     pass
     return texts or [raw]
 
@@ -166,90 +195,109 @@ def mail_samples(text):
     """The samples of the mail format: "@", "t", "s", "+" lines after a
     "hwcollect-mail N" line (Print's quotes around a line, in a log, and a
     mail reader's "> ", are let be)."""
-    sample, stroke, inside = None, None, False
+    sample, inside = None, False
     for line in text.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
         line = line.strip().strip('"')
         while line.startswith(">"):
             line = line[1:].lstrip()
-        if re.match(r"hwcollect-mail [123]\b", line):
-            inside = True
+        start = re.match(r"hwcollect-mail [123]\b", line)
+        if not (inside or start):
             continue
-        if not inside:
-            continue
-        if line == "end":
-            if sample:
-                yield sample
-            sample, stroke, inside = None, None, False
-        elif line.startswith("@ "):
-            if sample:
-                yield sample
-            f = line[2:].split("|")
-            if len(f) != 6:
-                sample, stroke = None, None
-                continue
-            sample = {"writer": f[0], "n": _number(f[1]), "hand": f[2], "style": f[3], "input": f[4],
-                      "licence": f[5], "text": "", "strokes": []}
-            stroke = None
-        elif sample is None:
-            continue
-        elif line.startswith("t "):
-            sample["text"] = line[2:]
-        elif line.startswith("m ") or line == "m":
-            f = (line[2:].split(" ") + ["", "", ""])[:3]
-            sample["made"], sample["startTime"], sample["endTime"] = (_value(v) for v in f)
-        elif line.startswith("d "):
-            sample["device"] = dict(zip(DEVICE, (_value(v) for v in line[2:].split("|"))))
-        elif line.startswith("b ") or line == "b":
-            sample.setdefault("bounds", []).extend(
-                [_value(v) for v in r.split(",")] for r in line[2:].split() if r.count(",") == 3)
-        elif line.startswith("p ") or line == "p":
-            sample.setdefault("strokeTimes", []).extend(_times(line[2:]))
-        elif line.startswith("s "):
-            first, _, rest = line[2:].partition(" ")
+        try:
+            if start:
+                inside = True
+                if sample:
+                    raise ValueError("the text before it is cut short")
+            elif line == "end" or line.startswith("@ "):
+                done, sample = sample, None
+                inside = line != "end"
+                if inside:
+                    f = line[2:].split("|")
+                    if len(f) == 6:
+                        sample = {"writer": f[0], "n": _number(f[1]), "hand": f[2], "style": f[3], "input": f[4],
+                                  "licence": f[5], "text": "", "strokes": []}
+                    else:
+                        skipped("a sample of a mail: its first line is damaged")
+                if done:
+                    yield whole(done)
+            elif sample:
+                _line(sample, line)
+        except DAMAGE as e:
+            skipped("a sample of a mail: %s" % e)
+            if start or not (line == "end" or line.startswith("@ ")):
+                sample = None
+    if sample:
+        skipped("a sample of a mail: the text is cut short")
+
+
+def _line(sample, line):
+    """One line of the mail format put into its sample."""
+    kind, _, rest = line.partition(" ")
+    if kind == "t":
+        sample["text"] = rest
+    elif kind == "m":
+        f = (rest.split(" ") + ["", "", ""])[:3]
+        sample["made"], sample["startTime"], sample["endTime"] = (_value(v) for v in f)
+    elif kind == "d":
+        sample["device"] = dict(zip(DEVICE, (_value(v) for v in rest.split("|"))))
+    elif kind == "b":
+        sample.setdefault("bounds", []).extend(
+            [_value(v) for v in r.split(",")] for r in rest.split() if r.count(",") == 3)
+    elif kind == "p":
+        sample.setdefault("strokeTimes", []).extend(_times(rest))
+    elif kind in ("s", "+"):
+        if kind == "s":
+            first, _, rest = rest.partition(" ")
             x, y = (int(v) for v in first.split(","))
-            stroke = [[x, y]]
-            sample["strokes"].append(stroke)
-            if rest:
-                d = _deltas(rest)
-                for k in range(0, len(d) - 1, 2):
-                    x, y = x + d[k], y + d[k + 1]
-                    stroke.append([x, y])
-        elif line.startswith("+ ") and stroke:
-            x, y = stroke[-1]
-            d = _deltas(line[2:])
-            for k in range(0, len(d) - 1, 2):
-                x, y = x + d[k], y + d[k + 1]
-                stroke.append([x, y])
+            sample["strokes"].append([[x, y]])
+        stroke = sample["strokes"][-1]
+        x, y = stroke[-1]
+        d = _deltas(rest)
+        if len(d) % 2:
+            raise ValueError("a stroke is damaged")
+        for k in range(0, len(d), 2):
+            x, y = x + d[k], y + d[k + 1]
+            stroke.append([x, y])
 
 
 def soup_samples(data):
     """The samples in a soup's file (dock.py --soup's)."""
-    def get(e, k):
+    entries = nsof.decode(data)
+    if not isinstance(entries, list):
+        raise ValueError("not a soup")
+    for e in entries:
+        if isinstance(e, dict) and e.get(Symbol("kind")) == Symbol("sample"):
+            try:
+                yield whole(_entry(e))
+            except DAMAGE as x:
+                skipped("a sample of a soup: %s" % x)
+
+
+def _entry(e):
+    """The sample of a soup's entry."""
+    def get(k):
         return e.get(Symbol(k))
-    for e in nsof.decode(data):
-        if not isinstance(e, dict) or get(e, "kind") != Symbol("sample"):
-            continue
-        strokes = []
-        for b in get(e, "strokes") or []:
-            data = b.data if hasattr(b, "data") else bytes(b)
-            pts = [[h, v] for v, h in struct.iter_unpack(">hh", data[:len(data) // 4 * 4])]
-            if pts:
-                strokes.append(pts)
-        n = get(e, "n")
-        s = {"writer": get(e, "writer"), "n": n if n is not None else get(e, "made"),
-             "hand": get(e, "hand"), "style": get(e, "style"), "input": get(e, "input"),
-             "licence": get(e, "licence"), "text": get(e, "prompt"), "strokes": strokes,
-             "made": get(e, "made"), "startTime": get(e, "startTime"), "endTime": get(e, "endTime")}
-        if isinstance(get(e, "strokeTimes"), list):
-            s["strokeTimes"] = get(e, "strokeTimes")
-        d = get(e, "device")
-        if isinstance(d, dict):
-            s["device"] = {k: (1 if d.get(Symbol(k)) is True else d.get(Symbol(k))) for k in DEVICE}
-        b = get(e, "bounds")
-        if isinstance(b, list):
-            s["bounds"] = [[r.get(Symbol(k)) for k in ("left", "top", "right", "bottom")]
-                           for r in b if isinstance(r, dict)]
-        yield s
+    strokes = []
+    for b in get("strokes") or []:
+        pts = [[h, v] for v, h in struct.iter_unpack(">hh", b.data)]
+        if pts:
+            strokes.append(pts)
+    n = get("n")
+    s = {"writer": get("writer"), "n": n if n is not None else get("made"),
+         "hand": get("hand"), "style": get("style"), "input": get("input"),
+         "licence": get("licence"), "text": get("prompt"), "strokes": strokes,
+         "made": get("made"), "startTime": get("startTime"), "endTime": get("endTime")}
+    if isinstance(get("strokeTimes"), list):
+        s["strokeTimes"] = get("strokeTimes")
+    d = get("device")
+    if isinstance(d, dict):
+        s["device"] = {k: (1 if d.get(Symbol(k)) is True else d.get(Symbol(k))) for k in DEVICE}
+    b = get("bounds")
+    if isinstance(b, list):
+        s["bounds"] = [[r.get(Symbol(k)) for k in ("left", "top", "right", "bottom")]
+                       for r in b if isinstance(r, dict)]
+    json.dumps(s)                       # (a TypeError if something in it is no plain value)
+    return s
 
 
 def all_samples(raw):
@@ -265,22 +313,27 @@ def main(argv=None):
     ap.add_argument("logs", nargs="+")
     ap.add_argument("-o", "--output")
     a = ap.parse_args(argv)
-    seen = set()
-    out = open(a.output, "w", encoding="utf-8") if a.output else sys.stdout
-    count = 0
+    seen, lines = set(), []
     for path in a.logs:
         with open(path, "rb") as f:
             data = f.read()
-        found = soup_samples(data) if data[:1] == b"\x02" else all_samples(data.decode("utf-8", "replace"))
-        for s in found:
-            key = (s["writer"], s["n"], s["text"])
-            if key in seen:
-                continue
-            seen.add(key)
-            s["source"] = os.path.basename(path)
-            out.write(json.dumps(s) + "\n")
-            count += 1
-    out.flush()
+        try:
+            for s in soup_samples(data) if data[:1] == b"\x02" else all_samples(data.decode("utf-8", "replace")):
+                key = (s["writer"], s["n"], s["text"])
+                if key not in seen:
+                    seen.add(key)
+                    s["source"] = os.path.basename(path)
+                    lines.append(json.dumps(s) + "\n")
+        except DAMAGE as e:
+            skipped("%s: %s" % (path, e))
+    # (written when all is read, so that a failure leaves an older file as it was)
+    if a.output:
+        with open(a.output, "w", encoding="utf-8") as out:
+            out.writelines(lines)
+    else:
+        sys.stdout.writelines(lines)
+        sys.stdout.flush()
+    count = len(lines)
     print("fromlog.py: %d samples" % count, file=sys.stderr)
     return 0 if count else 1
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """fromlog.py on a made-up log line (docs/in-depth.md, "Tests").
 python3 test_fromlog.py"""
-import io, json, os, sys, tempfile, unittest
+import contextlib, io, json, os, sys, tempfile, unittest
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fromlog
 
@@ -147,6 +147,43 @@ class FromLog(unittest.TestCase):
             lines = open(out).read().splitlines()
             self.assertEqual(len(lines), 1)
             self.assertEqual(json.loads(lines[0])["source"], "newton.log")
+
+
+class Damaged(unittest.TestCase):
+    GOOD = "@ 1|%d|right|print|pen|CC BY 4.0\nt Hello.\np 0,5\ns 8,16 AA\n"
+
+    def read(self, text):
+        with contextlib.redirect_stderr(io.StringIO()) as err:
+            found = [s["n"] for s in fromlog.mail_samples("hwcollect-mail 3\n" + text)]
+        return found, err.getvalue().count("skipped")
+
+    def test_the_others_are_kept(self):
+        g = self.GOOD
+        for bad in ("s 8;16 AA", "s 8,16 !", "s 8,16 A", "p 1,x", "p 0,5 6,9", "+ AA\ns"):
+            with self.subTest(bad):
+                self.assertEqual(self.read(g % 0 + g % 1 + bad + "\n" + g % 2 + "end\n"), ([0, 2], 1))
+
+    def test_licence(self):
+        self.assertEqual(self.read(self.GOOD % 0 + (self.GOOD % 1).replace("CC BY 4.0", "mine") + "end\n"), ([0], 1))
+
+    def test_cut_short(self):
+        g = self.GOOD
+        self.assertEqual(self.read(g % 0 + g % 1), ([0], 1))
+        self.assertEqual(self.read(g % 0 + "hwcollect-mail 3\n" + g % 1 + "end\n"), ([1], 1))
+
+    def test_an_older_file_stays(self):
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stderr(io.StringIO()):
+            out = os.path.join(d, "out")
+            with open(out, "w") as f:
+                f.write("old")
+            with self.assertRaises(OSError):
+                fromlog.main([os.path.join(d, "none"), "-o", out])
+            with open(out) as f:
+                self.assertEqual(f.read(), "old")
+            bad = os.path.join(d, "bad")
+            with open(bad, "wb") as f:
+                f.write(b"\x02\x05\x7f")
+            self.assertEqual(fromlog.main([bad, "-o", out]), 1)
 
 
 if __name__ == "__main__":
