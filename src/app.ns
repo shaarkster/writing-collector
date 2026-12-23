@@ -3,14 +3,14 @@
 // It uses only what a MessagePad's NewtonOS 2.x has, so the same package runs on
 // a MessagePad, in Einstein and in newton-re's own builds.
 
-part := {app: '|HWCollect:newtonre|, text: "Writing Collector",
+part := {app: '|HWCollect:cmrichmond|, text: "Writing Collector",
   icon: {bounds: {left: 0, top: 0, right: 32, bottom: 32},
          bits: bitmap('bits, "icon-bits.png"),
          mask: bitmap('bits, "icon-mask.png")},
   theForm: hcBase,
   // the routing format (Mail and Beam), registered for the samples' data
   // class while the package is installed
-  dataClass: '|samples:HWCollect:newtonre|, format: hcFormat,
+  dataClass: '|samples:HWCollect:cmrichmond|, format: hcFormat,
   InstallScript: func(partFrame) RegisterViewDef(partFrame.format, partFrame.dataClass),
   // (by name, not by partFrame.format: RemoveFormPart takes the part
   // frame's _proto away before it calls this, so the slots inherited from
@@ -19,10 +19,10 @@ part := {app: '|HWCollect:newtonre|, text: "Writing Collector",
   removeScript: func(partFrame)
     begin
       Print("hwcollect: removed");
-      UnRegisterViewDef('|samplesFormat:HWCollect:newtonre|, '|samples:HWCollect:newtonre|);
+      UnRegisterViewDef('|samplesFormat:HWCollect:cmrichmond|, '|samples:HWCollect:cmrichmond|);
     end};
 
-hcBase := {_proto: @protoApp, appSymbol: '|HWCollect:newtonre|, title: "Handwriting collection",
+hcBase := {_proto: @protoApp, appSymbol: '|HWCollect:cmrichmond|, title: "Handwriting collection",
   declareSelf: 'base, page: nil,
   // works in either orientation: the system's own function closes the
   // application and opens it again at the screen's new size
@@ -37,10 +37,10 @@ hcBase := {_proto: @protoApp, appSymbol: '|HWCollect:newtonre|, title: "Handwrit
   // what is kept (one settings entry in the soup) and the writing so far
   // the prompts, one binary (build.py): a count, an offset each, the text
   prompts: binary('prompts, "prompts.bin"),
-  kSoupName: "HWCollect:newtonre",
+  kSoupName: "HWCollect:cmrichmond",
   kLicence: "CC BY 4.0",
   kSession: 20,
-  kDataClass: '|samples:HWCollect:newtonre|,
+  kDataClass: '|samples:HWCollect:cmrichmond|,
   kBatch: 10,
   soup: nil, settings: nil, strokes: nil, startTime: nil, endTime: nil, written: 0,
   strokeTimes: nil, shapes: nil,
@@ -649,7 +649,7 @@ hcSame := {_proto: @protoFloatNGo, viewJustify: vjParentCenterH,
     if GetRoot().numericKeyboard.viewCObject then GetRoot().numericKeyboard:Close(),
   UseIt: func()
     begin
-      local app := GetRoot().|HWCollect:newtonre|;
+      local app := GetRoot().|HWCollect:cmrichmond|;
       local a := app:Digits(firstLine.entryLine.text), b := app:Digits(secondLine.entryLine.text);
       local why := if not a or StrLen(a) <> 12 then "The number is twelve figures: please type it again."
                    else if not StrEqual(a, b) then "The two numbers differ: please type it again."
@@ -725,7 +725,7 @@ hcDelete := {_proto: @protoFloatNGo, viewJustify: vjParentCenterH + vjParentCent
     end,
   Delete: func(all)
     begin
-      local app := GetRoot().|HWCollect:newtonre|;
+      local app := GetRoot().|HWCollect:cmrichmond|;
       local n := app:Counts();
       if all and n.all > n.sent and not armed then
         begin
@@ -765,7 +765,7 @@ hcDeleteCounts := {_proto: @protoStaticText, preallocatedContext: 'countsView, v
   viewFont: {family: 'espy, face: 0, size: 10}, text: "",
   viewSetupFormScript: func()
     begin
-      local n := GetRoot().|HWCollect:newtonre|:Counts();
+      local n := GetRoot().|HWCollect:cmrichmond|:Counts();
       self.text := "This Newton holds " & NumberStr(n.all) & (if n.all = 1 then " sample" else " samples")
                    & ", " & NumberStr(n.all - n.sent) & " not yet sent.";
     end};
@@ -824,7 +824,7 @@ hcTopNext := {_proto: hcNext, preallocatedContext: nil,
 // "\"" and three; lines are kept under 76 characters, plain ASCII, so no
 // mail system changes them.  The text is made in one binary (StuffByte)
 // and turned into a string once, which a MessagePad's heap takes easily.
-hcFormat := {_proto: @protoFrameFormat, symbol: '|samplesFormat:HWCollect:newtonre|,
+hcFormat := {_proto: @protoFrameFormat, symbol: '|samplesFormat:HWCollect:cmrichmond|,
   title: "Handwriting samples", dataTypes: [|Array|: 'frame, 'text],
 
   // the transport asks for the text as it sends: the samples are marked sent
@@ -843,7 +843,7 @@ hcFormat := {_proto: @protoFrameFormat, symbol: '|samplesFormat:HWCollect:newton
           if e then
             begin
               e.sent := Time();
-              EntryChangeXmit(e, '|HWCollect:newtonre|);
+              EntryChangeXmit(e, '|HWCollect:cmrichmond|);
             end;
         end,
 

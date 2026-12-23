@@ -14,7 +14,7 @@ Purpose
     no "p", version 1 no "m", "d" or "b" either).  This
     turns either into JSON, one sample a line, which training scripts read.
     The soup itself, copied off a Newton by newton-re's tools/dock/dock.py --soup
-    HWCollect:newtonre -o FILE (an NSOF array of the entries; each
+    HWCollect:cmrichmond -o FILE (an NSOF array of the entries; each
     stroke a 'stroke binary, four bytes a point, v then h, eighths of a
     pixel), is read as well.
 Inputs

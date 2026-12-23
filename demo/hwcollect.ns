@@ -6,7 +6,7 @@
 // mail's text printed (demo_check.py compares it with the log line), a
 // beamed item put away, and Copy to Notepad (the note's text printed:
 // demo_check.py finds the beamed sample in it).  The ink comes back as stroke
-// bundles, Next keeps them as an entry of the HWCollect:newtonre soup, and
+// bundles, Next keeps them as an entry of the HWCollect:cmrichmond soup, and
 // on a newton-re build the entry is printed as a "hwcollect: sample|" line
 // too (what fromlog.py reads).  run_tests.py puts newton-re's demo helpers
 // (the HostInclude files) beside this and runs:
@@ -21,10 +21,10 @@ HostInclude("apphelpers.ns");		// openFromExtras, tapButtonText
 HostInclude("penhelpers.ns");		// penWriteWord
 
 wtName := "hwcollect";
-hcSym := '|HWCollect:newtonre|;
+hcSym := '|HWCollect:cmrichmond|;
 hcSamples := func() begin
 	local n := 0;
-	local c := GetUnionSoup("HWCollect:newtonre"):Query({validTest: func(e) e.kind = 'sample});
+	local c := GetUnionSoup("HWCollect:cmrichmond"):Query({validTest: func(e) e.kind = 'sample});
 	while c:Entry() do begin n := n + 1; c:Next(); end;
 	n
 end;
@@ -187,10 +187,10 @@ wtSteps := [
 		local info := app:GetTargetInfo('routing);
 		local fmt := nil;
 		foreach f in GetRouteFormats(info.target) do
-			if f.symbol = '|samplesFormat:HWCollect:newtonre| then fmt := f;
+			if f.symbol = '|samplesFormat:HWCollect:cmrichmond| then fmt := f;
 		call wtCheck with ("hwcollect: the format registered", fmt, "no format");
 		if fmt then Print(fmt:TextScript(nil, info.target));
-		local e := GetUnionSoup("HWCollect:newtonre"):Query({validTest: func(e) e.kind = 'sample}):Entry();
+		local e := GetUnionSoup("HWCollect:cmrichmond"):Query({validTest: func(e) e.kind = 'sample}):Entry();
 		call wtCheck with ("hwcollect: the sample marked sent", e and e.sent, "not marked");
 		// a beamed item put away: a new sample added, the same one again not
 		local body := Clone(info.target);
@@ -216,7 +216,7 @@ wtSteps := [
 	func(done) begin
 		local note := call hcNote with ();
 		Print(note.data[0].text);
-		local fresh := GetUnionSoup("HWCollect:newtonre"):Query({validTest: func(e) e.kind = 'sample and not e.sent}):Entry();
+		local fresh := GetUnionSoup("HWCollect:cmrichmond"):Query({validTest: func(e) e.kind = 'sample and not e.sent}):Entry();
 		call wtCheck with ("hwcollect: the copied sample marked sent", not fresh, "not marked");
 		AddDelayedCall(done, nil, 300);
 	end,

@@ -1,10 +1,10 @@
 // The Writing Collector's soup copied off by the desktop: the Connection
 // application's autodock started (a serial connection, the host's serial
 // port a TCP socket), and newton-re's tools/dock/dock.py --soup at the other end docks
-// and copies HWCollect:newtonre ('snds').  The store is the one
+// and copies HWCollect:cmrichmond ('snds').  The store is the one
 // hwcollect.ns left (its settings and samples):
 //
-//   python tools/dock/dock.py --soup HWCollect:newtonre -o hwcollect-soup.nsof \
+//   python tools/dock/dock.py --soup HWCollect:cmrichmond -o hwcollect-soup.nsof \
 //       --spawn newton --serial-port 0 --store tmp/hwcollect.store \
 //       --headless 120 --script hwcollect-dock.ns
 //

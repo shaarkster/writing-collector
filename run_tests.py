@@ -68,10 +68,10 @@ def main():
              (r"hwcollect: sample\|\d+\|0\|right\|print\|pen\|CC BY 4\.0\|[^|]+\|\d+,\d+[^|]*\|\d+,\d+",
               r"hwcollect: done, 0 failed", r"the mail matches the log", r"every stroke has its times",
               r"the note matches the log"), "FAILED|waited in vain")
-        step("the soup copied off", [py, os.path.join(root, "tools", "dock", "dock.py"), "--soup", "HWCollect:newtonre",
+        step("the soup copied off", [py, os.path.join(root, "tools", "dock", "dock.py"), "--soup", "HWCollect:cmrichmond",
                                      "-o", soup, "--spawn", newton, "--serial-port", "0", "--store", store,
                                      "--headless", "120", "--script", os.path.join(tmp, "hwcollect-dock.ns")],
-             env, 180, (r"dock\.py: 3 entries of HWCollect:newtonre written", r"hwcollect-dock: done"), "waited in vain")
+             env, 180, (r"dock\.py: 3 entries of HWCollect:cmrichmond written", r"hwcollect-dock: done"), "waited in vain")
         step("the soup read back", [py, "fromlog.py", soup], env, 30, (r'"n": 0\b', r'"n": 99\b', r"fromlog\.py: 2 samples"))
     return 0
 

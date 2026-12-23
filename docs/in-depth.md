@@ -72,8 +72,10 @@ comes back and two writers rarely write the same ones side by side.
 
 ## What is kept
 
-The soup `HWCollect:newtonre` (a union soup, on the default store), one
-entry a sample:
+The soup `HWCollect:cmrichmond` (a union soup, on the default store), one
+entry a sample (until 2026-12-23, before the first release, the
+application and its soup were named `HWCollect:newtonre`; `fromlog.py` reads
+both):
 
 | Slot | What |
 |---|---|
@@ -173,7 +175,7 @@ built before then still breaks them.
   or a MessagePad's with an Internet mail client).  The target
   (`GetTargetInfo`) is the samples not yet mailed, ten at most - when all
   have been, the last ten again - and the format, `hcFormat` (registered
-  for the data class `|samples:HWCollect:newtonre|` by the part's
+  for the data class `|samples:HWCollect:cmrichmond|` by the part's
   `InstallScript`), gives the transport text as it sends (`TextScript`,
   which also marks them `sent`):
 
@@ -207,7 +209,7 @@ built before then still breaks them.
   have yet (the In Box's Put Away) - a MessagePad's samples gathered on the
   one that sends the mail or docks.
 - **Our own devices:** newton-re's `tools/dock/dock.py --soup
-  HWCollect:newtonre -o samples.nsof --connect HOST:PORT` (or `--spawn` a newton) docks as the
+  HWCollect:cmrichmond -o samples.nsof --connect HOST:PORT` (or `--spawn` a newton) docks as the
   Newton Connection does - Connect tapped in the Connection application -
   and copies the soup from every store that has it ('snds') into one NSOF
   file, which `fromlog.py` reads (not something to ask

@@ -24,7 +24,7 @@ from newton.objects import pack
 from newton.script import ScriptError, Source
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = "HWCollect:newtonre"
+NAME = "HWCollect:cmrichmond"
 COPYRIGHT = "Writing Collector; the collected writing CC BY 4.0"
 INFO = "Writing Collector"
 VERSION = 1
