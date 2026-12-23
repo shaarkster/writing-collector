@@ -1,0 +1,181 @@
+# Cities for the prompts, a line each, written out for this project (no list copied).
+Aberdeen
+Accra
+Adelaide
+Albany
+Amsterdam
+Anchorage
+Ankara
+Antwerp
+Athens
+Atlanta
+Auckland
+Austin
+Baltimore
+Bangkok
+Barcelona
+Basel
+Beijing
+Belfast
+Bergen
+Berlin
+Birmingham
+Bologna
+Bombay
+Boston
+Brighton
+Brisbane
+Bristol
+Brussels
+Budapest
+Buenos Aires
+Buffalo
+Cairo
+Calgary
+Cambridge
+Cape Town
+Cardiff
+Casablanca
+Charleston
+Chicago
+Cincinnati
+Cleveland
+Cologne
+Columbus
+Copenhagen
+Dallas
+Damascus
+Delhi
+Denver
+Detroit
+Dresden
+Dublin
+Durban
+Edinburgh
+El Paso
+Eugene
+Florence
+Fort Worth
+Frankfurt
+Fresno
+Galway
+Geneva
+Genoa
+Glasgow
+Granada
+Hamburg
+Hanoi
+Hartford
+Havana
+Helsinki
+Hong Kong
+Honolulu
+Houston
+Indianapolis
+Istanbul
+Jacksonville
+Jakarta
+Jerusalem
+Johannesburg
+Kansas City
+Karachi
+Kiev
+Kyoto
+Lagos
+Las Vegas
+Leeds
+Leipzig
+Lima
+Lisbon
+Liverpool
+London
+Los Angeles
+Louisville
+Lyon
+Madison
+Madrid
+Manchester
+Manila
+Marseille
+Melbourne
+Memphis
+Mexico City
+Miami
+Milan
+Milwaukee
+Minneapolis
+Montreal
+Moscow
+Munich
+Nairobi
+Naples
+Nashville
+New Orleans
+New York
+Newcastle
+Nice
+Oakland
+Omaha
+Orlando
+Osaka
+Oslo
+Ottawa
+Oxford
+Paris
+Perth
+Philadelphia
+Phoenix
+Pittsburgh
+Portland
+Prague
+Quebec
+Quito
+Raleigh
+Reno
+Reykjavik
+Richmond
+Riga
+Rio de Janeiro
+Rochester
+Rome
+Rotterdam
+Sacramento
+Salt Lake City
+San Antonio
+San Diego
+San Francisco
+Santa Fe
+Santiago
+Savannah
+Seattle
+Seoul
+Seville
+Shanghai
+Singapore
+Sofia
+Spokane
+Stockholm
+Stuttgart
+Sydney
+Taipei
+Tampa
+Tokyo
+Toledo
+Toronto
+Tucson
+Tulsa
+Turin
+Uppsala
+Utrecht
+Valencia
+Vancouver
+Venice
+Vienna
+Warsaw
+Washington
+Wellington
+Wichita
+Winnipeg
+York
+Zagreb
+Zurich

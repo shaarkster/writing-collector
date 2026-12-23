@@ -1,0 +1,29 @@
+// The Writing Collector's soup copied off by the desktop: the Connection
+// application's autodock started (a serial connection, the host's serial
+// port a TCP socket), and newton-re's tools/dock/dock.py --soup at the other end docks
+// and copies HWCollect:newtonre ('snds').  The store is the one
+// hwcollect.ns left (its settings and samples):
+//
+//   python tools/dock/dock.py --soup HWCollect:newtonre -o hwcollect-soup.nsof \
+//       --spawn newton --serial-port 0 --store tmp/hwcollect.store \
+//       --headless 120 --script hwcollect-dock.ns
+//
+// then fromlog.py reads the file; run_tests.py does all of this.
+
+HostInclude("common.ns");			// waitFor
+
+hdConnection := GetRoot().Connection;
+hdConnection:ConnectionPrefsWrite('autoDockAddr, {type: 'serial});
+Print("hwcollect-dock: autodock");
+hdConnection:autodock();
+
+hdConnected := nil;
+call waitFor with ("hwcollect-dock: the connection",
+	func() begin
+		if hdConnection.theEndpoint and hdConnection.theEndpoint.connected then hdConnected := true;
+		hdConnected and not (hdConnection.theEndpoint and hdConnection.theEndpoint.connected and hdConnection.theEndpoint.conncobject)
+	end,
+	func() begin
+		Print("hwcollect-dock: done");
+		HostQuit();
+	end, 150);

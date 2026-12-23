@@ -1,0 +1,16 @@
+# First names for the prompts, written out for this project (no list copied).
+Aaron Abigail Adam Ahmed Aisha Alan Alice Amanda Amy Ana Andrew Angela Anita Anna Anthony Arthur
+Barbara Beatrice Ben Bianca Brian Bridget Bruce Carla Carlos Caroline Charles Chloe Chris Claire Colin Connor
+Daniel David Deborah Denise Dennis Diana Diego Dominic Donna Dorothy Doug Dylan Edith Edward Elena Eli
+Elizabeth Ella Emily Emma Eric Erin Ethan Eva Evan Fatima Felix Fiona Florence Frances Frank Fred
+Gabriel Gail George Gina Gloria Gordon Grace Graham Greg Gwen Hannah Harold Harriet Harry Hassan Hazel
+Heather Helen Henry Holly Hugo Ian Ingrid Irene Isaac Isabel Ivan Jack Jacob James Jane Jasmine
+Jason Jean Jennifer Jeremy Jill Joan Joel John Jonathan Joseph Joyce Juan Judith Julia Justin Karen
+Karl Katherine Keith Kelly Kenji Kevin Kim Kyle Laura Lauren Leah Leo Leslie Linda Lisa Louis
+Lucas Lucy Luis Luke Lydia Marcus Margaret Maria Mark Martha Martin Mary Matthew Maya Megan Mei
+Michael Michelle Miguel Miriam Molly Monica Nadia Nancy Naomi Nathan Neil Nicholas Nicole Nina Noah Nora
+Olga Oliver Olivia Omar Oscar Owen Pamela Patricia Patrick Paul Paula Pedro Penny Peter Philip Phoebe
+Priya Quentin Quinn Rachel Raj Ralph Raymond Rebecca Richard Rita Robert Robin Roger Rosa Ruth Ryan
+Sally Sam Samantha Sandra Sara Scott Sean Sergio Sharon Sheila Simon Sofia Sophie Stella Stephen Steven
+Susan Sylvia Tara Teresa Thomas Tim Tina Todd Tony Tracy Umar Ursula Valerie Vera Victor Victoria
+Vijay Vincent Violet Virginia Walter Wanda Wayne Wendy Will Xavier Yasmin Yoko Yvonne Zachary Zara Zoe
