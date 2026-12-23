@@ -35,6 +35,7 @@ import argparse, os, random, re, sys
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+SHORT = re.compile(r"\b(Mr|Mrs|Ms|Messrs|Dr|St|Esq|Capt|Col|Gen|Lieut|Rev|Hon|Prof|Jr|Sr|Vol|viz|etc|[A-HJ-Z])\. ")
 ALLOWED = re.compile(r"^[A-Za-z0-9 .,;:'!?\-]+$")
 
 
@@ -66,8 +67,10 @@ def book_sentences(path, leave, per_book, rng):
             .replace("\u2014", " - ").replace("--", " - "))
     text = re.sub(r"\s+", " ", text)
     found = []
+    # (a title's or an initial's full stop ends no sentence)
+    text = SHORT.sub("\\1.\0", text)
     for s in re.split(r"(?<=[.!?])\s+", text):
-        s = s.strip()
+        s = s.replace("\0", " ").strip()
         n = len(s.split())
         if not (5 <= n <= 12) or len(s) > 64 or not s[0].isupper() or not ALLOWED.match(s):
             continue
