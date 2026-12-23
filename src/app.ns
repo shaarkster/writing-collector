@@ -714,7 +714,7 @@ hcInfo := {_proto: @protoInfoButton, viewJustify: vjCenterH + vjCenterV,
 
 // About: what the application is for and how the writing may be used
 hcAboutText := {_proto: hcScroller, viewBounds: {left: 8, top: 46, right: -8, bottom: -22},
-  rows: [{text: "The sentences you write, and their ink, will be used to teach an open handwriting recognizer to read people\u2019s writing (on Newtons and elsewhere).\u000D\u000DThe writing is shared under CC BY 4.0 (Creative Commons Attribution): anyone may use it for anything - to train or test a recognizer, to study handwriting, to publish it - if they credit \u201Cthe Writing Collector\u2019s contributors\u201D.\u000D\u000DNo names are kept: only the sentences, the ink and the time of each stroke, the three choices you make in the application, the kind of device the data was collected on and a random number for the writer.\u000D\u000DThis is an offline tool.  Nothing leaves the Newton until you send it.", font: @fontSystem10}],
+  rows: [{text: "The sentences you write, and their ink, will be used to teach an open handwriting recognizer to read people\u2019s writing (on Newtons and elsewhere).\u000D\u000DThe writing is shared under CC BY 4.0 (Creative Commons Attribution): anyone may use it for anything - to train or test a recognizer, to study handwriting, to publish it - if they credit \u201Cthe Writing Collector\u2019s contributors\u201D.\u000D\u000DNo names are kept: only the sentences, the ink and the time of each stroke, the three choices you make in the application, the kind of device the data was collected on and a random number for the writer.\u000D\u000DThis is an offline tool.  Nothing leaves the Newton until you send it.\u000D\u000DVersion 1. Copyright 2026 the Writing Collector\u2019s author. The application is open source, under the MIT License.", font: @fontSystem10}],
   stepChildren: [|Array|: hcRow]};
 
 hcAbout := {_proto: @protoFloatNGo, ReorientToScreen: @defRotateFunc, viewFlags: vApplication + vFloating + vClickable, viewJustify: vjParentCenterH + vjParentCenterV,
@@ -725,13 +725,13 @@ hcAbout := {_proto: @protoFloatNGo, ReorientToScreen: @defRotateFunc, viewFlags:
   viewSetupFormScript: func()
     begin
       local p := GetAppParams();
-      self.viewBounds := RelBounds(0, 0, Min(320, p.appAreaWidth - 16), Min(310, p.appAreaHeight - 6));
+      self.viewBounds := RelBounds(0, 0, Min(320, p.appAreaWidth - 16), Min(352, p.appAreaHeight - 6));
     end,
   stepChildren: [|Array|:
     {_proto: @protoStaticText, viewJustify: 48, viewBounds: {left: 8, top: 4, right: -8, bottom: 22},
      viewFont: @fontSystem10Bold, text: "Writing Collector"},
     {_proto: @protoStaticText, viewJustify: 48, viewBounds: {left: 8, top: 22, right: -8, bottom: 40},
-     viewFont: @fontSystem10, text: "a collection of handwriting samples"},
+     viewFont: @fontSystem10, text: "A collector of handwriting samples."},
     hcAboutText, hcArrows]};
 
 // the slip of "Same writer as another Newton...": the other Newton's

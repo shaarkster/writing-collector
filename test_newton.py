@@ -78,6 +78,14 @@ class Script(unittest.TestCase):
 
 
 class Packages(unittest.TestCase):
+    def test_about_version(self):
+        with open(os.path.join(os.path.dirname(os.path.abspath(build.__file__)), "src", "app.ns"), encoding="utf-8") as f:
+            self.assertIn("Version %d. Copyright" % build.VERSION, f.read())
+
+    def test_guide_version(self):
+        with open(os.path.join(os.path.dirname(os.path.abspath(build.__file__)), "docs", "user-guide.md"), encoding="utf-8") as f:
+            self.assertIn("For version %d of the Writing Collector." % build.VERSION, f.read())
+
     def test_round(self):
         shared = "twice"
         o = {S("a"): [1, -1, None, True, Magic(3)], S("b"): shared, S("c"): {S("_proto"): Magic(5), S("d"): shared},

@@ -10,6 +10,7 @@ not yet on a real Newton.
 
 ![Three pages of the app: agreeing, choosing how to write, and a sentence copied out](docs/writing-collector.png)
 
+- [User guide](docs/user-guide.md): how to use it, step by step, with pictures.
 - [About the Writing Collector](docs/about.md): what it does and why, your
   choice and your privacy.
 - [In depth](docs/in-depth.md): what is kept, the formats, the tests.
@@ -39,7 +40,7 @@ how it was written.
 | `own-sentences.txt`, `words/` | what `makeprompts.py` uses besides the books |
 | `build.py`, `newton/` | makes the package: a NewtonScript compiler and a package writer |
 | `fromlog.py` | reads samples from mails, notes, logs and copied soups |
-| `demo/`, `demo_check.py` | the app used by a script, in newton-re (optional) |
+| `demo/`, `demo_check.py` | the app used by a script, in newton-re (optional); `demo/guide.py` makes the guide's pictures |
 
 ## Licence
 

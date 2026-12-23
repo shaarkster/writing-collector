@@ -35,9 +35,11 @@ The number of **different people** matters more than how much each one writes.
 
 ## Using it
 
+The [user guide](user-guide.md) goes through all of it, step by step.
+
 ![Three screens of the Writing Collector: the first page, which asks for your agreement; the choices page; and the writing page, with a sentence copied out by hand.](writing-collector.png)
 
-*From left to right: agreeing to take part, choosing how you will write, and a sentence copied out. The handwriting is put together from letters in the free UJI Pen Characters collection, so it is nobody's real sample.*
+*From left to right: agreeing to take part, choosing how you will write, and a sentence copied out. The handwriting was made by a program from an open source font, so it is nobody's real sample.*
 
 **1. Agree, or don't.** The first page says what the writing is for, what is kept and how it is shared. "No thanks" closes the app and nothing is kept.
 
@@ -161,7 +163,7 @@ Whether enough people will take part is an open question. Even a few dozen would
 
 - **The books** come from [Project Gutenberg](https://www.gutenberg.org): *Aesop's Fables*, *Grimms' Fairy Tales*, *Peter Pan*, *The Wonderful Wizard of Oz*, *The Adventures of Tom Sawyer*, *Treasure Island*, *Pride and Prejudice* and *The Adventures of Sherlock Holmes*.
 - **The common words** are the ones those books use most. **The names and cities** were written out for the app.
-- **The handwriting in the picture** uses letters from [UJI Pen Characters, version 2](https://doi.org/10.24432/C58G7V) (Prat, Castro, Llorens, Marzal and Vilar, CC BY 4.0), arranged into a sentence.
+- **The handwriting in the picture** was made by a program from the font EMS Pepita, by Sheldon B. Michaels and Windell H. Oskay, after Pecita by Philippe Cochy (SIL Open Font License).
 - **The licence** is [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 And thank you in advance to everyone who picks up a pen.

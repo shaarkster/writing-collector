@@ -292,3 +292,7 @@ three pages are made visible and two hidden.
   `demo/sizes.ns`, at each of four screen sizes (240x320, 320x480, 480x320,
   438x584), reads every page to its end with the arrows and checks that no text
   is cut, no button covered, and nobody can agree before the end.
+- `python3 demo/guide.py DIR` (it needs Pillow) takes the pictures of
+  `docs/user-guide.md` and the README again, after a change to the pages.
+- `python3 docs/guide_pdf.py` (it needs Markdown and WeasyPrint) makes the guide
+  one PDF, `build/writing-collector-user-guide-vN.pdf`, N the package's version.

@@ -1,0 +1,182 @@
+// The pictures of docs/user-guide.md: the application gone through from the
+// Extras drawer to Delete samples, a picture taken at each step
+// (demo/guide.py runs this, see there).  GUIDE_OUT is the folder they go to.
+
+HostInclude("common.ns");			// tapAt, waitFor, walkSetup
+HostInclude("walkhelpers.ns");		// findView, viewWithText, the steps
+HostInclude("apphelpers.ns");		// openFromExtras, tapButtonText
+HostInclude("penhelpers.ns");		// penStroke
+
+wtName := "guide";
+gdSym := '|HWCollect:cmrichmond|;
+gdOut := HostGetEnv("GUIDE_OUT");
+gdApp := func() GetRoot().(gdSym);
+
+// a picture, once the screen has settled
+gdShot := func(name) func(done) AddDelayedCall(func() begin
+	ScreenSnapshot(gdOut & "/" & name & ".pgm");
+	call done with ();
+end, nil, 900);
+
+// tap a button by its label in view(), then wait for test()
+gdTap := func(label, view, test) func(done) begin
+	call tapButtonText with (call view with (), label);
+	call waitFor with ("guide: " & label, test, func() AddDelayedCall(done, nil, 400), 10);
+end;
+
+// the "i" button's or the Action button's list opened by a tap
+gdList := func(which) func(done) begin
+	local bar := (call gdApp with ()).statusBar;
+	call tapCentre with (if which = 'info then call findView with (bar, func(v) v.stdItems) else bar.actionButton);
+	call waitFor with ("guide: the list", func() call pickerUp with (), func() AddDelayedCall(done, nil, 400), 5);
+end;
+
+gdPick := func(item, test) func(done) begin
+	call wtCheck with (item & " in the list", call pickItem with (item), "not there");
+	call waitFor with ("guide: " & item, test, func() AddDelayedCall(done, nil, 400), 10);
+end;
+
+gdClose := func(slot) func(done) begin
+	(call gdApp with ()).(slot):Close();
+	AddDelayedCall(done, nil, 500);
+end;
+
+gdOpen := func(slot) func() begin local v := (call gdApp with ()).(slot); v and v.viewCObject end;
+
+gdNotices := func(done) begin
+	local slip := call findView with (GetRoot(), func(v) v.gyreOn);
+	if slip then begin
+		slip:Close();
+		AddDelayedCall(gdNotices, [done], 400);
+	end else AddDelayedCall(done, nil, 400);
+end;
+
+gdNote := func() GetUnionSoup("Notes"):Query({validTest: func(e) IsString(e.title) and BeginsWith(e.title, "Handwriting samples")}):Entry();
+
+// the sentence copied out: pen strokes made by demo/ink.py from a font
+gdSentence := "Meet Jack at the station at 4:15 pm.";
+gdInk := [
+	[15, 45, 14, 43, 15, 41, 15, 38, 15, 36, 15, 34, 16, 31, 16, 29, 17, 31, 18, 34, 19, 35, 22, 36, 24, 35, 26, 33, 28, 31, 29, 29, 30, 28, 30, 30, 30, 33, 30, 35, 31, 38, 31, 40, 31, 43, 32, 45, 32, 46],
+	[35, 44, 38, 44, 40, 43, 42, 41, 42, 38, 42, 36, 39, 35, 37, 36, 35, 37, 34, 40, 34, 42, 36, 44, 37, 46, 40, 46, 42, 46, 45, 45],
+	[45, 45, 46, 44],
+	[46, 45, 48, 44, 50, 43, 51, 41, 52, 39, 50, 37, 48, 36, 46, 37, 45, 39, 44, 41, 45, 44, 47, 46, 49, 46, 52, 46, 54, 46, 55, 46],
+	[55, 46, 55, 45],
+	[59, 23, 59, 26, 59, 29, 59, 31, 59, 34, 59, 37, 60, 39, 60, 42, 61, 44, 62, 46, 64, 47, 66, 46, 68, 44, 67, 44],
+	[55, 35, 57, 35, 60, 35, 63, 35, 65, 35],
+	[81, 37, 80, 39, 80, 42, 82, 43, 84, 44, 87, 43, 89, 43, 92, 41, 93, 40, 94, 37, 93, 34, 93, 32, 92, 29, 92, 27, 92, 24, 93, 22],
+	[107, 37, 105, 35, 103, 34, 100, 35, 98, 37, 97, 39, 96, 41, 97, 43, 98, 45, 101, 45, 103, 44, 105, 42, 107, 41, 108, 42, 109, 45, 110, 45, 112, 43],
+	[119, 34, 117, 34, 115, 35, 113, 36, 111, 38, 111, 40, 111, 43, 113, 44, 115, 45, 117, 45, 119, 44, 121, 43, 122, 43],
+	[122, 21, 122, 24, 122, 26, 121, 29, 121, 31, 122, 34, 121, 37, 121, 39, 121, 42, 122, 44, 123, 42, 123, 39, 125, 37, 127, 36, 129, 35, 132, 34],
+	[127, 40, 128, 42, 130, 44, 132, 46, 135, 45, 136, 43],
+	[157, 34, 155, 32, 153, 32, 151, 33, 149, 35, 148, 37, 147, 39, 148, 42, 149, 43, 152, 42, 154, 41, 156, 39, 157, 38, 158, 41, 159, 43, 161, 42, 161, 40],
+	[167, 22, 167, 25, 167, 27, 167, 30, 167, 33, 167, 35, 167, 37, 168, 40, 168, 42, 170, 44, 172, 44, 174, 44, 175, 42],
+	[163, 33, 165, 34, 168, 34, 170, 33, 172, 33],
+	[193, 22, 193, 24, 193, 26, 193, 29, 193, 31, 193, 33, 193, 36, 193, 38, 193, 41, 194, 43, 196, 44, 198, 44, 200, 42],
+	[189, 33, 191, 33, 194, 33, 197, 32, 198, 32],
+	[203, 20, 203, 22, 202, 25, 202, 27, 201, 29, 201, 32, 201, 34, 200, 37, 200, 39, 200, 42, 201, 44, 202, 46, 204, 44, 206, 42, 207, 40, 208, 38, 209, 36, 211, 35, 213, 35, 214, 37, 214, 40, 214, 42, 214, 44, 215, 46, 217, 44, 218, 43],
+	[219, 42, 221, 41, 223, 40, 225, 38, 225, 36, 225, 33, 222, 32, 220, 33, 218, 34, 217, 36, 217, 39, 218, 41, 220, 43, 223, 43, 225, 44, 228, 43, 229, 43],
+	[229, 43, 229, 42],
+	[17, 102, 18, 100, 20, 98, 21, 96, 23, 94, 26, 93, 28, 94, 30, 96, 31, 98, 31, 101, 30, 103, 28, 104, 25, 104, 24, 103],
+	[39, 83, 39, 85, 39, 88, 39, 90, 39, 93, 39, 95, 39, 97, 39, 100, 40, 102, 42, 104, 44, 105, 46, 104, 47, 102],
+	[35, 94, 37, 94, 40, 94, 43, 93, 45, 93],
+	[57, 95, 55, 93, 52, 93, 50, 94, 48, 96, 47, 99, 47, 101, 47, 103, 49, 105, 52, 104, 54, 103, 56, 101, 58, 99, 58, 101, 59, 103, 61, 103, 62, 101],
+	[68, 85, 68, 87, 68, 90, 68, 92, 68, 95, 68, 97, 68, 100, 69, 102, 70, 104, 73, 104, 75, 103, 76, 102],
+	[64, 94, 66, 94, 69, 94, 71, 94, 73, 93],
+	[77, 92, 76, 95, 76, 97, 76, 100, 77, 101, 79, 103, 81, 102, 83, 101, 83, 100],
+	[78, 85, 79, 86],
+	[85, 95, 84, 97, 84, 100, 85, 102, 87, 104, 89, 104, 91, 104, 93, 102, 95, 100, 95, 98, 94, 95, 92, 93, 90, 93, 88, 94],
+	[112, 105, 111, 103, 111, 101, 111, 98, 110, 96, 108, 95, 106, 97, 105, 99, 104, 101, 103, 103, 102, 104, 101, 101, 101, 99, 100, 96, 99, 94, 98, 96, 98, 99, 97, 101, 96, 102],
+	[112, 105, 115, 104, 116, 103],
+	[139, 97, 138, 96, 135, 95, 133, 96, 131, 97, 130, 100, 129, 102, 129, 104, 131, 106, 133, 106, 136, 105, 137, 104, 139, 102, 140, 103, 141, 105, 143, 106, 144, 104],
+	[149, 81, 149, 84, 149, 87, 149, 89, 149, 92, 148, 94, 148, 96, 148, 99, 149, 101, 150, 103, 153, 103, 155, 103, 157, 101],
+	[145, 93, 148, 93, 150, 93, 152, 93, 154, 92],
+	[175, 85, 173, 87, 173, 89, 172, 92, 172, 94, 173, 96, 174, 98, 176, 98, 179, 97, 181, 96, 180, 98, 180, 101, 180, 103, 181, 105],
+	[189, 93, 191, 93, 190, 93],
+	[189, 101, 191, 102, 189, 102],
+	[196, 82, 196, 85, 196, 88, 196, 90, 196, 93, 196, 96, 196, 98, 196, 101, 196, 103, 196, 104],
+	[204, 82, 204, 84, 205, 87, 206, 89, 208, 91, 209, 92, 211, 94, 212, 97, 212, 99, 210, 101, 208, 103, 206, 103, 203, 103, 201, 102],
+	[208, 83, 210, 82, 213, 81, 215, 80],
+	[243, 102, 245, 102, 247, 101, 249, 99, 249, 96, 249, 94, 247, 92, 245, 91, 242, 92, 240, 94, 239, 96, 238, 98, 237, 100, 237, 103, 236, 105, 237, 107, 237, 110, 237, 112, 237, 115, 237, 116, 236, 113, 236, 111, 236, 109, 235, 106, 235, 104, 234, 101, 234, 99, 232, 97, 231, 98, 230, 100, 230, 101],
+	[288, 100, 286, 101, 284, 102, 282, 100, 282, 98, 281, 95, 281, 93, 279, 93, 277, 95, 276, 97, 275, 100, 274, 102, 272, 103, 270, 102, 270, 99, 270, 96, 270, 94, 268, 92, 266, 92, 264, 94, 263, 97, 262, 99, 261, 102, 258, 102, 257, 101, 257, 98, 256, 95, 256, 93, 255, 93, 255, 95, 254, 98, 253, 100, 253, 101],
+	[293, 101, 294, 102, 293, 101]];
+gdStroke := 0;
+gdWrite := func(done) begin
+	if gdStroke = Length(gdInk) then begin
+		PacePen(nil);
+		AddDelayedCall(done, nil, 500);
+	end else begin
+		local box := (call gdApp with ()).writePage.inkView:GlobalBox();
+		local p := foreach i, v in gdInk[gdStroke] collect if i mod 2 = 0 then v + box.left else v + box.top;
+		gdStroke := gdStroke + 1;
+		call penStroke with (p);
+		call waitFor with ("guide: a stroke in", func() Length((call gdApp with ()).strokes) >= gdStroke, func() call gdWrite with (done), 10);
+	end;
+end;
+
+wtIndex := 0;
+wtSteps := [
+	func(done) begin
+		GetRoot().extrasDrawer:Open();
+		call waitFor with ("guide: the Extras drawer", func() GetRoot().extrasDrawer.viewCObject, func() AddDelayedCall(done, nil, 1200), 5);
+	end,
+	call gdShot with ("extras"),
+	func(done) begin GetRoot().extrasDrawer:Close(); call done with (); end,
+	func(done) call openFromExtras with ("Writing Collector", gdSym, done),
+	call gdShot with ("agree"),
+	call gdTap with ("I agree", gdApp, func() (call gdApp with ()).page = 'details),
+	call gdShot with ("choices"),
+	func(done) begin
+		local b := (call gdApp with ()).detailsPage.scroller.styleButton:GlobalBox();
+		call tapAt with (b.left + 40, (b.top + b.bottom) div 2);
+		call waitFor with ("guide: the ways of writing", func() call pickerUp with (), func() AddDelayedCall(done, nil, 400), 5);
+	end,
+	call gdShot with ("style"),
+	call gdPick with ("print", func() (call gdApp with ()).sessionStyle),
+	// (the sentence there is ink for)
+	func(done) begin
+		local app := call gdApp with (), n := 0;
+		while n < 5000 and not StrEqual(app:Prompt(), gdSentence) do begin
+			n := n + 1;
+			app.settings.next := n;
+		end;
+		call wtCheck with ("the sentence found", StrEqual(app:Prompt(), gdSentence), app:Prompt());
+		call done with ();
+	end,
+	call gdTap with ("Start writing", gdApp, func() (call gdApp with ()).page = 'write),
+	func(done) begin PacePen(true); call gdWrite with (done); end,
+	call gdShot with ("written"),
+	call gdTap with ("Next", gdApp, func() (call gdApp with ()).settings.count = 1),
+	call gdList with ('info),
+	call gdShot with ("list"),
+	call gdPick with ("About", call gdOpen with ('aboutView)),
+	call gdShot with ("about"),
+	call gdClose with ('aboutView),
+	call gdList with ('action),
+	call gdShot with ("send"),
+	call gdPick with ("Copy to Notepad", gdNote),
+	call gdShot with ("copied"),
+	gdNotices,
+	call gdList with ('info),
+	call gdPick with ("Writer number", call gdOpen with ('sameView)),
+	call gdShot with ("same-writer"),
+	call gdClose with ('sameView),
+	call gdList with ('info),
+	call gdPick with ("Delete samples", call gdOpen with ('deleteView)),
+	call gdShot with ("delete"),
+	call gdClose with ('deleteView),
+	func(done) begin
+		(call gdApp with ()):Close();
+		GetRoot().paperroll:Open();
+		AddDelayedCall(func() begin
+			GetRoot().paperroll:?ShowFoundItem(call gdNote with (), nil);
+			AddDelayedCall(done, nil, 1000);
+		end, nil, 1000);
+	end,
+	call gdShot with ("note"),
+	func(done) begin
+		Print("guide: done, " & wtFailures & " failed");
+		HostQuit();
+	end];
+
+call walkSetup with ([2, 0, 45, 34, 14, 37], func()
+	call waitFor with ("guide: installed", func() call gdApp with (), func() AddDelayedCall(wtNext, nil, 1500), 60));
