@@ -6,7 +6,7 @@ Purpose
     prompts.txt.  The prompts are packed into one binary: a big-endian
     count, the offset of each prompt, then the prompts as one-byte text,
     each ended by a zero byte - the application takes one out with
-    ExtractCString when it is shown, so 2,827 prompts cost ~110 KB, not
+    ExtractCString when it is shown, so 2,909 prompts cost ~110 KB, not
     ~250 KB of strings.  newton/script.py compiles the source,
     newton/objects.py lays the package out.
 Inputs

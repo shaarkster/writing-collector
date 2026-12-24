@@ -117,6 +117,15 @@ def word_groups(rng, books):
     return out
 
 
+def phone(area, half, last):
+    """A phone number nobody can have: the exchange 211, which no area code
+    gives out, or 555-0100 to 0199, kept for fiction.  Never a toll-free area
+    code (there 211 may be real) or one like 911: the next one is taken."""
+    if area % 100 == 11 or area in (800, 822, 833, 844, 855, 866, 877) or 880 <= area <= 889:
+        area = 890 if 880 <= area <= 889 else area + 1
+    return "Phone: (%d) %s" % (area, "211-%04d" % last if half % 2 else "555-01%02d" % (last % 100))
+
+
 def notes(rng, count):
     months = ["January", "February", "March", "April", "May", "June", "July", "August",
               "September", "October", "November", "December"]
@@ -135,7 +144,7 @@ def notes(rng, count):
         elif k == 1:
             out.append("%s %d, %d" % (rng.choice(months), rng.randint(1, 28), rng.randint(1990, 2030)))
         elif k == 2:
-            out.append("Phone: (%d) %d-%04d" % (rng.randint(200, 989), rng.randint(200, 989), rng.randint(0, 9999)))
+            out.append(phone(rng.randint(200, 989), rng.randint(200, 989), rng.randint(0, 9999)))
         elif k == 3:
             out.append("%d %s %s, Apt %d" % (rng.randint(1, 999), rng.choice(streets), rng.choice(kinds), rng.randint(1, 40)))
         elif k == 4:

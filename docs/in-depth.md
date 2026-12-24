@@ -59,12 +59,12 @@ of a sentence not yet passed with Next is dropped), and opening the
 application again goes straight to the details page and on from the
 sentence after the last.
 
-The prompts (`prompts.txt`, 2,827, made by `makeprompts.py`; regenerate,
+The prompts (`prompts.txt`, 2,909, made by `makeprompts.py`; regenerate,
 don't edit; plain ASCII, as `build.py` checks) are short enough for a MessagePad's screen and of four kinds:
 
 | Kind | How many | From |
 |---|---|---|
-| Sentences written for the package | 161 | `own-sentences.txt` (every letter, the digits and the common marks often; a quarter Newton-style notes) |
+| Sentences written for the package | 243 | `own-sentences.txt` (every letter, the digits and the common marks often; many Newton-style notes; decades, years and larger numbers, which readers often get wrong; prices, times and short questions) |
 | Short sentences from public-domain books | 1,680 | Project Gutenberg's Aesop, Grimm, Peter Pan, Oz, Tom Sawyer, Treasure Island, Pride and Prejudice and Sherlock Holmes: five to twelve words, plain marks, no dialect spellings, none sharing four words with the recognizer's test passages (Alice, which they come from, is not used) |
 | Word groups | 586 | the 858 words the books use most, in threes; first names in threes and cities in threes (`words/`, written out for this) |
 | Notes | 400 | made by the script: times, dates, phone numbers, prices, addresses, shopping and to-do lines |
@@ -73,7 +73,7 @@ don't edit; plain ASCII, as `build.py` checks) are short enough for a MessagePad
 
 Each writer goes through them in an order of their own: from a random
 place, with a random step (a prime the list's length is not a multiple
-of), both kept in the settings entry, so 2,827 prompts pass before one
+of), both kept in the settings entry, so 2,909 prompts pass before one
 comes back and two writers rarely write the same ones side by side.
 
 ## What is kept
@@ -257,7 +257,7 @@ The same source always gives the same bytes. The parts:
 - `build.py`, which packs `prompts.txt` into one binary - a count, each
   prompt's offset, then the prompts as one-byte text, each ended by a zero
   byte; the application takes one out when it is shown (`ExtractLong`,
-  `ExtractCString`), so 2,827 prompts are ~110 KB rather than ~250 KB of
+  `ExtractCString`), so 2,909 prompts are ~110 KB rather than ~250 KB of
   strings.
 
 The compiler was written from Apple's published formats. On 2026-12-23 its
