@@ -70,7 +70,7 @@ don't edit; plain ASCII, as `build.py` checks) are short enough for a MessagePad
 | Kind | How many | From |
 |---|---|---|
 | Sentences written for the package | 243 | `own-sentences.txt` (every letter, the digits and the common marks often; many Newton-style notes; decades, years and larger numbers, which readers often get wrong; prices, times and short questions) |
-| Short sentences from public-domain books | 1,668 | Project Gutenberg's Aesop, Grimm, Peter Pan, Oz, Tom Sawyer, Treasure Island, Pride and Prejudice and Sherlock Holmes: five to twelve words, plain marks, no dialect spellings, none sharing four words with the recognizer's test passages (Alice, which they come from, is not used) |
+| Short sentences from public-domain books | 1,668 | Project Gutenberg's Aesop, Grimm, Peter Pan, Oz, Tom Sawyer, Treasure Island, Pride and Prejudice and Sherlock Holmes: five to twelve words, plain marks, no dialect spellings, none sharing four words with the recognizer's test passages |
 | Word groups | 573 | the 858 words the books use most, in threes; first names in threes and cities in threes (`words/`, written out for this) |
 | Notes | 400 | made by the script: times, dates, phone numbers, prices, addresses, shopping and to-do lines |
 
@@ -166,7 +166,7 @@ button.
 ## Getting the samples
 
 The writer's ways are on the Action button - Mail, Beam and Copy to
-Notepad; `dock.py --soup` and the log are ours, for our own devices.
+Notepad; `dock.py --soup` and the log belong to newton-re, for the project's own devices.
 `fromlog.py` reads them all (a sample that comes more than one way - the
 same writer, number and sentence - is kept once).
 
@@ -197,7 +197,7 @@ built before then still breaks them.
   note) until the action is over, and 30 finely drawn samples then ran out of
   memory (error -48216, on Einstein, 2026-12-24).
 
-- **Mail** (the Action button, on any Newton with a mail transport: ours,
+- **Mail** (the Action button, on any Newton with a mail transport: newton-re's,
   or a MessagePad's with an Internet mail client).  The target
   (`GetTargetInfo`) is the samples not yet mailed, ten at most - when all
   have been, the last ten again - and the format, `hcFormat` (registered
@@ -236,7 +236,7 @@ built before then still breaks them.
   asks for `ItemCompletionScript`, which marks them sent once the beam has
   gone and leaves a failed one's as they were - a MessagePad's samples gathered on the
   one that sends the mail or docks.
-- **Our own devices:** newton-re's `tools/dock/dock.py --soup
+- **The project's own devices:** newton-re's `tools/dock/dock.py --soup
   HWCollect:cmrichmond -o samples.nsof --connect HOST:PORT` (or `--spawn` a newton) docks as the
   Newton Connection does - Connect tapped in the Connection application -
   and copies the soup from every store that has it ('snds') into one NSOF
@@ -272,7 +272,7 @@ The same source always gives the same bytes. The parts:
 The compiler was written from Apple's published formats. On 2026-12-23 its
 package was compared with the one newton-re's separate compiler made of the
 same source: all 75 functions had the same instructions, but for a value loaded
-and dropped at once, which ours leaves out, and how the locals are numbered.
+and dropped at once, which this one leaves out, and how the locals are numbered.
 
 The package's flags are 0, so a Newton keeps it compressed on its store.
 Notes for editing `app.ns`: a declared child view (a `stepAllocateContext`

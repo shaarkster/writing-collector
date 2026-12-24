@@ -12,7 +12,7 @@ The Writing Collector shows you a short sentence, you copy it with your pen, and
 - A pen or stylus.
 - The file `HWCollect.pkg`, about 150 KB.
 
-The app has been used in Einstein and in our own Newton software. **It has not been tried on a real Newton yet.**
+The app has been used in Einstein and in newton-re (a rebuilt version of the Newton software). **It has not been tried on a real Newton yet.**
 
 The pictures show a MessagePad 2000's screen. Yours may be larger or smaller, but the buttons are the same.
 

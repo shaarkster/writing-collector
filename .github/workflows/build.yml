@@ -1,0 +1,43 @@
+# Every push: the tests, and the package and the guide built.  A tag vN: they become the release vN.
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 run_tests.py
+      - run: python3 build.py -o build/HWCollect.pkg
+      - name: The guide as a PDF
+        run: |
+          sudo apt-get update -q && sudo apt-get install -qy libpango-1.0-0 libpangoft2-1.0-0 fonts-noto-core
+          python3 -m venv /tmp/pdf && /tmp/pdf/bin/pip install -q markdown weasyprint
+          /tmp/pdf/bin/python docs/guide_pdf.py
+      - run: sha256sum build/*.pkg build/*.pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: writing-collector
+          path: |
+            build/*.pkg
+            build/*.pdf
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: writing-collector
+      - run: gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "Writing Collector ${GITHUB_REF_NAME#v}" --generate-notes *.pkg *.pdf
+        env:
+          GH_TOKEN: ${{ github.token }}

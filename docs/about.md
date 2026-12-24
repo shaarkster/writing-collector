@@ -1,6 +1,6 @@
 # About the Writing Collector
 
-The Writing Collector is a small Newton app that lets people give samples of their handwriting. This page explains what it does, why we made it, how it works and how it has done so far. For the technical details, read [its own page](in-depth.md).
+The Writing Collector is a small Newton app that lets people give samples of their handwriting. This page explains what it does, why it was made, how it works and how it has done so far. For the technical details, read [its own page](in-depth.md).
 
 It describes the app as it was on 22 December 2026; the word lists and the way it is built were replaced the day after.
 
@@ -9,10 +9,10 @@ It describes the app as it was on 22 December 2026; the word lists and the way i
 ## In brief
 
 - The app shows a short sentence. You copy it with your pen, tap **Next**, and carry on for as long as you like.
-- The writing is meant to teach handwriting readers, such as our own ink reader, to read many different people.
+- The writing is meant to teach handwriting readers, such as this project's own ink reader, to read many different people.
 - It keeps your ink and the sentence, but **not your name**. Nothing leaves the device until you send it.
 - You agree to share your writing under an open licence before anything is kept.
-- It is an ordinary Newton package of about 150 KB. The same file is meant for real Newtons, for Einstein and for our own Newton software.
+- It is an ordinary Newton package of about 150 KB. The same file is meant for real Newtons, for Einstein and for newton-re (a rebuilt version of the Newton software).
 - So far only the owner of this project has written with it. It has not been released.
 - It was written by the owner working with **Claude Code**, Anthropic's AI programming assistant. The owner decided how it should look and work, and tested it by hand. Claude Code wrote the program and its automatic tests.
 
@@ -20,15 +20,15 @@ It describes the app as it was on 22 December 2026; the word lists and the way i
 
 A handwriting reader learns from examples. To read people it has never met, it needs examples from many different hands.
 
-Those examples are hard to find. Many handwriting collections may only be used for research, or not in anything that is sold. Most of the free ones hold single letters, not whole words. And we know of none written on a Newton.
+Those examples are hard to find. Many handwriting collections may only be used for research, or not in anything that is sold. Most of the free ones hold single letters, not whole words. And none is known that was written on a Newton.
 
-So we thought of asking Newton users themselves. They already have the device and the pen, and many still care about it. If enough of them write a few sentences each, the result could be a free collection that helps everybody, not only this project.
+So the idea was to ask Newton users themselves. They already have the device and the pen, and many still care about it. If enough of them write a few sentences each, the result could be a free collection that helps everybody, not only this project.
 
-**How much writing would help?** These are our own rough estimates:
+**How much writing would help?** These are rough estimates:
 
 | Goal | Writers | Each |
 |---|---|---|
-| Add variety to the free collections we already use | 30 to 50 | 300 to 500 words, about 20 to 30 minutes |
+| Add variety to the free collections already in use | 30 to 50 | 300 to 500 words, about 20 to 30 minutes |
 | A collection good enough on its own | 150 to 200 or more | about 500 words, in two sittings |
 
 The number of **different people** matters more than how much each one writes.
@@ -115,7 +115,7 @@ The samples are turned into plain text, so that any mail program can carry them.
 | Idea | Where it came from |
 |---|---|
 | Ask people to copy known sentences | How many handwriting collections have been made |
-| Ask Newton users, and use an open licence | Talks between the owner and Claude Code about what our ink reader needed |
+| Ask Newton users, and use an open licence | Talks between the owner and Claude Code about what the ink reader needed |
 | Ask for print or cursive each time | The owner |
 | Put the buttons just above the writing area | The owner, after using it on a tablet |
 | Copy to Notepad | The owner, who pointed out that people will not want to install special tools |
@@ -124,19 +124,19 @@ The samples are turned into plain text, so that any mail program can carry them.
 
 ## Device by device
 
-| Device | What we tried | How it worked out |
+| Device | What was tried | How it worked out |
 |---|---|---|
 | **reMarkable Paper Pro Move** | Real writing, several versions of the app | Works well. More than 50 sentences written by 20 December. |
 | **Boox Note Mini C** | Installing it, writing and copying to the Notepad | Works. The newest version is installed. |
 | **Einstein on a Linux laptop** | A few sentences with a mouse or trackpad, copied out as notes | The app works. The writing came back correctly on the computer. A mouse is not suitable for real samples. |
 | **Einstein on the Boox** | Three sentences written with a real pen and copied to the Notepad | Works well. The ink looked good, and all of it was saved. |
-| **Linux laptop** | Automatic tests of our own Newton software | They pass. They cover writing, saving, copying, beaming and the mail text. |
+| **Linux laptop** | Automatic tests of newton-re | They pass. They cover writing, saving, copying, beaming and the mail text. |
 | **A real MessagePad or eMate** | Nothing yet | It should work, because the app uses only what NewtonOS 2 offers. That is not proven. |
 
 ## Lessons along the way
 
 - **Smaller is kinder.** The first version was 262 KB, which is slow to install on a real Newton. Storing the sentences more compactly brought it down to about half, before later features were added.
-- **Logs can lose ink.** At first we collected samples from a log file, and the two longest came out cut short. The Newton's own storage had them complete. We now rely on that, and have fixed the log as well.
+- **Logs can lose ink.** At first samples were collected from a log file, and the two longest came out cut short. The Newton's own storage had them complete. The collector now relies on that, and the log has been fixed as well.
 - **Fast writing needs care.** After a stroke, the Newton can ignore the next one if it follows very quickly. The app now takes every stroke directly, so none are lost.
 - **Real use finds what tests miss.** On the tablet, one button turned out to be off the page. Sideways, the app would not start at all. Both have been corrected.
 
@@ -157,7 +157,7 @@ The samples are turned into plain text, so that any mail program can carry them.
 5. **Add German,** with sentences that use ä, ö, ü and ß. This needs German speakers to check the text and to write.
 6. **Train the ink reader on the new writing,** and keep some writers apart to test it fairly.
 
-Whether enough people will take part is an open question. Even a few dozen would show us how the ink reader copes with handwriting other than its owner's.
+Whether enough people will take part is an open question. Even a few dozen would show how the ink reader copes with handwriting other than its owner's.
 
 ## Credits
 

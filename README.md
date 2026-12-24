@@ -15,6 +15,17 @@ not yet on a real Newton.
   choice and your privacy.
 - [In depth](docs/in-depth.md): what is kept, the formats, the tests.
 
+## Get it
+
+The package, `HWCollect.pkg`, and the user guide as a PDF are with each
+[release](https://github.com/shaarkster/writing-collector/releases).
+
+## Status
+
+The app is **new, and not yet tried on a real Newton**. It is a hobby project, not a commercial product: it is
+provided as is, without any warranty (see the [licence](LICENSE)), and there is
+no promise of support. Reports are welcome, and are looked at as time allows.
+
 ## Build it
 
 You need Python 3.9 or later, and nothing else:
