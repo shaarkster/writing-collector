@@ -125,5 +125,21 @@ class Streams(unittest.TestCase):
                 nsof.decode(data[:n])
 
 
+class Prompts(unittest.TestCase):
+    def test_not_to_ask(self):
+        never = build.not_to_ask()
+        for bad in ("He killed it.", "The Savages came", "It was a good lay.", "Drunk again"):
+            self.assertTrue(never.search(bad), bad)
+        for good in ("Buy glasses", "Our skilled class", "Essex, Sussex", "A good layer of paint"):
+            self.assertFalse(never.search(good), good)
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "p.txt")
+            with open(path, "w") as f:
+                f.write("A fine day.\nHe killed it.\n")
+            with self.assertRaises(SystemExit):
+                build.prompts(path)
+        self.assertGreater(len(build.prompts(os.path.join(build.HERE, "prompts.txt"))), 2000)
+
+
 if __name__ == "__main__":
     unittest.main()

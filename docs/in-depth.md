@@ -59,21 +59,26 @@ of a sentence not yet passed with Next is dropped), and opening the
 application again goes straight to the details page and on from the
 sentence after the last.
 
-The prompts (`prompts.txt`, 2,909, made by `makeprompts.py`; regenerate,
+No prompt has a word or phrase of `words/not-to-ask.txt` (slurs, the old
+books' words for peoples, killing, insults, drink and drugs):
+`makeprompts.py` leaves such sentences out and `build.py` builds no package
+with one.
+
+The prompts (`prompts.txt`, 2,884, made by `makeprompts.py`; regenerate,
 don't edit; plain ASCII, as `build.py` checks) are short enough for a MessagePad's screen and of four kinds:
 
 | Kind | How many | From |
 |---|---|---|
 | Sentences written for the package | 243 | `own-sentences.txt` (every letter, the digits and the common marks often; many Newton-style notes; decades, years and larger numbers, which readers often get wrong; prices, times and short questions) |
-| Short sentences from public-domain books | 1,680 | Project Gutenberg's Aesop, Grimm, Peter Pan, Oz, Tom Sawyer, Treasure Island, Pride and Prejudice and Sherlock Holmes: five to twelve words, plain marks, no dialect spellings, none sharing four words with the recognizer's test passages (Alice, which they come from, is not used) |
-| Word groups | 586 | the 858 words the books use most, in threes; first names in threes and cities in threes (`words/`, written out for this) |
+| Short sentences from public-domain books | 1,668 | Project Gutenberg's Aesop, Grimm, Peter Pan, Oz, Tom Sawyer, Treasure Island, Pride and Prejudice and Sherlock Holmes: five to twelve words, plain marks, no dialect spellings, none sharing four words with the recognizer's test passages (Alice, which they come from, is not used) |
+| Word groups | 573 | the 858 words the books use most, in threes; first names in threes and cities in threes (`words/`, written out for this) |
 | Notes | 400 | made by the script: times, dates, phone numbers, prices, addresses, shopping and to-do lines |
 
     python3 makeprompts.py --book pg16.txt --book pg21.txt ... --leave-out handwriting-passage.txt
 
 Each writer goes through them in an order of their own: from a random
 place, with a random step (a prime the list's length is not a multiple
-of), both kept in the settings entry, so 2,909 prompts pass before one
+of), both kept in the settings entry, so 2,884 prompts pass before one
 comes back and two writers rarely write the same ones side by side.
 
 ## What is kept
@@ -179,14 +184,18 @@ built before then still breaks them.
 
 - **Copy to Notepad** (the Action button's own item, a `routeScripts`
   entry): every sample not yet sent goes into the Notepad as the mail's
-  text below, ten samples at most a note (fewer if a note would pass 24,000
-  characters), titled "Handwriting samples (N) - Writing Collector", and
+  text below, ten samples at most a note (fewer when their ink passes 16,000
+  bytes, `kBatchInk`, or the text 24,000 characters), titled "Handwriting samples (N) - Writing Collector", and
   is marked sent.  From there it leaves as any note does - NCX's Notes
   export on a Mac, NCU's Notepad export (text only) on Windows, or the
   Notepad's own Mail, Beam, Print - and the writer sends the text file to
   the collection however they like.  A sample is ~1.5-2 KB of text, so ten
   make a note of ~20,000 characters.  Not yet tried with NCX or NCU on a
-  real Newton.
+  real Newton.  Only one note's samples are in memory at a time, and the
+  notes and the `sent` marks are announced once, at the end: a soup change
+  announced one by one keeps each entry in memory (and the open Notepad each
+  note) until the action is over, and 30 finely drawn samples then ran out of
+  memory (error -48216, on Einstein, 2026-12-24).
 
 - **Mail** (the Action button, on any Newton with a mail transport: ours,
   or a MessagePad's with an Internet mail client).  The target
@@ -257,7 +266,7 @@ The same source always gives the same bytes. The parts:
 - `build.py`, which packs `prompts.txt` into one binary - a count, each
   prompt's offset, then the prompts as one-byte text, each ended by a zero
   byte; the application takes one out when it is shown (`ExtractLong`,
-  `ExtractCString`), so 2,909 prompts are ~110 KB rather than ~250 KB of
+  `ExtractCString`), so 2,884 prompts are ~110 KB rather than ~250 KB of
   strings.
 
 The compiler was written from Apple's published formats. On 2026-12-23 its

@@ -18,7 +18,7 @@ Output
 Invocation
     python3 build.py [-o OUT.pkg]
 """
-import argparse, os, shutil, struct, sys, tempfile
+import argparse, os, re, shutil, struct, sys, tempfile
 
 from newton.objects import pack
 from newton.script import ScriptError, Source
@@ -31,8 +31,15 @@ VERSION = 1
 DATE = 3880828800        # 2026-12-23, in seconds from 1904: fixed, so a build can be repeated
 
 
+def not_to_ask():
+    """==> a pattern of the words no prompt may have (words/not-to-ask.txt)."""
+    with open(os.path.join(HERE, "words", "not-to-ask.txt"), encoding="utf-8") as f:
+        words = [w for line in f if not line.startswith("#") for w in line.split()]
+    return re.compile(r"(?<![A-Za-z])(?:%s)(?![A-Za-z])" % "|".join(re.escape(w).replace(r"\*", "[a-z]*").replace("_", " ") for w in words), re.I)
+
+
 def prompts(path):
-    out = []
+    out, never = [], not_to_ask()
     with open(path, encoding="utf-8") as f:
         for line in f:
             line = line.rstrip("\n")
@@ -42,6 +49,8 @@ def prompts(path):
                 sys.exit("build.py: a prompt may not hold '|': %s" % line)
             if any(ord(c) > 126 or ord(c) < 32 for c in line):
                 sys.exit("build.py: a prompt must be plain ASCII: %s" % line)
+            if never.search(line):
+                sys.exit("build.py: a word nobody is asked to write (words/not-to-ask.txt): %s" % line)
             out.append(line)
     return out
 

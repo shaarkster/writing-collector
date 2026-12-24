@@ -1,2914 +1,2889 @@
 # The collection package's prompts, a line each (CC BY 4.0 with the writing;
 # the book sentences are public domain).  Made by makeprompts.py
 # --seed 1 --per-book 220 --notes 400, books: pg120.txt pg1342.txt pg16.txt pg1661.txt pg21.txt pg2591.txt pg55.txt pg74.txt; regenerate, don't edit.
-# 243 own sentences, 1680 from the books, 586 word groups, 400 made
+# 243 own sentences, 1668 from the books, 573 word groups, 400 made
 # notes.
-I have, said the Scarecrow.
-My faults, according to this calculation, are heavy indeed!
-remained small things
-air secret empty
-I will, said the man, at once show you the Lion himself.
-And she rose as she spoke.
-Cleveland, Montreal, Hamburg
-loved perhaps quickly
-Not as you represent it.
-teeth filled work
-Patrick, Gloria, David
-Hands, if possible, said the captain.
-Phone: (890) 211-9391
-Check the tire pressure: 32 psi.
-One could have heard a pin drop.
-A word from you's enough.
-Buy apples, batteries and 9 coffee.
-I know the rules, I do; I won't hurt a depytation.
-field fancy brains
-Why, we only guessed at the time.
-Wendy's heart went flutter with a sudden thrill.
-I shall be glad to have your company, said Dorothy.
-The kettle whistled and woke the cat.
-Ah, but I was recommended to you.
-Then he said: I'll tell you.
-She is a very fine-looking woman!
-The library burned down in 1906.
-set youth money
-told short him
-Oh, goody; I hope she'll let me come.
-Therefore we still have witches and wizards amongst us.
-girl house so
-Jason, Karl, Greg
-Joseph, Tara, Thomas
-She went into the kitchen, but found no one.
-The last train is at 11:47.
-You see how continually we are engaged there.
-Phone: (621) 555-0193
-Only one of these to be attempted.
-He asked him sharply: Why do you stand there gaping?
-10/9/78 - 77% done, 9 left
-I return as an enemy only to those who injured me.
-Text Sam by 5:40.
-Yes, she answered, I melted her with a bucket of water.
-Oh, shiver my soul, he cried, if I had eyes!
-It was the sleepiest of sleepy days.
-Dinner at 7:30, table for four.
-Edinburgh, Oakland, Austin
-The boys examined three of them with no result.
-beautiful taking surprise
-The kids built a fort out of boxes.
-Well, then, you take it.
-We drove north for nearly three hours.
-Lunch came to $18.75 with tax.
-To have his errors made public might ruin him for ever.
-flying sun one
-Now, said he, there's your friends, sure enough.
-Caroline, Scott, Maya
-A shake of the head.
-dead boy anything
-You are the first who have ever heard my story.
-Then what?
-This argument seemed weak enough to me.
-How far is it?
-Kitty stared at him, and Lydia exclaimed.
-Shall I cut first, or shall I sleep first?
-Every tale is not to be believed.
-And let this be a warning to you.
-What do you want to be afraid for?
-Elizabeth, Denise, Martha
-Tuesday 15 at 10:40 pm
-This one makes it sing mighty small, I'm willing to allow.
-And now I've got you, and you got to settle, you know!
-Total: $81.21 (13 items)
-June 22, 2008
-What was the last thing Peter ever said to you?
-At last Merry seemed to think a speech might help matters.
-When this was done, she had a less active part to play.
-Not a bit of it, my dear; I'm just a common man.
-It is the kiss I gave her.
+He had a happy idea.
 Total: $58.94 (4 items)
-Both held their breath and listened.
-I give my vote - death.
-The sea-cook instantly removed his pipe.
-Order 12 pencils, 3 rulers and a stapler.
-But Mary said, persuasively: Please, Tom - that's a good boy.
-You have compromised yourself seriously.
-Pipe up and let me hear it, or lay to.
-To Wendy's pain the answer that rang out this time was Yes.
-So they kept walking until Dorothy could stand no longer.
-Tom said it might be Sunday, now - maybe Monday.
-Jasmine, Maria, Mark
-Ankara, Pittsburgh, Havana
-Upon which the Wolf seized him and ate him up, saying, Well!
-Buy stamps, apples and 2 batteries.
-Dorothy listened to this speech with wonder.
-But here she comes in person to resolve our doubts.
-Lucas, Nancy, Ruth
-Was this song from the 80s or the 90s?
-Phone: (944) 555-0169
-Phone: (962) 555-0109
-It was a singular document.
-few ones thus
-132 Lake Road, Apt 26
-enemy thoughts opinion
-There was cheer in every face and a spring in every step.
-Well, here it is, said Silver.
-The dogs come and devour the bacon.
-I never killed anything, willingly, she sobbed.
-Yet it is of no value, as it entirely lacks brains.
-My locker code is 7 - 21 - 34.
-seized arms beside
-Total: $162.85 (11 items)
-Bridget, Lisa, Yvonne
-Phone: (439) 555-0116
-Tom kissed the red lips and said: Now it's all done, Becky.
-It's one of the widow's parties that she's always having.
-Jot down ideas for the next project.
-What was to be done?
-Thank you ever so much for saving my life.
-Monday 3 at 3:50 am
-Not much instruction there, said Dr. Livesey as he passed on.
-They're coming right toward the door.
-Louis, Deborah, Leslie
-Ah, he'd be a lucky one as knowed that!
-We never thought that she would have been so carried away.
-The Bull quietly addressed him: Butt away as much as you will.
-Anon he caught the word Peter.
-Just as easily as he could give me brains, said the Scarecrow.
-How can we get out again from so great a depth?
-The girl I'm going to marry won't fight.
-And now, said the squire, for the other.
-If he no longer cares for me, why silent?
-But won't they think us rather a handful?
-Did your wife hear all this?
-Meet me at 7:05, not 7:50.
-But the King Crow said: It is only a stuffed man.
-Total: $139.70 (21 items)
-He was crying - mainly from rage.
-8/20/63 - 64% done, 19 left
-Well, here - No, Ben, now don't.
-Adam, Sharon, Sophie
-That is unusual in a young girl.
-There was a splash, and then silence.
-Total: $129.94 (8 items)
-Which was taller, Father or Mother?
-And I thought Oz was a Ball of Fire, exclaimed the Lion.
-Total: $10.58 (2 items)
-Will, Vijay, Xavier
-He bore it, however, with admirable calmness.
-mark fight people
-Marseille, Melbourne, Brighton
-Sunday 17 at 1:30 am
-She ordered a lot at once.
-Rehearsal starts promptly at noon.
-I am most seriously displeased.
-I am a Woodman, and made of tin.
-Buy batteries, string and 6 jam.
-Pray enter within to talk with me.
-Buy rice, glue and 6 bread.
-Cardiff, Fort Worth, Louisville
-We held a council in the cabin.
-Joseph, Luis, Stella
-Buy string, glue and 3 oats.
-Zagreb, Brighton, Barcelona
-Don't they come after it any more?
-Leah, Dorothy, Frances
-Nicole, Julia, Chris
-Neither of them has been there.
-The Lioness laughed at them, and said: Why!
-I am very grateful to you, and shall never forget your kindness.
-That is a first-rate idea, said the Lion.
-And when the king asked him.
-Then she gave him the dry bread.
-Total: $29.01 (10 items)
-Boy, she said, why are you crying?
-Pay Kim by 3:40.
-It fell to the low 20s overnight.
-I have only one; but that one is altogether a thoroughbred Lion.
-The old clock still keeps good time.
-Tonight, when the robbers are all asleep, we will flee together.
-spirits drink times
-Utrecht, Cleveland, Las Vegas
-Tom was swimming in bliss.
-There was a great, smooth swell upon the sea.
-Oh, say you're pleased, cried Nibs.
-You both did as much as you could in planning the marriage.
-It was Dorothy, said the Lion gravely.
-My pence were duly paid, and the rest is familiar to you.
-Leeds, Auckland, Ankara
-I don't know enough, replied the Scarecrow cheerfully.
-Send the invoice to accounts@example.com.
-Did you fasten all the windows?
-What - are - you - quacking - about?
-In future, I hope we shall be always of one mind.
-What has that got to do with it?
-Heather, Jean, Connor
-The Goat readily assented and the Fox leaped upon his back.
-Yes, sir; for he had started to England just before it arrived.
-Umar, Stella, Will
-The dinner was as well dressed as any I ever saw.
-Kill me too, if you can.
-Mr. Bingley followed his advice.
-climbed husband presently
-Slow but steady wins the race.
-Anything to please you, said the old man; we can but try.
-any much cried
-Phone: (834) 555-0109
-The traveler pointed to it and said: See there!
-passing matter wild
-They had been flying apart, but they huddled close to Peter now.
-Well, you've about fixed it now, among you, continued Silver.
-The bowsprit was over my head.
-Phone: (818) 555-0136
-I'll go at once for the Golden Cap.
-922 Lake Street, Apt 37
-1/26/05 - 20% done, 3 left
-stand bad silence
-Thank the bank by 12:50.
-Peter continued to cry, and soon his sobs woke Jane.
-Sunday 14 at 7:05 am
-Come along, Toto, she said.
-I wake them up in the night to their work.
-Why don't you run and jump?
-Text Kim by 5:15.
-This case, I presume, contains the coronet.
-nobody to answered
-think going itself
-The Hare, lying down by the wayside, fell fast asleep.
-We are but preventing her from injuring another.
-He is round in the stable lane now.
-Old friends cannot with impunity be sacrificed for new ones.
-Carla, Yoko, Ahmed
-10/17/02 - 32% done, 4 left
-Misfortunes springing from ourselves are the hardest to bear.
-Indeed I have, sir, was her answer.
-A codfish, replied the voice, only a codfish.
-She thrust it away again, but with less animosity.
-Total: $104.86 (26 items)
+All right, said Holmes quietly.
 2/25/22 - 44% done, 19 left
-Quinn, Rosa and Yuki are coming too.
-Total: $168.48 (21 items)
-But how have they reached it?
-Phone: (422) 555-0129
-For God's mercy, Mr. Hands, that's why.
-The day came that had been fixed for the marriage.
-Anyhow, he never got tallow-stains from a gas-jet.
-What congratulations will then flow in!
-account light because
-Florence, Cleveland, Rotterdam
-basket above others
-But I can't make nothing out of it.
-So he lay still, and stared up into the dark.
-Becky was not to have gone home that night!
-step was would
-You have come in by train this morning, I see.
-Sho, there's ticks a plenty.
-Then a strange thing happened.
-My, but we're rich, Tom!
-Amanda, Emily, Stephen
-We've a little stranger here - he!
-river leg be
-Suppose this to be Rhodes, and leap for us.
-It don't look nat'ral to me.
-Total: $220.38 (7 items)
-The joke made everyone laugh.
-942 River Lane, Apt 10
-She sought her children, but they were nowhere to be found.
-Necessity is the mother of invention.
-The truth lies between these two extremes.
-frightened found off
-Osaka, Valencia, Las Vegas
-Then are you not really our mother, Wendy?
-Only once, some years ago.
-seven across far
-I did come - didn't you see me?
-They have therefore become very sure-footed.
+The third task was the hardest.
+Let's us go, too, Tom.
+Nothing is false; nothing is superfluous.
+Hamburg, Denver, Richmond
+True, the Tin Woodman returned.
+Thank the bank by 12:50.
+Friday 27 at 2:45 am
+The Red-Handed made no response, being better employed.
+Ask Mom by 5:15.
+That is all we are, lookers-on.
 Then too she is a perfectly natural girl.
-Rapunzel grew into the most beautiful child under the sun.
-which thinking horse
-That's why he nearly blunted my claws, said the Lion.
-Only think what an establishment it would be for one of them.
-But disguise of every sort is my abhorrence.
-Phoenix, Hamburg, Delhi
-She could not see him for he still wore his cloak.
-Are you sure you did, Tom?
-Remind me to call the plumber.
-Persuasion is better than Force.
-Sofia, Budapest, Oslo
-I had not gone a hundred yards when I reached the stockade.
-I had to shove, Tom - I just had to.
-You may rely upon my doing all that I can.
-You just wait and you'll see!
-Then you don't think I'll see him again?
-those said make
-It's awful to be tied up so.
-Our team won the match 3 to 1.
-We spotted the shadder to a dot.
-Come along with me, boys, you are keeping everybody waiting.
-Our position was utterly reversed.
-What will be our future condition if he should beget other suns?
-Raj, Karen, Raymond
-And why did you wish to see me?
-bound struck pick
-And men take care that they should.
-Let's allow the men an afternoon ashore.
-Copy the files to the backup drive.
-I really wouldn't miss your case for the world.
-Manila, Copenhagen, Anchorage
-When, at last, he came back, Dorothy asked: Have you seen Oz?
-I have no fear of you, but of the Lion.
-You'll say so, Israel when you see, said Silver.
-Does not that strike you?
+It's just the life for me, said Tom.
+Then the girl told her father all that had happened.
+your girls hear
+Tuesday the boys had the same ill luck.
+He replied, What you say is true.
+under being exactly
+I reckon I could find it - but then the bats.
+beauty written us
+Baltimore, Reno, Kansas City
+Verily, that is the way of the world.
+And the Lion would answer, No.
+It was indeed the crocodile.
+The kids built a fort out of boxes.
+Total: $29.01 (10 items)
+The Lions made this reply: Your words, O Hares!
+Dinner at 7:30, table for four.
+Sunday 14 at 7:05 am
+We drove north for nearly three hours.
+they against steps
 Well, and what news does it bring - good or bad?
-His master, sending for a leech, asked his advice.
-I envy you your beauty and your perfume.
-He's a - a - a meat dog, said the girl.
-At last she gave in and hesitatingly whispered: Let me see it.
-I have seldom heard him mention her under any other name.
+Answer all three questions if possible.
+Yoko, Diana, Eric
+Sir, you quite misunderstand me, said Mrs. Bennet, alarmed.
+broke years true
+Thursday 12 at 8:40 pm
+And the wedding was held, and the merry bells run.
+I already feel it closing in upon me.
+He bore it, however, with admirable calmness.
+used first deal
+Total: $220.38 (7 items)
+Does he never go out?
+I reckon that'll be a good one.
+It is a hat of the very best quality.
+help reached legs
+Bristol, Dublin, Johannesburg
+Ben, Ben, murmured Silver, to think as you've done me!
+Buy flour, milk and 5 jam.
+So they kept walking until Dorothy could stand no longer.
+Why were your feet so slow?
+At which the Mouse said, The great do not always prevail.
+Not as you represent it.
+January 5, 2015
+Oh, very well, Peter said, a little nettled.
+Oh, no, answered the Woodman.
+Email Dr. Lee by 10:45.
+The kettle whistled and woke the cat.
+Vera, Nicole, Marcus
+Up there were the same signs of decay.
+Thank you ever so much for saving my life.
+What is it, Mary, tell me what it is.
+Order 12 pencils, 3 rulers and a stapler.
+Thursday 21 at 5:15 am
+He gave me this advice, his companion replied.
+reason alive luck
+Yes, sir, but very quietly.
+This is indeed a mystery, I remarked.
+Then she began to cry, and knew not what to do.
+Antwerp, Santa Fe, Riga
+news spot five
+A Goat, passing by, nibbled its young tendrils and its leaves.
+She would rush to secure it.
+Meet me at 7:05, not 7:50.
+Him that wants shall get it.
+Portland, Anchorage, Rome
+Phone: (595) 211-8242
+Lima, Oslo, Rio de Janeiro
+That is the awful thing, John.
+My locker code is 7 - 21 - 34.
+I see things going, as I think, not quite right.
+The gift of a friend?
+The night was far spent.
+Of what are you talking?
+I often take advantage of the freedom which it gives.
+Victoria, Sharon, Gabriel
+before business ought
+Total: $76.70 (4 items)
+774 Maple Lane, Apt 24
+10/9/08 - 81% done, 8 left
+I have no fear of you, but of the Lion.
+Ethan, Daniel, Aisha
+Buy string, oats and 2 soap.
+What is it you mean?
+Patrick, Ethan, Vera
+Buy lemons, rice and 4 soap.
+Well, there is nothing very instructive in all this.
+Mr. Bingley followed his advice.
+Do not attempt too much at once.
+Let's allow the men an afternoon ashore.
+It fell to the low 20s overnight.
+I can't help crowing, Wendy, when I'm pleased with myself.
+With gloating eyes they watched every movement.
+The girl glanced at the words, but made no sign.
+11/14/84 - 67% done, 6 left
+She was a tidy child.
+all lives afraid
+I believe a chill struck for a moment to every heart.
+So they had to spend the night with the goose.
+I am really a wild beast, you know.
+Girls, can I do anything for you in Meryton?
+If men had all they wished, they would be often ruined.
+Surely it would not be difficult to find out.
+Of course not, answered Dorothy.
+At once the lost boys - but where are they?
+Therefore we still have witches and wizards amongst us.
+The Cat cunningly resolved to destroy this chance-made colony.
+No, good sir, replied the Lamb, I have not yet tasted grass.
+Phone: (457) 555-0165
+He sighed heavily and hastened away as fast as he could run.
+1/26/05 - 20% done, 3 left
+She shall hear my opinion.
+She went into the kitchen, but found no one.
+spirits drink times
+Soon afterwards the old goat came home again from the forest.
+240 Mill Drive, Apt 15
+Count the cost before you commit yourselves.
+some begged many
+Jason, Karl, Greg
+So this was the truth about mothers.
+sweet disappeared again
+We struck our bargain on the spot.
+I'll put another again to that, by thunder!
+Why can't you fly now, mother?
+Silver's green parrot, Captain Flint!
+There are such a lot of them, he said.
+Melbourne, Anchorage, Quebec
+The Lion alone challenged him to combat.
+How far is it?
+request expect into
+You've little enough powder already, my lads.
+He now looked exceedingly improved and uncomfortable.
+by play less
+Copenhagen, Milwaukee, Rotterdam
+Total: $94.62 (6 items)
+I know that her word is inviolate.
+I am just Tootles, he said, and nobody minds me.
+Again said the Wolf, You drink of my well.
+What'll you take for him?
+Anon he caught the word Peter.
+Simon, Sally, Kevin
+while turn feet
+The old clock still keeps good time.
+The new arrangement was quite to my liking.
+She even tried to make her heart go softly.
+Rome, Santiago, Tampa
+Happy is the man who learns from the misfortunes of others.
+Reasons of his own; that's the mainstay; as between man and man.
+Reno, Quebec, Santa Fe
+Oh, yes, sir; I have only just left him.
+And this also was given with a will.
+A man is known by the company he keeps.
+Send the invoice to accounts@example.com.
+August 27, 2002
+561 Elm Lane, Apt 16
+Mr. Sherlock Holmes, I believe?
+Sophie, Lucy, Valerie
+And now I've got you, and you got to settle, you know!
+E codice manuscripto partem secundam edidit.
+Well, try to recollect - can't you?
+Sacramento, Tucson, Bristol
+Phone: (890) 211-9391
+My faults, according to this calculation, are heavy indeed!
+The squire has been talking, after all.
+We used always to get what we wanted for ourselves.
+She had now come to the part that Peter hated.
+As for Peter, he saw Wendy once again before he flew away.
+Total: $139.70 (21 items)
+It was then that Mrs. Darling began playing again.
+336 Maple Road, Apt 26
+You see how continually we are engaged there.
+Do you know the young lady?
+There's a cyclone coming, Em, he called to his wife.
+Why, what's the matter, Tom?
+Total: $162.85 (11 items)
+275 Main Street, Apt 8
+Fill the tank before the long drive.
+Those evil-disposed Dogs have much to answer for.
+No one can get into the house without knocking.
+The passage outside was empty.
+Don't speak of it, replied Oz.
+Yes, she answered, I melted her with a bucket of water.
+Neither of them has been there.
+He replied, I had not leisure enough.
+The Sun suddenly shone out with all his warmth.
+You'll say so, Israel when you see, said Silver.
+Joseph, Luis, Stella
+Quinn, Rosa and Yuki are coming too.
+hole too wishes
+This argument seemed weak enough to me.
+Have all her friends left her?
+Newcastle, Aberdeen, Venice
+Slightly cried instantly, The Wendy lady lives.
+You just swaller some of it once - you'll see.
+Why do you seek me?
+Monday 7 at 10:15 am
+Then I am your man.
+That the writer was on board of a ship.
+But although Tom's ear tingled, his heart was jubilant.
+Yes, of course, replied Oz.
+Do not join in it.
+Phone: (830) 211-5938
+And how did I begin?
+Phone: (298) 211-0865
+It is wise to turn circumstances to good account.
+The Farmer, wishing to catch him, shut the gate.
+few ones thus
+409 Bay Street, Apt 30
+Mrs. Harper gave a sobbing goodnight and turned to go.
+Buy stamps, yogurt and 5 tape.
+Done about the same time as the bell-rope?
+Third, you wouldn't let us go at them upon the march.
+I have reasons enough, said the Bull.
+July 27, 2009
+Nibs and John were first and second mate.
+Rehearsal starts promptly at noon.
+The library burned down in 1906.
+They have therefore become very sure-footed.
+east possible you
+Precious sight, and reasons of his own, says you.
+No, she was in her night-dress.
+Yes, sir; but I do not know when that will be.
+Then furtively the percussion-cap box came out.
+live stick seemed
+follow course chair
+Buy stamps, apples and 2 batteries.
+Then you may imagine how she wept over her poor children.
+Jot down ideas for the next project.
+3/7/05 - 70% done, 11 left
+Lunch came to $18.75 with tax.
+through surprised knows
+line tears walked
+But he could not help me in any way.
+The joke made everyone laugh.
+Hassan, Ben, Katherine
+942 River Lane, Apt 10
+The upper world had called him, but would give no help.
+What did his crow sound like?
+What can I do for you, my child?
+I had something else to think of.
+He has not an ill-natured look.
+Harold, Leslie, Luis
+It would not be safe to admit him to the sheepfold.
+Was the sacred presence there?
+662 Hill Road, Apt 40
+Carla, Brian, Quentin
+I have much the best of the bargain.
+Oh, don't bring it into court!
+He supposed that summer had come, and went and sold his cloak.
+Total: $125.08 (6 items)
+Warsaw, Rochester, Richmond
+Immediately they heard a loud, piteous cry.
+Then you don't think I'll see him again?
+I know you've got that ship safe somewheres.
+1/4/23 - 15% done, 2 left
+And he seemed very much relieved.
+Because that isn't the way we Lions do these things, he replied.
+The children have been wanting me this half hour.
+Total: $168.48 (21 items)
+Our team won the match 3 to 1.
+Ben's a good runner; few seamen run better than Ben.
+Columbus, Indianapolis, Athens
+They were terrified and wanted to hide themselves.
+But maybe they say it to themselves.
+But they are ours, Peter, yours and mine.
+The truth lies between these two extremes.
+Kitty stared at him, and Lydia exclaimed.
+lost number as
+The Lion was also puzzled to know what was wrong.
+Copy the files to the backup drive.
+Is it not so, Mrs. Bennet?
+man led without
+McCarthy kept two servants - a man and a girl.
+I have no arms, and carry nothing but this one brass trumpet.
+They walked back to the road.
+Buy stamps, milk and 4 lemons.
+Louisa, you will not mind my waking Mr. Hurst.
+Buy string, soap and 7 yogurt.
+6/3/61 - 61% done, 16 left
+I had not gone a hundred yards when I reached the stockade.
+Amanda, Emily, Stephen
+11/3/24 - 94% done, 14 left
 Halfway up the hill we stopped to rest.
 Could it be true?
-77 Bay Lane, Apt 4
+Then he made my nose and my mouth.
 Phone: (686) 555-0131
-Soon afterwards the old goat came home again from the forest.
-Exit 23 is about 14 miles away.
-Leeds, Winnipeg, Albany
-Phone: (538) 211-3566
-Buy lemons, jam and 8 milk.
-The stadium holds 40,000 people.
-The Hare was comforted in her death, and expiring said, Ah!
-Visit the bank by 7:15.
-Kim, Nina, Jeremy
-Well, he said with an oath, it's not forever.
-Genoa, Osaka, Casablanca
-Total: $109.33 (15 items)
-You don't want to see.
-Hold your tongue, John, his father rapped out.
-Total: $12.72 (19 items)
-The car is listed at $7,500.
-moved easily but
-Buy yogurt, stamps and 7 batteries.
-Can you deny that you have done it?
-Can it be possible that he will marry her?
-Can you lend me $10?
-Sean, Martin, Peter
-They walked carefully through the china country.
-11/14/84 - 67% done, 6 left
-Antwerp, Seoul, Kansas City
-We shall go tomorrow morning, returned the Scarecrow.
-She looks sickly and cross.
-And this is your real opinion!
-What is that?
-All the beasts came to visit their king, except the Fox.
-3/7/05 - 70% done, 11 left
-talking alone trouble
-Do not join in it.
-Buy lemons, envelopes and 9 jam.
-White rats, cried Nibs, inspired.
-Now will I pronounce thy sentence.
-In a tremble they opened the street door.
-Evil companions bring more hurt than profit.
-How could they have decoyed him down there?
-box believed often
-whether present till
-Ah, Merry, remarked Silver, standing for cap'n again?
-engaged come pretty
-When the little girl saw them coming she was afraid.
-An Ox gave him this kindly warning: O unhappy creature!
-Yes, sir; but I do not know when that will be.
-And she handed the basket to the Scarecrow.
-four not did
-I wanted to see what was up - they sneaked along so.
-Cincinnati, Hanoi, Florence
-Is $25 enough for a gift?
-wonder understand own
-likely agreed ate
-Ah, if he could only die temporarily!
-Ivan, Quinn, Nadia
-I am the fiddler who has lived with you in the hut.
-Don't mind Mr. Joker, said the Princess to Dorothy.
-Then I do not think that I need to detain you longer.
-Nothing is false; nothing is superfluous.
-Clouds rolled in over the mountains.
+She sought her children, but they were nowhere to be found.
+Total: $143.12 (30 items)
+4/4/41 - 88% done, 1 left
 If an enemy, why do you fawn on me?
-Chicago, Aberdeen, Portland
-Now, what did you gather from that woman's appearance?
-They rode back and announced this to the king.
-Oh, Tom, you didn't make any marks!
-I'll stay here a bit, he continued.
-The Horse was wounded and fell dead on the battlefield.
-A squirrel buried nuts in the lawn.
-What you going to do with yourn, Tom?
-gold already thought
-662 Hill Road, Apt 40
-That is the awful thing, John.
-With Tink in the house we built for Wendy.
-Here is a very fashionable epistle, I remarked as he entered.
-I am just Tootles, he said, and nobody minds me.
-Such a charge is absurd to anyone who really knows him.
-Children are not to be blamed for the faults of their parents.
-The silences widened; the expectoration marvellously increased.
-Those who seek to please everybody please nobody.
-Total: $43.57 (22 items)
-sir judge woman
-Edith, Scott, Arthur
-But he was far too proud for that.
-With gloating eyes they watched every movement.
-I am quite ready; it is you for whom I am waiting.
-Phone: (277) 211-1779
-I could see the waves boiling white under her forefoot.
-As low as you can, he answered; I have excellent ears.
-A pair, by the sound, said he.
-She told me to ask you.
-Take the road to the South and you will soon reach it.
-crying woods day
-The fog lifted by mid-morning.
-I already feel it closing in upon me.
-Perth, Turin, Bangkok
-They had never been worn, my mother said.
-It is a hat of the very best quality.
-I never thought of that.
-Of what are you talking?
-Ingrid, Angela, Doug
-Miss Irene, or Madame, rather, returns from her drive at seven.
-stop their read
-But no such recollection befriended her.
-Just you mention them words to your squire, Jim, he went on.
-She called them one after another by name, but no one answered.
-But that bid for glory was a failure.
-Of course not, answered Dorothy.
-Indianapolis, San Francisco, Lagos
-Book flights for the 3rd and the 17th.
-107 Oak Road, Apt 1
-Grandpa told us stories by the fire.
-I know you, you scoundrel!
-The watch was all forward looking out for the island.
-You'll come and live with me.
-Thank Ana by 7:05.
-The anchorage is on the south, behind an islet, I fancy?
-And I should get no heart, said the Tin Woodman.
-She seems a clever craft; more I can't say.
-What are you talking about?
-Sir, you quite misunderstand me, said Mrs. Bennet, alarmed.
-Draft the agenda for Monday's meeting.
-The sun beat full upon them.
-That's all right, said the Scarecrow.
-Jenny's new address is 9 Oak Lane.
-Thursday 12 at 8:40 pm
-Kiev, Cologne, Rotterdam
-wings world therefore
-But do not be cast down.
-mine among shot
-Buy candles, lemons and 5 oats.
-Well, much good may it do them!
-Evil wishes, like chickens, come home to roost.
-Your sister I also watched.
-I was only made day before yesterday.
-The parade starts on Main Street.
-It was his hour of triumph.
-902 Bay Road, Apt 4
-I know that her word is inviolate.
+Thursday 24 at 8:30 am
+The stadium holds 40,000 people.
+How strange must it appear to him!
+Mr. Collins is perfectly natural, and perfectly alive.
+But it's so dim, now.
+I wanted to see what was up - they sneaked along so.
+The sea-cook had not gone empty-handed.
+Pay Kim by 3:30.
+And we have been told that Oz is a good Wizard.
+They go on with their recollections.
 But he might be a bachelor.
-So this was the truth about mothers.
-Buy lemons, bread and 9 candles.
-Total: $125.08 (6 items)
-The train to Boston leaves at 9:05.
-They're p'inted right, this time.
-An Ape undertook to adjudge the matter between them.
-Buy flour, milk and 5 jam.
-The chess club meets on Wednesdays.
-What I say is, when?
-But he could not help me in any way.
-Then her head nodded, oh, so gracefully.
-But the grandmother saw what was in his thoughts.
-And the wedding was held, and the merry bells run.
-And yet a third time he sighs, said Smee.
-So it is, Michael said, but not with much conviction.
-She could think only of her letter.
-request expect into
-Of course her kennel was in the nursery.
-Must I call you a liar as well as a thief?
-Meet at the north entrance of the park.
-fine replied went
-Neil, Sally, Paul
-It was Smee who tied her to the mast.
-age meet ground
-I smote seven at one blow.
-Cologne, Washington, Kyoto
-One of these lucky beings was neighbour Hans.
-There is only one thing in the world I am afraid of.
-your girls hear
-Now there was once a maiden whose name was Jorinda.
-Stockholm, Cape Town, Jakarta
-children glad say
-Penny, Bruce, Anna
-To be sure they could, cried the Scarecrow.
+He was at work again.
+Why, I guess so, Dorothy answered.
+Much I care, returned the doctor.
+Well, then, you take it.
+Can you lend me $10?
+If words suffice not, blows must follow.
+And he took my hand in his large firm grasp.
+But no such recollection befriended her.
+Well, I don't see why I oughtn't to like it.
+Are there any other lions in this forest?
+I am most seriously displeased.
+What is that?
+Is it that the level way through the desert is closed?
+We've quite a surprise for you too, sir, he continued.
+Surprise was the least of all her feelings on this development.
+The hands know it, sir, returned the captain.
+Then she sat upon a settee and watched the people dance.
+The best way will be to toss for it.
+look raised middle
+He received them kindly, lighted a fire, and warmed them.
+His master, sending for a leech, asked his advice.
+Oh, that I knew how it was!
+Both of the performers appeared on the stage.
+That is because you have no brains answered the girl.
+The speed in the meantime had strangely increased.
+Lydia, Bridget, Sharon
+Leave it alone, and it will blow over.
+She left Dorothy alone and went back to the others.
+In a moment he was out of sight.
+July 19, 2026
+Huck Finn the Red-Handed, and Joe Harper the Terror of the Seas.
+You see this other page in red ink?
+He no longer took an interest in war, nor even in piracy.
+seized arms beside
+Yes, he was, he said.
+And this was the little grey man's doing.
+Now this fairy could take any shape she pleased.
+Now stir out of this and we'll go to digging.
+quiet keep ordered
+Total: $10.58 (2 items)
+Clouds rolled in over the mountains.
+The children gazed at each other.
+It was a singular document.
+The pause was to Elizabeth's feelings dreadful.
+Why, John, you're not afraid?
+You, Livesey, are ship's doctor; I am admiral.
+Take me, returned the Kite, I am much stronger than you are.
+A squirrel buried nuts in the lawn.
+But do not be cast down.
+Remind Mom by 8:05.
+There's money in this case, Watson, if there is nothing else.
+I am grieved, indeed, cried Darcy: grieved - shocked.
+surely end if
+You know Peterson, the commissionaire?
+Tom blanched and dropped his eyes.
+Why will you think so?
+Here you are in your own family.
+You took me in completely.
+Total: $43.57 (22 items)
+The quiz has 25 short questions.
+brought saying coat
+There is not half enough straw for them to lie on.
+I don't know enough, replied the Scarecrow cheerfully.
+Ruth, Joyce, Ingrid
+If you are a friend, why do you bite me so hard?
+No, said Dr. Livesey, I don't.
+For the Wendy, said Curly.
+O Peter, don't waste the fairy dust on me.
+Buy lemons, pens and 6 bread.
+I'll show these rogues that I'm an honest woman, said my mother.
+You'll see your pal again presently, said Jones.
+The fog lifted by mid-morning.
+Then, pray consult, said Holmes, shutting his eyes once more.
+passing matter wild
+Well, and where are they now?
+I cannot let myself be seen by my people.
+Carla, Monica, Jeremy
+See my punishment: living in a kennel.
+Hugo, Hassan, Maya
+What is the matter with you?
+Buy string, glue and 3 oats.
 Friday 3 at 8:30 am
-They're just the tricks to have when we go to robbing.
-11/14/04 - 12% done, 13 left
-We saw seven deer near the woods.
-His boots, too, might be told from their traces.
-pleasant dress pulled
-Pray sit down on the sofa, said Holmes gently.
+So desiring two ends, he obtained neither.
+Call the Winged Monkeys, suggested the Tin Woodman.
+They led him to the spot where the money was concealed.
+Book flights for the 3rd and the 17th.
+Phone: (962) 555-0109
+Grandpa told us stories by the fire.
+The rock was very small now; soon it would be submerged.
+Aye, that would be Allardyce.
+About midnight Joe awoke, and called the boys.
+And you, they said, how many sons have you at a birth?
+That's as you please, sir, said the captain.
+I'll sleep all day and I'll stand watch all night.
+Jill, Dominic, Molly
+gold already thought
+Draft the agenda for Monday's meeting.
+Now you think it over.
+It's a cold night, said Holmes.
+Jenny's new address is 9 Oak Lane.
+Fatima, Zachary, Philip
+Paris, Belfast, Albany
+No, thank you, said the Fox.
+talk lying poor
+land only sound
+April 19, 2019
 when along it
+Connor, Rita, Lauren
+I'm afraid, my dear, you will have to live with us.
+The parade starts on Main Street.
+We never can get out of this awful place!
+Matthew, Adam, Todd
+Not invisible but unnoticed, Watson.
+Lydia, Karen, Angela
+How shall we punish him for such a speech?
+She looks sickly and cross.
+The train to Boston leaves at 9:05.
+Buy pens, lemons and 9 coffee.
+Then they all set out together on the way to the forest.
+The Fables thus recovered were soon published.
+The chess club meets on Wednesdays.
+And can you trust your missis?
+902 Bay Road, Apt 4
+How was it that you appeared to me as a great Head?
+Dallas, Pittsburgh, Nashville
+Anna, Joyce, Dylan
+The temptation was very strong.
+But neither could get an advantage.
+It was an anxious moment when the glass thing was withdrawn.
+Not so hasty, if you please.
+Toledo, Washington, Omaha
+And she rose as she spoke.
+Meet at the north entrance of the park.
+Umar, Stella, Will
+While they talked they heard a distant sound.
+I never saw anyone so shocked.
+The beer ran into the jug and Catherine stood looking on.
+What did they say, then, of the disappearance of these gems?
+And let this be a warning to you.
+Buy soap, tape and 7 candles.
+or leaves nearer
+When she got to the cellar stairs she saw what had happened.
+Chicago, Aberdeen, Portland
+moved easily but
+Kim, Nina, Jeremy
+Total: $245.02 (13 items)
+Go forth into the world, there you will learn what poverty is.
+James Hook, thou not wholly unheroic figure, farewell.
+west dreadful ball
+spring since saw
+merry desire gave
+any much cried
 Notes from today: budget, hiring, office move.
 Is it for me?
-If men had all they wished, they would be often ruined.
-What can I do for you, my child?
-Tink's reply rang out: Peter wants you to shoot the Wendy.
-Let them triumph over us at a distance, and be satisfied.
-I can't help crowing, Wendy, when I'm pleased with myself.
-Whether he were injured much or little, none could ever tell.
-Then tell him to stop showing off, said John.
-The young Mole said, It is a pebble.
-The fresh-crowned hero fell without firing a shot.
-The sea-cook had not gone empty-handed.
-But she found nothing there to comfort her.
-Fill the tank before the long drive.
-I have much the best of the bargain.
-Thursday 7 at 5:45 pm
-Phone: (290) 211-0211
-He prayed, he wept, he sorrowed, but all in vain.
-At Silver's polite salute he somewhat flushed.
-Thursday 28 at 3:45 pm
-2/11/94 - 8% done, 17 left
+Well, said the girl, let us go.
+After a while he perceived both giants.
+Very well, answered the little man.
+Oh, certainly, if it would give you any pleasure.
+The last train is at 11:47.
+If they all go, why we'll fight the ship.
+You did a little, Peter said carelessly, and continued to dance.
+Exit 23 is about 14 miles away.
+Only as much as we can deduce.
+And now I have a very strange experience to tell you.
+We saw seven deer near the woods.
+Is $25 enough for a gift?
+Sofia, Budapest, Oslo
+I reckon we can get along without him, per'aps.
+seven across far
 The distinction had, perhaps, been felt too strongly.
-Do not attempt to hide things which cannot be hid.
-No, I never heard of her using it.
-What is it, Mary, tell me what it is.
-I took it up and glanced at it.
-Did he take that medicine, men?
-New Orleans, Dublin, Geneva
-She was disappointed, and angry with herself for being so.
-known walk where
-Well, gentlemen, are you determined to go on this cruise?
-Ask for a window seat if you can.
-Total: $222.16 (30 items)
-He has not an ill-natured look.
-Lunch with Sam and Priya at the corner cafe.
-Aye, that would be Allardyce.
-determined glass case
-False confidence often leads into danger.
-Buy bread, flour and 3 lemons.
-And, Wendy, there are mermaids.
-How odious I should think them!
-556 Main Lane, Apt 21
-774 Maple Lane, Apt 24
-Jennifer, Jasmine, Hugo
-Now we have him, Hook shouted.
-Put the extra blankets in the closet.
-Lucas, Wendy, Patricia
-Buy pens, string and 11 batteries.
-Anna, Nicole, Michelle
-He is not really our father, John answered.
-stone same hope
-Hypocritical speeches are easily seen through.
-news spot five
-sea knowing tail
-But do not imagine that he is always here so often.
-Phone: (675) 555-0131
-Be on guard against men who can strike from a distance.
-hot let wish
-627 Bay Avenue, Apt 26
-She had now come to the part that Peter hated.
-Is this the right one?
-Indianapolis, Genoa, Dresden
-Nor had we much time left to us for thought.
-The bridge dates from the 1870s.
-Lemme see if I can lift the box.
-Jeremy, Nora, Margaret
-Now where's your Number Two?
-Reno, Quebec, Santa Fe
-This is indeed a mystery, I remarked.
-Little liberties are great offenses.
-Size 9 shoes, brown, with laces.
-That's as you please, sir, said the captain.
-He bade me go and leave the door wide open.
-Pittsburgh, Amsterdam, Karachi
-How strange must it appear to him!
-No, said Dorothy, he's made of tin.
-Anybody that'll take a dare will steal sheep.
-The next day the wife said to the shoemaker.
-It was over at last, however.
-I have not killed anything.
-Never mind the patch, exclaimed the happy Woodman.
-You say you can do it.
-Remind Kim by 10:10.
-Sherlock Holmes staggered back, white with chagrin and surprise.
-It was hours before he got to sleep.
-Don't groan so, Tom, it's awful.
-Louisville, Dallas, Belfast
-I am prodigiously proud of him.
+Check the tire pressure: 32 psi.
+Oh, I'm not afraid, replied the Scarecrow.
+Damascus, Moscow, Munich
+Do nothing without a regard to the consequences.
+At nightfall they took shelter in a thick wood.
+Elizabeth went away with her head full of him.
 brother speak watch
-Henry, Kenji, Sara
-What is the matter with you?
-Ay, ay, from various parts of the lagoon.
+They had now almost reached the town.
+Nor had we much time left to us for thought.
+Thursday 28 at 3:45 pm
+Rosa, Nancy, Jasmine
+By the way, about the bird, we were compelled to eat it.
+Suppose we call the field mice, she suggested.
+like allowed must
+We spotted the shadder to a dot.
+Was it not brave of Wendy?
+Be on guard against men who can strike from a distance.
+carrying appeared cat
+How could we ever find our way back without him?
+And where are you going?
+And she handed the basket to the Scarecrow.
+Seven long years he had worked hard for his master.
+bell piece journey
+New Orleans, Bombay, Richmond
+And this is your real opinion!
+He hasn't even begun to drink his milk, Nibs interposed.
+I know a gentleman, and you may lay to that.
+You speak up plucky, and by thunder, I've a chance!
+It's a way of speaking, said the captain.
+Email Ana by 1:00.
+She was disappointed, and angry with herself for being so.
+put breakfast silent
+Not a man among us moved.
+Ask for a window seat if you can.
+Tuesday 19 at 3:50 am
+Shanghai, Eugene, Tampa
+Lunch with Sam and Priya at the corner cafe.
+She headed nearly due south, yawing, of course, all the time.
+It is surrounded by too many dangers to please me.
+Your Majesty has indeed committed an indiscretion.
+Tuesday 18 at 4:30 pm
+There was cheer in every face and a spring in every step.
+848 Cedar Road, Apt 29
+How fairy-like does everything appear to her enchanted vision!
+Pay Kim by 3:40.
+My dearest child, she cried, I can think of nothing else.
+I'll bring it, and she was off before he could stop her.
+Put the extra blankets in the closet.
+Sid had learned his lesson days before.
+Tulsa, San Antonio, Bristol
+Ursula, Amy, Maria
+Don't make much ado about nothing.
+loved perhaps quickly
+Sylvia, Sofia, Joseph
+Ask Kim by 4:50.
+entered general tree
+Then we shall build a house round them.
+river leg be
+No, lads, no, it's the girl.
+The denial only seemed to make the thing worse for Tom.
+Is your mug empty, Slightly darling?
+Pray enter within to talk with me.
+Is this the right one?
+Buy yogurt, oats and 5 lemons.
+Soon after, the lugger doubled the point and disappeared.
+The bridge dates from the 1870s.
+The Lion was a very good comrade for one so cowardly.
+Umar, Eric, Ahmed
+Glasgow, Perth, Indianapolis
+Total: $150.72 (23 items)
+Total: $88.08 (16 items)
+You have compromised yourself seriously.
+Size 9 shoes, brown, with laces.
+You're him that never bungled nothing, you wooden-headed lubber!
+I hear a voice, said he, a young voice.
+Phone: (966) 211-4023
+When Tom awoke, Sid was dressed and gone.
+In a moment he said: It's all plain enough, now.
+11/1/21 - 40% done, 12 left
+Very nonsensical to come at all!
+I am very glad you have somebody who thinks of those things.
+Phone: (691) 211-6450
+Heather, Jean, Connor
+This they decided to do.
+With pleasure, she answered, and brought a towel at once.
+Total: $218.72 (8 items)
+The Lion abused him as a traitor.
+foot am has
+within scarcely hard
+I could hardly help laughing aloud sometimes.
+Sunday 7 at 4:45 pm
+Rita, Alice, Leslie
+Do you reckon they can be upstairs?
+That is a first-rate idea, said the Lion.
 They thanked them both.
-Phone: (770) 555-0101
-Let's us go, too, Tom.
-He sighs again, said Starkey.
-6/23/30 - 75% done, 3 left
-Total: $76.70 (4 items)
-I fail to see that anyone is to blame.
+Becky was not to have gone home that night!
+Lucas, Nancy, Ruth
+Tom, we'll never find him.
+You are the first who have ever heard my story.
+Wednesday 16 at 6:40 am
 Practice the piano for twenty minutes.
-It is easy to kick a man that is down.
-Surely no wild beast could wish a pleasanter home.
-He was trying to utter the name of his murderer.
-How do you feel now?
-Antwerp, Bologna, Memphis
+Oliver, Harriet, Martin
+Can you help me find my way?
+How could they have decoyed him down there?
+Quebec, Utrecht, Aberdeen
 Fair weather friends are not worth much.
-That was how the rum took him, added Merry.
-Roger, Denise, Elena
-If so, it is a serious case.
-It is not a common experience among employers in this age.
-around almost sense
-Phone: (267) 211-3570
+Jim Hawkins is gone, was my first thought.
+Lagos, Reykjavik, Rotterdam
+Wendy was so shocked that she exclaimed.
+They promised amply to repay him the favour which they asked.
+He looked around at the birds, but alas!
+Notoriety is often mistaken for fame.
 A warm breeze came in from the bay.
-My name is John Robinson, he answered with a sidelong glance.
-Has he deigned to add aught of civility to his ordinary style?
+I did come - didn't you see me?
+Manila, Copenhagen, Anchorage
 988 Elm Street, Apt 20
-349 River Avenue, Apt 14
+We will talk about that.
 Tomorrow should reach the 60s.
 Your conjecture is totally wrong, I assure you.
-I have been making believe.
-He sighed heavily and hastened away as fast as he could run.
-public passed meant
-They were not welcomed home very cordially by their mother.
-Who'll give me a hand up?
-And then he turned again to the mutineers.
-Because he'd just got that whack when Injun Joe done it.
+No one else, I think.
+750 Park Avenue, Apt 15
+She ordered a lot at once.
+The traveler pointed to it and said: See there!
+bound struck pick
+Meantime, he ran on, little supposing he was overheard.
+Becky's face paled, but she thought she could.
 The recipe needs a pinch of salt.
-Seoul, Auckland, Munich
-Tuesday 6 at 10:15 am
-Zurich, Adelaide, Belfast
-Yes, he was, he said.
-They were terrified and wanted to hide themselves.
+Quick - something must be done!
+Buy batteries, rice and 5 milk.
+spirit should picked
+Then you must go to the City of Emeralds.
+What was to be done?
 How is she?
-I am only a Scarecrow, stuffed with straw.
-Sir William, how can you tell such a story?
-under being exactly
-Louisville, Liverpool, Montreal
+Didn't you know water would be the end of me?
+Luckily a butcher soon came by, driving a pig in a wheelbarrow.
 But I confess they would have no charms for me.
-The Tin Woodman appeared to think deeply for a moment.
-Would your mother like you to be a pirate, Slightly?
-Your Majesty has indeed committed an indiscretion.
-Monday 27 at 7:00 am
-It is lowering to our pride.
-10/23/95 - 31% done, 8 left
+So they marched away until they came near to Dorothy.
+I say, cried John, why shouldn't we all go out?
+It is no ordinary one.
+book followed real
+Phone: (445) 555-0112
+Dorothy, Keith, Vera
 They were natural and just.
-He was so close the boys could have touched him.
-Total: $229.38 (13 items)
-Tink called out from somewhere round the corner.
-You see, but you do not observe.
-She had gained her point, and had time to consider of it.
-Now mind what I say.
-Who are you, Tom Morgan?
-But Joe's spirits had gone down almost beyond resurrection.
-I have nothing to do to-day.
-What is to become of us?
-Cancel the newspaper while we travel.
-I am really a wild beast, you know.
-another sick white
-Toledo, Washington, Omaha
-He had never had the slightest suspicion.
-Here he got a pinch, but not a loving one.
-But tell me, what did you come down to Netherfield for?
-coming water watching
-Yoko, Diana, Eric
-Pamela, Elizabeth, Erin
+Total: $167.85 (2 items)
+Did you fasten all the windows?
+And why could he not write?
+No, answered the Scarecrow; it's a lighted match.
+It is useless to talk of it.
+Then Hans goes to his mother.
+And so it's you, Ben Gunn!
+I'd no business to drink to-night.
+They were found floating near the margin by a park-keeper.
+What are men to rocks and mountains?
+worth there blue
+Meet Ana by 7:30.
+listened hair evil
+One at last put the other to flight.
+When is your turn to come?
+think going itself
+Colonel Fitzwilliam was no longer an object.
+349 River Avenue, Apt 14
 But Falada saw it all, and marked it well.
-Phone: (639) 555-0147
-You are a true friend!
-I find myself, even as I am, better off than the Elephant.
-E codice manuscripto partem secundam edidit.
-I don't like your country, although it is so beautiful.
-Don't try, my dear, he answered.
-They promised amply to repay him the favour which they asked.
-Now he declares that I am healed.
-A little too much so.
-Was it to be in church?
-I am all off colour.
-No, she was in her night-dress.
-Stuttgart, Portland, Osaka
+Jason, Olga, Aisha
+I might have passed my whole life in the farmer's cornfield.
+Phone: (245) 555-0165
+736 Pine Court, Apt 12
+June 6, 2020
+Meet Raj by 5:50.
+The Ant climbed onto it and floated in safety to the bank.
+Erin, Holly, Naomi
+June 13, 2020
+My name is Truth, she replied.
+The photograph becomes a double-edged weapon now.
+The Dog, wagging his tail, replied: O, master!
+strong unless king
+idea stay remember
+Indianapolis, Honolulu, Marseille
 I think it will be sunny tomorrow.
-How on earth - My dear fellow, I know you well.
-Nana also troubled him in another way.
+Sherlock Holmes staggered back, white with chagrin and surprise.
+themselves himself never
 They are wanted in the farm, Mr. Bennet, are not they?
-Buy coffee, soap and 4 lemons.
+It's so in all the books.
 Now, Lizzy, I think I have surprised you.
-Then I do not see the point.
-Phone: (453) 211-7077
-Joy was in every face and every heart.
-And the Lion would answer, No.
-A false tale often betrays itself.
-until do nice
-You're a pushing lad, to be sure.
-Just go there and you will see if it was he.
+July 25, 2001
+Well, I never said I was, did I?
+The Scarecrow began to grumble a bit.
+Straws show how the wind blows.
+You may depend upon my not mentioning it.
+Antwerp, Florence, Madrid
+And I'll tell you what: I'll make a man of you, Jim.
+Gordon, Claire, Richard
 How should you have liked making sermons?
 Ella hummed a tune while she worked.
-She not only abstained from beating him, but encouraged him.
-Can't let me in, Tom?
-That was a good ride, said the little girl.
-How Slightly longed to say it.
-Ask Raj by 4:30.
-The Witch of the South.
-seems way know
-Oh, you think you're mighty smart, don't you?
-Mercury soon appeared and said to him, O thou most base fellow?
-The tyrant will always find a pretext for his tyranny.
-Singularity is almost invariably a clue.
-You are too late, he cried proudly, I have shot the Wendy.
-I really don't know what to say.
-How shall we punish him for such a speech?
+Phone: (770) 555-0101
+at wrong spoke
+Erin, David, Zoe
+I dono - peep through the crack.
+See Fables of Babrias, translated by Rev. James Davies.
+He would start the very next morning.
+The Lioness laughed at them, and said: Why!
+He placed his paws on it and said, What a beautiful head!
+Give it up, and I just leaving this country forever!
+Megan, Ruth, Monica
+And did Colonel Forster appear to think ill of Wickham himself?
 The repair was only $60.
-Phone: (678) 211-0517
+February 12, 2000
 That he should even speak to her was amazing!
-He supposed that summer had come, and went and sold his cloak.
 Computers were huge in the 1940s.
-Oh, Oz could do that easily enough, declared the man.
-Can you find the way, Tom?
-Like enough it was too late or too early.
+I shall be true to Hosmer.
+Thus Cat-skin lived for a long time very sorrowfully.
+Friday 5 at 11:30 am
 Yes; he introduced us to his sister.
-Meet Raj by 5:50.
-free wanted die
-It is useless to talk of it.
-quiet keep ordered
-Let me mend it for you.
-good looked trees
+How happy my mother will be!
+ran heavy better
+I never met with anybody who delighted me so much.
+212 Mill Court, Apt 17
+This is wholly unexpected; I had not an idea of it.
+strength tell cross
 Snow is expected late on Sunday.
 Phone: (873) 211-8750
-Then you may imagine how she wept over her poor children.
-His father was an excellent man, said Mrs. Gardiner.
-Done about the same time as the bell-rope?
-Very good, said the captain.
-O Peter, don't waste the fairy dust on me.
+One of these lucky beings was neighbour Hans.
+But of course she did not mention my name to you.
+But I'm a saving soul.
+Tink called out from somewhere round the corner.
 Gift ideas: a scarf, a book, or a plant.
-While I am gone the Scarecrow will rule over you.
-Email Mom by 11:00.
-Go out of my sight.
-Buy yogurt, envelopes and 9 flour.
-Auckland, Leipzig, Spokane
-different fellow of
+Michael, Connor, Henry
+Osaka, Valencia, Las Vegas
+The least outlay is not always the greatest gain.
+Pittsburgh, Amsterdam, Karachi
+Susan, Gloria, Tim
+I am afraid I shall never have any brains, after all!
 Quarterly report due on July 1.
-Jane, Jacob, Ian
-reason alive luck
-And where mought you have come from?
+children glad say
+sea knowing tail
+Hullo, Hunter, is that you?
 Pancakes for breakfast on Saturday.
-What can we do, then?
-Where all the arrows are pointing.
-You have done all this!
-318 Park Avenue, Apt 34
-This is no bird, he said in a scared voice.
-fallen pleasure threw
-Why, it's a million times bullier than pirating.
+And I shall get my courage, said the Lion thoughtfully.
+I was only made day before yesterday.
+I trust that we are not too late, said he.
+You are learning something every day.
+Every man should be content to mind his own business.
+last been tried
 Ring the bell twice if no one answers.
-Phone: (276) 211-2526
-Tom got out a bit of paper and carefully unrolled it.
-1/4/23 - 15% done, 2 left
-black held leave
-Sunday 12 at 12:15 am
-fit started joy
-nothing flew run
-Sheila, Chris, Ivan
-They had to wait a long time before the soldier returned.
-And who may you be?
+Then all three were delighted.
+It's awful to be tied up so.
+So it is, Michael said, but not with much conviction.
+You can lump that hat if you don't like it.
+Good-day, Lord St. Simon, said Holmes, rising and bowing.
+good looked trees
+Cleveland, Montreal, Hamburg
+immediately neither love
+Henry, Mark, Priya
+Ah, you may be sure of yourself in old John's ship.
 Thanks for the lovely flowers!
-That is why there are night-lights.
-And who could it be who was her confederate?
-Dorothy felt as if she were going up in a balloon.
-Patrick, Ethan, Vera
-Because you wear silver shoes and have killed the Wicked Witch.
-Equals make the best friends.
+Leah, Dorothy, Frances
+Have you the chisel and the bags?
+saved night adventure
+How shall we get down?
+There was that in it which smote even the innocent with fear.
+Ah, but I was recommended to you.
 We camped beside a quiet stream.
 Four weeks passed away, and Jane saw nothing of him.
-I think I liked the home under the ground best of all.
-The young wife scolded him, but he said nothing and only sighed.
-Injun Joe gave a barely perceptible start.
+Call Ana by 7:05.
+Now, look at that third name.
+There only remains Mrs. Toller, who might give the alarm.
 Her flight lands at 11:40 tonight.
-Oh, I see, said the Tin Woodman.
-There is not an instant to be lost.
-Monica, Joel, Arthur
-having hands big
+Cardiff, Fort Worth, Louisville
+My name is John Robinson, he answered with a sidelong glance.
+Well, you are one, Twin.
+Phone: (834) 211-2045
 Tuesday 16 at 5:05 am
-In everything else she is as good-natured a girl as ever lived.
-When too late, he thus reproached himself: Woe is me!
-Mr. Darcy had been at her sister's wedding.
-The covetous are poor givers.
-For all the world, I was led like a dancing bear.
-Now, about the honest hands?
-Call Mom by 12:05.
-And an exceedingly interesting case it appears to be.
-Patricia, Hazel, Edith
-Madrid, Granada, Vancouver
-Accra, Eugene, Sydney
-year very instant
-Tom blanched and dropped his eyes.
-Oh, yes, sir; I have only just left him.
-388 River Court, Apt 38
-Go forth into the world, there you will learn what poverty is.
-And after the Hare said this, he ran for his life.
-yard top always
-371 Pine Street, Apt 4
-And what is your estimate of those you see around me?
-You must not suspect me.
-listened hair evil
-It is true, O Jupiter!
-We were always good friends, and now we are better.
+ears become side
+I have nothing to do to-day.
+Mr. Darcy is engaged to my daughter.
+Youth's first duty is reverence to parents.
+The watch was all forward looking out for the island.
+Pipe up and let me hear it, or lay to.
+Oh, I am a ventriloquist, said the little man.
+Oh, Tom, you didn't make any marks!
+Utrecht, Cleveland, Las Vegas
+Rome, Tampa, Hong Kong
+They had not proceeded far when they met a Lion.
+6/20/41 - 17% done, 5 left
+Some men underrate their best blessings.
 heard ago placed
-dear liked common
-before business ought
-The Ass replied, Thank you.
-Girls, can I do anything for you in Meryton?
-You are perfect to a fraction.
-Total: $52.59 (25 items)
-Here are fifty talers for you.
-Oh, I don't mind him a bit, said Dorothy.
-pride closed between
-The first edition came out in 1873.
-The Lion laughed and let him go.
-You did a little, Peter said carelessly, and continued to dance.
-Victoria, Sharon, Gabriel
-I mend pens remarkably well.
-You have been looking a little pale lately.
-I'll tell you some time - not now.
-get lips still
-Item 4: approve the new budget.
-And you promised to give me courage, said the Cowardly Lion.
-sat fall may
-10/9/08 - 81% done, 8 left
-Those evil-disposed Dogs have much to answer for.
-Her email said "see you soon!"
-That was just why it stung you, said his Mother.
+though rolled company
 discovered looking makes
-You alluded to something else.
-Please, sir, Peter explained, a lady lies very ill.
-share bottom point
-What was the colour of Mother's eyes, and so on.
-And how did I begin?
-Ask Mom by 9:40.
-I want him to give me some brains, said the Scarecrow eagerly.
-Total: $207.58 (20 items)
-She called the boy, but no one answered.
-The gift of a friend?
-show moment who
-broke years true
-Charleston, Wichita, Bergen
-I'm afraid, my dear, you will have to live with us.
-whispered during straight
-If you do all I bid you, you shall fare well.
-came lived care
-Ahmed, Julia, Phoebe
-You are a capital bird at telling the time of day.
-732 Pine Avenue, Apt 40
-while turn feet
-It is always awkward doing business with an alias.
-She went to him and put her hand on his shoulder.
-Wayne, Leah, Wendy
-392 Elm Street, Apt 36
-But until she is dead I will not grant your wish.
-2/12/74 - 86% done, 4 left
-In the agony of death, the bird exclaimed: O unhappy me!
-Walter, Megan, Michelle
-Why do you want water?
-Sunday 12 at 4:50 pm
-11/9/95 - 14% done, 2 left
-1/17/59 - 34% done, 3 left
-In quarreling about the shadow we often lose the substance.
-He now looked exceedingly improved and uncomfortable.
-Then he made my nose and my mouth.
-What did she see there?
-Better look out who you're fooling with next time.
-He took it quickly out, but it was already quite gilded.
-The Innkeeper said, Why do you howl so fearfully?
-The Lions made this reply: Your words, O Hares!
-The next day the doctors were back; Tom had relapsed.
-Then we shall build a house round them.
-All the long afternoon the village seemed empty and dead.
-Total: $45.91 (3 items)
-4/11/61 - 61% done, 1 left
-If you are a friend, why do you bite me so hard?
-The others did not hear her.
-Michael first, he said doggedly.
-If I was I wouldn't say it.
-Only as much as we can deduce.
-church neck watched
-1/25/98 - 63% done, 5 left
-Ruth, Karl, Lucy
-What weight can my blood add to the wool?
-Houston, Johannesburg, Basel
-It's jam - that's what it is.
-Ursula, Diego, Henry
-How was it that you appeared to me as a great Head?
-These pretended journeys to France were rather cumbrous.
-Wendy, remonstrated Michael, I'm too big for a cradle.
-I'll tell you first how I came to be in his power.
-There were 205 guests at the wedding.
-Verily, that is the way of the world.
-York, Jacksonville, Edinburgh
-Tom whispered: Now I'll show you something, Huck.
-6/3/61 - 61% done, 16 left
-No wind, and not a cloud in the sky.
-Do you not yourself think that he is innocent?
-Then the girl told her father all that had happened.
-We looked out, and by thunder, the old ship was gone!
-Change of habit cannot alter Nature.
+A false tale often betrays itself.
+Is this your gratitude for my attentions to you last spring?
+I reckon he's a goner.
+herself iron this
+Friday 13 at 5:10 am
+Total: $12.72 (19 items)
+Wednesday 2 at 11:10 pm
+up boys and
+lifted laughed getting
+They're p'inted right, this time.
+426 Oak Avenue, Apt 30
+The servant stood by and listened.
+How shall we cross the river?
+set youth money
+The first edition came out in 1873.
+As low as you can, he answered; I have excellent ears.
+Soon the water will be over it.
+Mercury appeared and demanded the cause of his tears.
+I mend pens remarkably well.
+Roger, Denise, Elena
+I have seldom heard him mention her under any other name.
+An Ape undertook to adjudge the matter between them.
+Item 4: approve the new budget.
 You've had plenty of time already, said the Tin Woodman angrily.
-Glasgow, Buenos Aires, Memphis
-The town was founded in 1784.
-And yet even here we may discriminate.
-It is kind of you to like a Scarecrow, he replied.
-11/15/04 - 94% done, 17 left
-A general laugh saluted her on the presentation of her son.
-ever fish more
-foot am has
-pocket length enough
+known walk where
+The Emerald City was soon left far behind.
+Meet Sam by 5:15.
+Her email said "see you soon!"
+away shut low
+35 Elm Court, Apt 13
+Mr. Darcy said very little, and Mr. Hurst nothing at all.
+Where all the arrows are pointing.
+And I shall never have a heart, spoke the Tin Woodman.
+Mates, do you hear that?
+Buy batteries, string and 6 jam.
+He felt his face, but it was cold as ice.
+Total: $222.16 (30 items)
+Damascus, Louisville, New Orleans
+The memory of a good deed lives.
+flying sun one
+something search whole
 besides handsome from
-Pay Kim by 3:30.
+Zeal should not outrun discretion.
+ever fish more
+Now we have him, Hook shouted.
+Grace, Fiona, Scott
+Phone: (818) 555-0136
+She picked him up and ran towards the balloon.
+Phone: (936) 555-0165
+yet twice family
+Sofia, Ottawa, Hanoi
+She went to him and put her hand on his shoulder.
+Ralph, Ian, Ursula
+Total: $45.91 (3 items)
+Ruth, Karl, Lucy
+They were a gang, and a rough one, too.
+Of course I cannot understand it, he said.
+Slow but steady wins the race.
+Visit the bank by 7:15.
+The Count shrugged his broad shoulders.
+Pray sit down on the sofa, said Holmes gently.
+Planudes has been exposed to a two-fold accusation.
+Andrew, Chris, Zachary
+They had to wait a long time before the soldier returned.
+Shall I cut first, or shall I sleep first?
+But as long as the Witch lives, you must remain a coward.
+Jonathan, Nancy, Zara
+He was standing there by night like one intent on doing evil.
+It was twenty-five minutes past four.
+Don't get any letters, he said contemptuously.
+Anybody that'll take a dare will steal sheep.
+Buy pens, apples and 8 rice.
+Upon which the Wolf seized him and ate him up, saying, Well!
+Cape Town, Santa Fe, Brisbane
+No sooner did Peter remember it than he heard the ticking.
+Which of you is it to be?
+Why, I give you my word, I'm sick to speak to you.
+What can I do for you?
+1/25/98 - 63% done, 5 left
+Phone: (849) 211-3921
+Singapore, Montreal, Atlanta
+Then he said: I'll tell you.
+Phone: (769) 555-0139
+I hate cow-beef; it is not tender enough for me.
+I soon found Briony Lodge.
+They opened their mouths, but the cheers would not come.
+I am also the soldier that overset your stall.
+There were 205 guests at the wedding.
+Rome, San Diego, Granada
+The names of the first two disciples were - David and Goliah!
+Alas, he would not listen.
+Would you send me to school?
+Then I do not see the point.
+But the Mouse reached his hole in safety.
+I paused where I was, with my napkin in my hand.
+All the beasts came to visit their king, except the Fox.
+Yes, indeed, answered the child.
+Accra, Anchorage, Genoa
+The town was founded in 1784.
+Miss Irene, or Madame, rather, returns from her drive at seven.
+You have had the trouble and we shall have the reward.
+Buffalo, Durban, Austin
+At eight in the morning.
+On the day appointed for the race the two started together.
+face long voice
+able companion pain
+life afterwards sudden
+And after the Hare said this, he ran for his life.
 Why is it so quiet?
 It isn't far, is it?
 That is the third one this month.
-How is all with you?
-The tom-tom, the miscreants heard Peter cry; an Indian victory!
-I'll wring his calf's head off his body with these hands, Dick!
+Iron Hans came, and already knew what had happened.
+Do you think he is a cypher, Slightly?
+But the point is, had he money?
 June 25, 2004
-But who should come in but the wolf!
-This is the estimation in which you hold me!
-I'll help you to your bed for once.
-Those lazy fellows have not even swept the cobwebs away.
-Well, there are some on the stall with the gas-flare.
+She called them one after another by name, but no one answered.
+Will you tell me how long you have loved him?
+The sea-cook instantly removed his pipe.
+Then she gave him the dry bread.
 Now really and truly it was finished.
-Total: $243.01 (2 items)
-And did Colonel Forster appear to think ill of Wickham himself?
-Leave the spare key with a neighbour.
-Buy oats, tea and 10 rice.
+Very well, answered the little man; I will get it for you.
+I am always glad to get a young person well placed out.
+Monday 2 at 5:05 am
+Phone: (801) 211-3382
 They will have nothing else to do.
-Sunday 28 at 2:20 pm
-It don't make much odds, do it, now?
-July 27, 2009
-Opera et studia Isaaci Nicholai Neveleti.
-Mr. Collins is perfectly natural, and perfectly alive.
-Belay that talk, John Silver, he said.
-January 5, 2015
-What fun it must be!
-Of course it was a Friday.
-He had not long to seek.
-He greatly lamented his fate, saying, Woe is me!
-All you need is confidence in yourself.
-Then Hans goes to his mother.
+The grass was growing under it.
+O'Brien, though still quite a young man, was very bald.
+I hardly looked at his face.
+Oh, goody; I hope she'll let me come.
+Only think what an establishment it would be for one of them.
+having hands big
+caught place danger
+To Wendy's pain the answer that rang out this time was Yes.
+Then tell him to stop showing off, said John.
+Yes, sir; for he had started to England just before it arrived.
+He took an active part in public affairs.
+Just as easily as he could give me brains, said the Scarecrow.
+Was it to be in church?
 Every winter the lake freezes over.
-Oh, I am a ventriloquist, said the little man.
-How shall we get down?
-The Scarecrow began to grumble a bit.
-full wind bird
-attention means promise
-Damascus, Louisville, New Orleans
-Granada, Omaha, Cardiff
-The name is no doubt familiar to you.
-Because that isn't the way we Lions do these things, he replied.
-All right, said Holmes quietly.
-Hamburg, Vancouver, Fort Worth
-Now, be sincere; did you admire me for my impertinence?
-Happy is the man who learns from the misfortunes of others.
+Please, Becky - I'll whisper it, I'll whisper it ever so easy.
+That's all right, said the Scarecrow.
+Osaka, Bergen, Delhi
+blow indeed felt
+wonderful friends kept
+2/11/94 - 8% done, 17 left
+Zagreb, Brighton, Barcelona
+It will very much depend upon the results of my first inquiries.
+This I hung from the ceiling by a wire, said Oz.
 You won't shake hands before I go?
-Sally, John, Nicole
-Sid had learned his lesson days before.
-Dorothy was ready to cry with disappointment.
-Oh, said Dorothy, I'm awfully sorry for you.
-Well, I never said I was, did I?
-Was it not brave of Wendy?
-close breath might
-It is far more becoming to go straight forward.
-So that's the toon, is it?
-Well, try to recollect - can't you?
-I never heard of such a thing.
-It was true; Toto had fallen down beside his little mistress.
+One day by chance he found a tame Partridge for sale.
+Now, be sincere; did you admire me for my impertinence?
+But the King Crow said: It is only a stuffed man.
+I really wouldn't miss your case for the world.
+Who are you, and why do you seek me?
+Huck said, Y-e-s - without any heart in it.
+So he turned his horse and brought her also back again.
+Olga, Rachel, Dorothy
+You mustn't be so bad.
+Where is Nana, John, and mother?
+teeth filled work
+Why do you wish to see the terrible Oz?
+No lives were lost, and we could wade ashore in safety.
+Let her go back on the labboard!
+I am perfectly serious in my refusal.
+8/15/58 - 72% done, 14 left
 The meeting moved to Friday, June 12.
-Lydia, Karen, Angela
-At last down he went into her stomach.
-Doug, Priya, Harry
+I fail to see that anyone is to blame.
+Scream as he might, it would not help him.
+645 Cedar Lane, Apt 33
 Wipe the table and stack the plates.
 398 Bay Street, Apt 31
-3/26/26 - 19% done, 1 left
-Total: $234.44 (17 items)
-The one source of danger was the gun.
-word days bread
-After a while he perceived both giants.
-Won't you tell me a story, while we are resting?
-change sight earth
+Evil tendencies are shown in early life.
+Phone: (455) 555-0135
+Nor he weren't, neither - that's the words.
+We had better bear our troubles bravely than try to escape them.
+Tonight, when the robbers are all asleep, we will flee together.
+Let him go if he wants to.
+I got to wear shoes all Sunday.
 The deposit is $500, due Friday.
-But the point is, had he money?
-Buy glue, yogurt and 3 oats.
-Buy apples, string and 8 rice.
+Perhaps you should, replied the doctor.
+Tina, Valerie, Arthur
+Buy yogurt, envelopes and 9 flour.
 Total: $20.78 (14 items)
-Are there any other lions in this forest?
-Then she turned up the light, and Peter saw.
+Sunday 11 at 11:45 pm
+No, indeed, it is not, Wendy replied with frightful emphasis.
 We will go round the park every day.
-Doesn't anyone else know you're a humbug?
+So get on my back and we will make the attempt.
 Lily wants a puppy for her birthday.
-Buffalo, Durban, Austin
-July 25, 2001
-Nice, Charleston, Naples
-284 River Avenue, Apt 37
-Say - what is dead cats good for, Huck?
+Toledo, Seoul, Wellington
+Necessity is the mother of invention.
+Havana, Manchester, Leipzig
+11/14/04 - 12% done, 13 left
+talking alone trouble
 What do I not owe you!
-Call Ana by 7:05.
+June 22, 2008
 Ask the doctor about the knee exercises.
-The Ape quickly turned to him.
-They had no heart in their sports, and gradually gave them up.
-I was now alone upon the ship; the tide had just turned.
-Buy pens, lemons and 9 coffee.
-Tokyo, Osaka, Vancouver
+August 24, 1993
+It's a mystery, replied the Lion.
+That we shall soon know, replied the doctor.
+Omaha, Kyoto, Santiago
 Grandpa tells stories of the 1940s.
 The highs will be in the 70s all week.
-What do you keep saying you will for?
-It was no wonder that no one was stirring.
-He felt his face, but it was cold as ice.
-Not the pain of this but its unfairness was what dazed Peter.
-fell shook does
-well could see
-Five against three leaves us four to nine.
-Karachi, Toledo, Manila
+behind awful jumped
+Out there fell a cascade of children's bricks.
+Geneva, Toronto, Beijing
+whether present till
+And yet even here we may discriminate.
+I don't mind it a bit.
+You've seen my snuff-box, haven't you?
+Richmond, Cincinnati, Belfast
 Buy yogurt, jam and 12 yogurt.
-How can I cross the desert?
-Lively, now, my lad; you'll want it before you've done.
-On the way they met the fox.
-Then I am your man.
-Cleveland, Singapore, Turin
-Presently he whispered: Huck, Muff Potter don't know it.
-Good-day, Lord St. Simon, said Holmes, rising and bowing.
-Phone: (691) 211-6450
-Then he shrank for fear, turned pale, and trembled.
-Well, and where are they now?
-Total: $61.68 (25 items)
-The passage outside was empty.
-I have been at work upon it all day.
-The Cat cunningly resolved to destroy this chance-made colony.
-Is it quite good form to be distinguished at anything?
-master person entirely
-The value is in the worth, not in the number.
-Use serves to overcome dread.
-When Tom found they were gone, he came out of his hiding-place.
-Pray, honest friend, said a citizen, is that Ass your own?
-It is nearly five now.
+Call Mom by 12:05.
+Was this song from the 80s or the 90s?
+I will, said the man, at once show you the Lion himself.
+Friday 18 at 7:20 am
+You have come in by train this morning, I see.
+What did she see there?
+Who are you and where are you going?
+Paula, Michelle, Irene
+yard top always
 The recipe makes 105 small cookies.
-Grace, Fiona, Scott
-Dark enough and sinister enough.
-I knew them, John said, to annoy the others.
-Rome, Santiago, Tampa
-entered general tree
-Rita, Alice, Leslie
-If you like, we'll go down and kill him.
-Buy lemons, pens and 6 bread.
-I've got it now, Wendy!
-He ticked superbly, but with one unforeseen result.
-I shall have such fun, said Peter, with eye on Wendy.
-A Goat, passing by, nibbled its young tendrils and its leaves.
-visit a slowly
-This is as dull as the doldrums.
-London, Cleveland, Bristol
-Prague, Perth, Frankfurt
-She is of a quiet nature.
-February 12, 2000
-She headed nearly due south, yawing, of course, all the time.
+Remind Kim by 10:10.
+Not much instruction there, said Dr. Livesey as he passed on.
+pieces feel dark
+How odious I should think them!
+The Workman claimed it and expressed his joy at its recovery.
+The car is listed at $7,500.
+fair nor kind
+392 Elm Street, Apt 36
+Those lazy fellows have not even swept the cobwebs away.
+down laid is
+Wichita, Cincinnati, Sofia
+And men take care that they should.
+Well, I've heard of him myself, in England, said the doctor.
+Aaron, Rachel, Robert
+Cancel the newspaper while we travel.
+Then what?
+stood high talked
+My courage always rises with every attempt to intimidate me.
+Leave the spare key with a neighbour.
+Thursday 21 at 1:45 am
+October 26, 1991
+An Ox gave him this kindly warning: O unhappy creature!
+He would be a pirate!
+Remind me to call the plumber.
+Presently he whispered: Huck, Muff Potter don't know it.
+It astonished me to see him whirl around so.
+Each is distinguished by its own special characteristics.
+coming water watching
+You have done all this!
+What other way is there in which to look at it?
+The Thief sat down beside him and talked with him.
+Casablanca, Cambridge, Ankara
+Give me your coat and umbrella, said Holmes.
+Jeremy, Nora, Margaret
+Begone from me for ever.
+Ah, yes, I shall keep the stone.
+It was one of those boys you hate.
+Starkey looked round for help, but all deserted him.
+But he does so need a mother.
+Nina, Juan, Oscar
+believe time fortune
+And the rest were all too terrified to reply.
+Wellington, Havana, El Paso
+Granada, Omaha, Cardiff
+Ah, you look on these things from another standpoint.
+318 Park Avenue, Apt 34
+And now, said the squire, for the other.
 When my eyes were opened to his real character, oh!
-Brisbane, London, Helsinki
-336 Maple Road, Apt 26
-How is such a man to be worked on?
+Both held their breath and listened.
+Anna, Nicole, Michelle
+He does not want abilities.
 Buy rice, string and 9 rice.
-Is it not so, Mrs. Bennet?
-put breakfast silent
-How did you happen to be here?
-Quick - something must be done!
-Phone: (245) 555-0165
+But why all this secrecy?
+Huck was silent while he framed a duly cautious reply.
+Buy rice, glue and 6 bread.
+It seemed to him that the noon recess would never come.
+I never thought of that.
 The bridge was closed for repairs.
 I do not deserve it.
-stood high talked
-Meet Sam by 5:15.
-Don't make much ado about nothing.
-They did not know how to look.
-Oh, all right, he said at last, and gulped.
-At once the lost boys - but where are they?
-Phone: (633) 211-1016
-I have reasons enough, said the Bull.
-4/2/71 - 89% done, 18 left
-story body mother
-848 Cedar Road, Apt 29
-Fatima, Zachary, Philip
-Total: $93.04 (4 items)
-652 Park Road, Apt 12
-He looked around at the birds, but alas!
-Total: $245.02 (13 items)
-Mark, Keith, Robin
-Saturday 1 at 6:45 am
-used first deal
-It's your turn to watch.
-Oh, no, returned the soldier; I have never seen him.
-I'd help you sail her up to Execution Dock, by thunder!
-There all hands were already congregated.
-He has more brains than he needs.
-Wendy, Barbara, Hazel
-So they marched away until they came near to Dorothy.
-Total: $83.41 (30 items)
-For them the happy hunting-grounds was now.
-Presently he stumbled upon Huck Finn the Red-Handed.
-Luke, Jack, Tim
-Oh, I'm not afraid, replied the Scarecrow.
-Phone: (942) 211-0111
-Buy stamps, milk and 4 lemons.
+Phone: (834) 555-0109
+How can we get out again from so great a depth?
+Now the charm began to work.
+What a queen she would have made!
+What - are - you - quacking - about?
+Wendy, you see, had been forgetting, too.
+Total: $57.20 (20 items)
+Then a strange thing happened.
+What do you want to be afraid for?
+At length, however, she sat up and looked about her.
+642 Oak Street, Apt 17
+Kenji, Angela, Dominic
+climbed husband presently
+10/17/02 - 32% done, 4 left
 But the princes, peers, and great men mocked at him.
+And what is your estimate of those you see around me?
+Paul, Owen, Kevin
+Now, mice, be ready, And, wheels, run steady!
+Again Hook's genius surmounted difficulties.
+As I'm sitting here, I did!
+Penny, Bruce, Anna
+Fetch ahead for the doubloons.
+But, you mark, I stand by you through thick and thin.
+They must be dreadful beasts.
+Miriam, Bruce, Raj
+Total: $243.01 (2 items)
+Phone Ana by 8:10.
+Of course her kennel was in the nursery.
+attention means promise
+473 Pine Lane, Apt 15
+Nor I my heart, declared the Tin Woodman.
+will manner least
+The sun and wind had changed her, too.
+Contentment with our lot is an element of happiness.
 Schedule: gym 6 am, work 9 to 5.
-I reckon that'll be a good one.
-wall cry men
-I am Dr. Grimesby Roylott, of Stoke Moran.
-Eli, Paul, Amy
-Perth, Dallas, Vancouver
-You may depend upon my not mentioning it.
-It was one of those boys you hate.
-And a good name too.
+The Lion replied: This statue was made by one of you men.
+stopped quite asleep
+I took it up and glanced at it.
+Presently he said: Who could have brought those tools here?
+Memphis, Berlin, Cairo
+But while he was mortal, there must be a triumph.
+Michael first, he said doggedly.
+Years rolled on again, and Wendy had a daughter.
 Remember to water the tomato plants.
-Thank you, he answered gratefully.
+Now he has got his well-deserved punishment.
 The best intentions will not always ensure success.
-face long voice
-In a moment he said: It's all plain enough, now.
-We can do nothing until seven o'clock.
+box believed often
+2/18/83 - 37% done, 6 left
+It must be in her own house.
 Yes, replied Wickham; his estate there is a noble one.
 No, indeed, I did not.
-Sunday 16 at 9:30 pm
-Yes, I have been dragging the Serpentine.
+I have, said the Scarecrow.
+You dragged them from the Serpentine?
 I'll be home by half past eight.
-The lady, I think, you have already met.
-Miguel, Aaron, Mark
-Can't you give me brains?
-Mark, Amy, Luis
+But a human body is a different matter.
+You are nothing but a big coward.
+Total: $129.48 (9 items)
+Raj, Karen, Raymond
 Thursday 8:00 - staff breakfast.
-Joyce, Ella, Nancy
+early friend dance
 Zoe played the violin at the concert.
-Why do you not go faster?
-The Hare, scared by the noise, awoke and scudded away.
-The best way will be to toss for it.
-May 21, 2013
-Tulsa, San Antonio, Buenos Aires
-The Lion, bursting out into a great rage, devoured the Ass.
-Rosa, Molly, Greg
-McCarthy kept two servants - a man and a girl.
-Meet Jack at the station at 4:15 pm.
-Wednesday 28 at 4:30 am
-With the Gardiners they were always on the most intimate terms.
-That notion was soon given over.
+You never think of anything but your own selfishness.
+But when rescued from his danger, he forgot his promise.
 He wished she had not mentioned letters.
-I am going to Oz to get my brains at last.
-And, Tom, it did do you good.
-Oscar, Nancy, Phoebe
-I do not know how I got out of the house.
-Grey-coloured woods covered a large part of the surface.
-And you know where they are.
-But he's out of all his troubles now.
-Quick, Tootles, quick, she screamed.
-Visit Raj by 7:00.
-You've seen my snuff-box, haven't you?
-That's your seven hundred thousand pounds, is it?
-east possible you
-Saturday 23 at 12:50 pm
-that carried call
-But how about Mr. Hosmer Angel?
-Omar, Pamela, Beatrice
-Why, we burned your boat.
-Thursday 11 at 11:45 am
-Then, with a pistol in either hand, I addressed him.
-And besides, look-a-here - maybe that whack done for him!
-He warn't no seaman anyhow.
-Sometimes I dream it's me that done it.
-Oslo, Toledo, Moscow
-Becky's face paled, but she thought she could.
-My name is Truth, she replied.
-Hullo, Hunter, is that you?
-One and all come help me, quick!
-Paula, Michelle, Irene
-No one else, I think.
-Mr. Gardiner left them soon after breakfast.
-Begone from me for ever.
-Total: $150.72 (23 items)
-my clear seeing
-lad answer evening
-35 Elm Court, Apt 13
-Oh, yes, said the girl, and he is a great coward, too.
-will manner least
-Oliver, Harriet, Martin
-Why do you seek me?
-Do not be in a hurry to change one evil for another.
-herself iron this
-The Weasel said that he had a special hostility to mice.
-Write a thank-you note to Aunt Grace.
-My dear Lizzy, do not give way to such feelings as these.
-Hamburg, Denver, Richmond
-Phone: (595) 211-8242
-last been tried
-To this discovery succeeded some others equally mortifying.
-Hassan, Ben, Katherine
-It and Tom's persuasions presently carried the day.
+Where did you get the seed?
+those said make
+You are perfect to a fraction.
+Atlanta, Vancouver, Rotterdam
 The matter is too serious for any hesitation.
-back shall made
+Meet Jack at the station at 4:15 pm.
+Call Dr. Lee by 8:10.
+With the Gardiners they were always on the most intimate terms.
+I had soon told my story and began to look about me.
+Did you hear that, John?
+Truly, this is the way of mankind.
+Ana, Sofia, Scott
+Total: $216.83 (27 items)
+Avoid a remedy that is worse than the disease.
+Mutiny, it was plain, hung over us like a thunder-cloud.
+I'll tell you first how I came to be in his power.
+Why, I just wouldn't stand it.
+Only one of these to be attempted.
+Visit Raj by 7:00.
+So much I'll tell you, and no more.
+They'll have a hot run, sir, returned the captain.
+young them dream
+She called the boy, but no one answered.
+longer shoes she
+Singularity is almost invariably a clue.
+It's jam - that's what it is.
+A codfish, replied the voice, only a codfish.
+Thursday 11 at 11:45 am
+But my old missis has it all by now.
+Tom pretended not to see her.
+Hands, if possible, said the captain.
+Then at last, after a long talk, they came to terms.
+The boy was called Hansel and the girl Gretel.
+Do you not see us?
+Now, Jim, she said, that key.
+Then they came and rolled the barrel towards the water.
+Phone: (942) 211-0111
+And who could it be who was her confederate?
+This is the estimation in which you hold me!
+Of course it was a Friday.
+Total: $237.89 (13 items)
+She was an inveterate experimenter in these things.
+Thursday 7 at 5:45 pm
+I return as an enemy only to those who injured me.
+Dorothy caught Toto at last and started to follow her aunt.
+air secret empty
+Joan, Rebecca, Sylvia
+So we know you are a friendly witch.
+Old friends cannot with impunity be sacrificed for new ones.
+You will tell me if you have any news to-morrow.
+It is easy to kick a man that is down.
+Write a thank-you note to Aunt Grace.
+If he no longer cares for me, why silent?
+Taipei, Rome, Brussels
+Presently she came to the apple-tree.
+On the way they met the fox.
+To this discovery succeeded some others equally mortifying.
+I am quite ready; it is you for whom I am waiting.
+Was you ever at a circus?
+My friend tore it open, and we all three read it together.
+Dresden, Santiago, Dublin
 910 River Street, Apt 21
-Surprise was the least of all her feelings on this development.
-11/3/24 - 94% done, 14 left
-The shoe is too small, and not made for you!
-And I shall get my courage, said the Lion thoughtfully.
-5/22/70 - 36% done, 15 left
-I am also the soldier that overset your stall.
-I'll put another again to that, by thunder!
+around almost sense
+farther either the
+bit trying wait
+Why don't you fall yourself?
+Leeds, Winnipeg, Albany
+came lived care
+Jim, he said at length, you saw that seafaring man today?
 Kayaks can be rented by the hour.
 What's bred in the bone will stick to the flesh.
-I could carry you in my basket.
-Phone: (769) 555-0139
-Will they reach the nursery in time?
-book followed real
-these below began
-He had a happy idea.
-And the third night he did the same.
-Wendy, you see, had been forgetting, too.
-Jupiter replied, Why do you blame me without a cause?
-Hide her, they whispered, and gathered hastily around Wendy.
-tied bring food
-If they all go, why we'll fight the ship.
-I am very glad you have somebody who thinks of those things.
-The marks are perfectly fresh.
-strange although please
-The window must always be left open for them, always, always.
-October 26, 1991
-Ah, you look on these things from another standpoint.
-I hardly looked at his face.
-I'd no business to drink to-night.
-Sacramento, Tucson, Bristol
-He was standing there by night like one intent on doing evil.
-Doug, Marcus, Roger
-laugh suddenly late
-Will you tell me how long you have loved him?
-Immediately they heard a loud, piteous cry.
-Luke, Beatrice, Rosa
-But my friend and I must have our dinners.
-Then all three were delighted.
-find road further
-Total: $197.78 (4 items)
-Straws show how the wind blows.
-None of them dare, however, to deny the merits of the ship.
+Surely no wild beast could wish a pleasanter home.
+Don't speak of it, I beg of you, replied the Woodman.
+Are none of the others girls?
+We did visit her, said the Scarecrow.
+Charleston, Wichita, Bergen
+He was seeking bigger game.
+They lived together very happily, and the queen had a son.
+It was a soft cautious tapping on the door of his tree.
+And I should never get back to Kansas, said Dorothy.
+Why, Tink, how dare you drink my medicine?
+11/9/95 - 14% done, 2 left
+But I have a way with me, I have.
+They were to be off as soon as possible.
+We must be at Briony Lodge to meet her.
+There is only one thing in the world I am afraid of.
+There was a splash, and then silence.
+July 21, 2025
+How on earth - My dear fellow, I know you well.
+So much for the servants.
+And I want him to send me back to Kansas, said Dorothy.
+Buy lemons, jam and 8 milk.
+Chloe, Leslie, Jasmine
+Bruce, Louis, Irene
+371 Pine Street, Apt 4
+Was not this some excuse for incivility, if I was uncivil?
+At length came a young fox.
+Ivan, Quinn, Nadia
+close breath might
+Talk of a pig, indeed!
+creature catch certain
+forced happened finished
+Everything is ready but you, so come with me instantly.
+Well, then, Hawkins, what in fortune were they after?
 Plant the bulbs before the first frost.
 632 Mill Court, Apt 38
-Have you heard the story?
-Now you have cut off the best part of it.
-Answer all three questions if possible.
-Thursday 24 at 8:30 am
-You were quite glad that the night-lights were on.
-I thought it was Wednesday.
-It must be done at once.
-Havana, Manchester, Leipzig
-Behind the elms that's on the edge of the grave.
-Joyce, Edith, Yvonne
-Contentment with our lot is an element of happiness.
-Damascus, Moscow, Munich
-I believe a chill struck for a moment to every heart.
-You can imagine how terrified the poor boy was!
+Tell us, squire, when you see the match, and we'll hold water.
+11/15/04 - 94% done, 17 left
+Not so much as a sorry-to-lose-you between them!
+Buy candles, lemons and 5 oats.
+And so the others had to be told.
+The smoke and shouting were enough to shake nerves of steel.
+And you know where they are.
+New Orleans, Dublin, Geneva
+Perhaps I have, but I'm scared just the same, said the Lion.
+Come along, Toto, she said.
+Hardly, said the Horse, can I resist kicking you with my heels.
+also instead turned
+What do they care for but money?
+Brisbane, London, Helsinki
 My new phone number is 555-0142.
-The Lion alone challenged him to combat.
-Samantha, Rachel, Valerie
-bit trying wait
-Silver's green parrot, Captain Flint!
-Seville, Eugene, Tokyo
+Athens, San Diego, Barcelona
+Doug, Marcus, Roger
+stand bad silence
+My lads, said he, I've given Silver a broadside.
+Hong Kong, Seoul, Tulsa
 A few weeks, he believed.
 Where are they now?
-You'll see your pal again presently, said Jones.
-Were they all fastened this morning?
-November 9, 1996
-We differ from you in one point only.
-Mr. Darcy is engaged to my daughter.
-January 26, 1996
-Total: $57.20 (20 items)
+What I expected to see.
+Do you not yourself think that he is innocent?
+Phone: (633) 211-1016
+If it enters my ear, my fate is sealed.
+Well, much good may it do them!
+Sunday 12 at 4:50 pm
+773 River Court, Apt 37
 Buy apples, oats and 4 apples.
-Sunday 11 at 11:45 pm
-able companion pain
-Phone: (445) 555-0112
-You can lump that hat if you don't like it.
-spring since saw
-She was a tidy child.
-But first you must put on the spectacles.
-Joan, Rebecca, Sylvia
-Total: $125.85 (15 items)
-And they are really to be married!
-From Elizabeth's thoughts it was never absent.
-Friday 27 at 2:45 am
-473 Pine Lane, Apt 15
-Buy string, oats and 2 soap.
-How fairy-like does everything appear to her enchanted vision!
-Give it up, and I just leaving this country forever!
-Mr. Sherlock Holmes, I believe?
-eye home sharp
-He could not speak a word for full ten minutes.
-Who are you, and why do you seek me?
-Marcus, Jill, Sara
+What has that got to do with it?
+Phone: (633) 211-0674
+Pittsburgh, Cardiff, Lisbon
+When you going to start the gang and turn robbers?
+Richmond, Denver, Dallas
+Slightly was the first to speak.
+They had no heart in their sports, and gradually gave them up.
+Oh, Oz could do that easily enough, declared the man.
+1/17/59 - 34% done, 3 left
+In everything else she is as good-natured a girl as ever lived.
+Can you deny that you have done it?
+lay direction old
+Total: $129.94 (8 items)
+The loiterer often blames delay on his more active friend.
+part grown outside
+Thursday 19 at 4:10 am
+The marks are perfectly fresh.
+Tuesday 15 at 10:40 pm
+Can it be possible that he will marry her?
+You are all very kind to me.
+Ingrid, Oliver, Arthur
 What could your Ladyship propose by it?
 Wendy, look at the turtles burying their eggs in the sand.
-Luckily a butcher soon came by, driving a pig in a wheelbarrow.
-Our mere anticipations of life outrun its realities.
-Tomorrow I start for Bristol.
-I passed the days in singing.
+New Orleans, Bangkok, London
+Anything to please you, said the old man; we can but try.
+Five against three leaves us four to nine.
+January 26, 1996
 Phone: (740) 555-0192
-We will talk about that.
-whatever tired yours
-Phone: (455) 555-0135
-But although Tom's ear tingled, his heart was jubilant.
-My fingers wait your orders.
-themselves himself never
-It will very much depend upon the results of my first inquiries.
-Fetch ahead for the doubloons.
-And this was the little grey man's doing.
-Thus Cat-skin lived for a long time very sorrowfully.
-I hope it won't hurt you.
+I tell you that he is a clever and dangerous man.
+an save arm
+Go out of my sight.
+Well, here - No, Ben, now don't.
+You alluded to something else.
+whispered during straight
+His boots, too, might be told from their traces.
+We'll do them yet, and he sprang to his feet.
+Seville, Eugene, Tokyo
+They must obey the wearer of the Cap.
 Next dentist visit is March 4 at 10 am.
-Are none of the others girls?
+I want always to be a little boy and to have fun.
 Elizabeth replied that it was.
-Remind Mom by 8:05.
-Gwen, Lucas, Sandra
-She will follow wherever Lydia leads.
-Cologne, Beijing, San Francisco
-That the writer was on board of a ship.
-Phone: (466) 211-2477
+sitting twenty how
+Vijay, Sandra, Kyle
+father ready about
+Bridget, Lisa, Yvonne
+It is introspective, and I want to introspect.
+Buy glue, yogurt and 3 oats.
 How are they even to be discovered?
-This is wholly unexpected; I had not an idea of it.
-Manila, Leipzig, Tokyo
+It is from Miss Bingley, said Jane, and then read it aloud.
+Antwerp, Bologna, Memphis
 1/20/69 - 48% done, 1 left
-longer shoes she
-some begged many
-Yes, and a quick way out of our troubles, replied the Lion.
+pride closed between
+You can imagine how terrified the poor boy was!
+with happy plain
 Let Wickham be your man.
 Total: $199.87 (9 items)
-The girl glanced at the words, but made no sign.
-April 19, 2019
-Paris, Buffalo, Bombay
-reach gate none
-Ralph, Ian, Ursula
-Total: $88.08 (16 items)
-The doctor and Gray and I ran full speed for shelter.
-240 Mill Drive, Apt 15
-You see, the woman had no proper spirit.
-How shall we cross the river?
-She left Dorothy alone and went back to the others.
-These causes must be stated, though briefly.
-Phone the bank by 4:45.
-Perhaps it was best not to know.
+Didn't you want to go in a-swimming, Tom?
+And, Tom, it did do you good.
+The children, however, saw them coming from a distance.
+May 21, 2013
+Samantha, George, Doug
+Text Sam by 5:40.
+I was, indeed, close in.
+Total: $207.58 (20 items)
+Then are you not really our mother, Wendy?
+And I thought Oz was a Ball of Fire, exclaimed the Lion.
+taken such companions
+What are you telling Miss Bennet?
+Total: $51.57 (5 items)
+Peter gave the signal, and the carrion was cast overboard.
 The moral will be perfectly fair.
-Presently he said: Who could have brought those tools here?
-minute seen child
-11/8/55 - 40% done, 13 left
-Jakarta, Zurich, Brisbane
-But the Mouse reached his hole in safety.
+Can't let me in, Tom?
+Like enough it was too late or too early.
+2/12/74 - 86% done, 4 left
+Brussels, Oakland, Brisbane
+Yet it is of no value, as it entirely lacks brains.
 The fridge is almost empty.
-Huck Finn the Red-Handed, and Joe Harper the Terror of the Seas.
-At his side was a large green box.
-ear forward birds
-145 Mill Avenue, Apt 16
-Glasgow, Perth, Indianapolis
-That would make me very unhappy, answered the china Princess.
-The children gazed at each other.
-Was it not enough to clip off the end of my beard?
-Neither knew that the other was coming.
-wood morning son
-Don't get any letters, he said contemptuously.
+So he lay still, and stared up into the dark.
+harm shoulders remembered
+They bound him with cords, and led him away to the castle.
+September 14, 2010
+Tom got out a bit of paper and carefully unrolled it.
+find road further
+Grandly, however, did Tootles respond.
+How is all with you?
+He could take his medicine.
+hot let wish
+fell shook does
 12/8/75 - 88% done, 16 left
-The King of Beasts shouldn't be a coward, said the Scarecrow.
-Oh, certainly, if it would give you any pleasure.
-15 Pine Court, Apt 17
-Oh, kings have slathers of them.
-No, answered the Scarecrow; it's a lighted match.
+London, Cleveland, Bristol
+A pair, by the sound, said he.
+But I bet you Jeff Thatcher couldn't.
+The Tin Woodman appeared to think deeply for a moment.
+strange although please
 5/7/48 - 26% done, 14 left
-once easy rest
-7/15/58 - 60% done, 3 left
-Louisa, you will not mind my waking Mr. Hurst.
-I know you've got that ship safe somewheres.
-proud standing his
-The maid heard someone standing at the house-door, knocking.
-Total: $94.62 (6 items)
-Dallas, Pittsburgh, Nashville
-Thursday 21 at 1:45 am
-I got what I wanted, I did.
+until do nice
+Phone: (675) 555-0131
+From their infancy, they have been intended for each other.
+As I drew nearer, my heart was suddenly and greatly lightened.
+It's one of the widow's parties that she's always having.
+107 Oak Road, Apt 1
+Leeds, Auckland, Ankara
+Down, down he sped, till he reached the Welshman's.
+And you don't like Mr. Arrow?
 Phone Dr. Lee by 6:30.
 Phone: (292) 555-0110
-He received them kindly, lighted a fire, and warmed them.
-running both nine
+The covetous are poor givers.
+Persuasion is better than Force.
 Quiet please: exams in progress.
-return large learn
-Lydia, Bridget, Sharon
-Edinburgh, Naples, Kyoto
-Then the order followed: Now, sir, go and sit with the girls!
-And I shall never have a heart, spoke the Tin Woodman.
-Those who suffer most cry out the least.
-His death was seven weeks later, upon the night of May 2nd.
-They were a gang, and a rough one, too.
-He replied, I had not leisure enough.
-The shepherd, seeing what had happened, ran up and caught him.
-Have you the cheek to ask how I am getting on?
-But a terrible change came over our stepfather about this time.
-Waylay people - that's mostly the way.
-I want to go into that cabin, I do.
+dancing hours right
+Miguel, Aaron, Mark
+Come to me tomorrow and you shall have a heart.
+What do you keep saying you will for?
+That was one of my tricks, answered Oz.
+Misfortunes springing from ourselves are the hardest to bear.
 He's a remarkable man, is young John Clay.
-mind places no
-Take me, returned the Kite, I am much stronger than you are.
-Barbara, Adam, Umar
-824 Oak Road, Apt 37
-Well, you didn't get a lick amiss, I reckon.
-Yes, indeed, answered the child.
-I'll sleep all day and I'll stand watch all night.
-I don't deny it was a good lay.
-Paul, Owen, Kevin
-Toledo, Seoul, Wellington
-I'm on squire's side now.
-We never can get out of this awful place!
-What are men to rocks and mountains?
+And an exceedingly interesting case it appears to be.
+Equals make the best friends.
+The shepherd, seeing what had happened, ran up and caught him.
+Tuesday 12 at 9:30 pm
+You may know the strict principles of her family.
+What right had the friendless to complain?
+Don't rightly know, don't you!
+My pence were duly paid, and the rest is familiar to you.
+At last Becky's frail limbs refused to carry her farther.
+A just retribution, however, quickly fell upon the Eagle.
+Mark, Amy, Luis
+Text Ana by 8:00.
+The youth drew out the axe and let him go.
+Tom was swimming in bliss.
+Toledo, Detroit, Athens
+Very good, said the captain.
+Dennis, Fatima, Aaron
+Phone: (782) 211-2095
+We held a council in the cabin.
+Lemme see if I can lift the box.
+But disguise of every sort is my abhorrence.
 Streaming took over in the 2010s.
 Do you remember me?
-Buy string, tape and 9 candles.
-Meet the bank by 5:45.
+Phone: (557) 555-0195
+I reckon I better go and find it.
 She liked him too little to care for his approbation.
-And I'll tell you what: I'll make a man of you, Jim.
+I'll stay here a bit, he continued.
 What was new in the 2000s?
-Buy yogurt, glue and 12 yogurt.
-Meet Ana by 7:30.
+Total: $104.86 (26 items)
+Total: $197.78 (4 items)
 Change the oil after 5,000 miles.
-The youth drew out the axe and let him go.
-line tears walked
-Phoebe, Zachary, Susan
-terrible blood inside
-Phone Ana by 4:45.
-Very well - and this offer of marriage you have refused?
-Hullo, is it a new one?
-Total: $51.57 (5 items)
-Henry, Mark, Priya
-They had now almost reached the town.
-These offerings greatly helped to ease Tom's conscience.
-Little is known of his history.
-Can you help me find my way?
-This woman might, for all I knew, be a monomaniac.
-Now, Jim, she said, that key.
-It astonished me to see him whirl around so.
-nearly met third
-And so it's you, Ben Gunn!
-Then you must go to the City of Emeralds.
-At length came a young fox.
-Scream as he might, it would not help him.
-You can't find the treasure.
+Hans had not thought of looking to that.
+ask asked round
+Joseph, Tara, Thomas
+Take the road to the South and you will soon reach it.
+I'm afeard - I'll give you all of it!
+He saw Wickham, and afterwards insisted on seeing Lydia.
+Now John had sometimes experienced this hankering at maths.
+Tuesday 6 at 10:15 am
+Vera, Sandra, Dorothy
+The Goat readily assented and the Fox leaped upon his back.
+Anna, Yasmin, Hannah
+The Phrygian has spoken better than all.
+That would make me very unhappy, answered the china Princess.
+But a terrible change came over our stepfather about this time.
+Now you - what do you call yourself, mate?
+556 Main Lane, Apt 21
+We looked out, and by thunder, the old ship was gone!
+How did you manage to escape the great Wildcat?
+He will never be good for anything as long as he lives!
+Let him after it go!
+He bade me go and leave the door wide open.
 When is it due?
-eat forgot words
+window eyes turning
 Taxes: gather receipts by April.
-Erin, Holly, Naomi
-The Winged Monkeys had also helped her in doing this.
-Why can't you fly now, mother?
-I reckon we haven't got the right place.
-If it enters my ear, my fate is sealed.
-Well, there is nothing very instructive in all this.
-Have you the chisel and the bags?
-Cape Town, Santa Fe, Brisbane
-It must be in her own house.
+Patricia, Will, Jason
+Don't mind Mr. Joker, said the Princess to Dorothy.
+And a good name too.
+You say you can do it.
+When too late, he thus reproached himself: Woe is me!
+Which were very well justified, observed Holmes.
+But I must be prompt over this matter.
+Buy tea, rice and 11 milk.
+These pretended journeys to France were rather cumbrous.
 The favour of your company has been much felt, I assure you.
-There, in the sight of the Eagle, the Fox gobbled them up.
+The young Mole said, It is a pebble.
 Mail the letter before 5 pm.
-But the money, Mr. Holmes, the money!
-That is because you have no brains answered the girl.
-The greatest kindness will not bind the ungrateful.
-Lydia, my love, ring the bell.
-And you, lads, back into cover.
-Phone: (849) 211-3921
-Don't speak of it, replied Oz.
-They had not proceeded far when they met a Lion.
-Angela, Graham, Abigail
-I brought you there because I really loved you.
-After the twentieth try, Wendy reminded him.
-every new sometimes
-Tuesday 19 at 3:50 am
+Has a white splash of acid upon his forehead.
+York, Jacksonville, Edinburgh
+Everyone is more or less master of his own fate.
+These causes must be stated, though briefly.
+That would have been England's way.
+Doug, Priya, Harry
+How do you feel now?
+My broken limb should excite your pity.
+I'll need your help in it.
+By and by in came the masters of the cottage.
+He felt his ego slipping from him.
+She seems a clever craft; more I can't say.
+Hamburg, Vancouver, Fort Worth
 Mix the paint until it is smooth.
-I am afraid I shall never have any brains, after all!
-Phone: (891) 555-0168
+This voice made the boys gasp and quake.
+What shall we do now?
 A rainbow appeared after the storm.
-Truly, this is the way of mankind.
+Now you have cut off the best part of it.
 Bake two loaves for the bake sale.
 We can't, but they can.
 We drove 610 miles in one day.
-Those of a devoted son, Wendy.
-other yourself deep
-The Farmer, wishing to catch him, shut the gate.
-Diana, Thomas, Victor
-sleep making looks
-Jason, Olga, Aisha
-Rome, San Diego, Granada
-Why, Huck, I never told on that tavern-keeper.
-April 21, 2023
-Buy flour, soap and 7 jam.
-I see, said the doctor.
-cannot hundred showed
-Phone Ana by 8:10.
-courage room dropped
-lie soon whose
+Had he a hook, captain?
+Why should I give you courage?
+Fine feathers don't make fine birds.
+Joyce, Fatima, Maya
+later over knew
+figure waiting fly
+Sofia, Columbus, Auckland
+What are you talking about?
+Edith, Monica, Sara
+grass branches blind
+The main-sail hung drooped like a banner.
+field fancy brains
+630 River Drive, Apt 4
+It was the toy which he had promised to bring home.
+pleased instantly beyond
 Turn left at the second traffic light.
-But just before they go on fire you see the lagoon.
-He used to come here with a blind beggar, he used.
-Puts it somewhere on every creature that comes from his hands.
+Unrip your plan, captain, he cried eagerly.
+I must get away from here.
+She had sunk into a dreary apathy and would not be roused.
 Is it not clear enough?
-Then the little tailor leapt down.
-The strangling hero sprang up with a relieving snort.
+But the grandmother saw what was in his thoughts.
+I'm supposed to be a Great Wizard.
 But I will no longer importune my young cousin.
-Aaron, Rachel, Robert
+Will, Vijay, Xavier
 Pack my box with five dozen liquor jugs.
-I have my revolver, said I.
-what open two
-Text Dr. Lee by 7:15.
-Does he never go out?
-The Count shrugged his broad shoulders.
-Here are the other things I used to deceive you.
-Two blacks do not make one white.
-Buy pens, apples and 8 rice.
-behind awful jumped
-No, you are all wrong, said the little man meekly.
-No arguments will give courage to the coward.
-Don't you suppose we could rescue them?
-lost number as
-Perhaps Oz will help you.
-I dono - peep through the crack.
-How can I get there?
-At eight in the morning.
-Tulsa, Athens, Brighton
-Weekly goals: read, walk, sleep early.
-You can leave your bag.
-Silver, as he sat, took certain bearings with his compass.
-I've never looked to see, replied the Lion.
-Up there were the same signs of decay.
-Only if you get married I'll be more lonesomer than ever.
-When you going to start the gang and turn robbers?
-Then she began to cry, and knew not what to do.
-vain conversation heads
-The violin case is in the hallway.
-All but Tootles popped down their trees.
+Witness: I must still refuse.
+fit started joy
+my clear seeing
+Oh, said Dorothy, I'm awfully sorry for you.
+You may address me as the Count Von Kramm, a Bohemian nobleman.
+Three were men and one a woman, and all were oddly dressed.
+The Eagle, persuaded by these words, accepted him as her mate.
+No, but you tried to, she retorted.
 else now whom
-Every eye sank under his gaze.
-Let us overhaul these patients of yours.
-Lots of little boys, sneered Liza.
+You have plenty of courage, I am sure, answered Oz.
+In quarreling about the shadow we often lose the substance.
+wings world therefore
+No, you are all wrong, said the little man meekly.
+Who brought them here - and where are they gone?
+In a few moments the master arrived and school took in.
+Or send me back to Kansas, said Dorothy.
+Then he became a little more reasonable.
+Chicago, Budapest, Zurich
+Weekly goals: read, walk, sleep early.
+I warn you that they are very incomplete.
+Gray, whistle for a wind.
+Doesn't anyone else know you're a humbug?
+Did you think I'd forget?
+He soon struck wood that sounded hollow.
+Manchester, Rio de Janeiro, Florence
+four not did
+476 Oak Road, Apt 18
+The violin case is in the hallway.
+She had to tell him.
+Why, it's a million times bullier than pirating.
+It's a name that can open this door night or day, lad!
+Who are you, Tom Morgan?
+Neither knew that the other was coming.
 He has more to give.
-Phone: (834) 211-2045
-Harold, Leslie, Luis
-Do I look like a man before the mast?
-Is it that the level way through the desert is closed?
+732 Pine Avenue, Apt 40
+Anita, Barbara, Victor
+Flag of truce, cried Silver.
+The Weasels were always the victors.
 Vote early; the polls close at 8.
 But I am at his disposal.
 The museum opens again in August.
-pity fast form
-Baltimore, Fort Worth, Jerusalem
-Peter, would you teach John and Michael to fly too?
-2/18/83 - 37% done, 6 left
-Where is this great spider of yours now?
-carrying appeared cat
-But, you mark, I stand by you through thick and thin.
-Vera, Nicole, Marcus
-You're him that never bungled nothing, you wooden-headed lubber!
-Ben, Ben, murmured Silver, to think as you've done me!
-Brighton, Helsinki, Pittsburgh
-I said I would, Tom, and I will.
-And the rest were all too terrified to reply.
-dancing hours right
-look raised middle
-Why, I just wouldn't stand it.
+share bottom point
+Oh, no, returned the soldier; I have never seen him.
+Oh no, dear one, I feel sure she knows they have souls.
+Phone: (639) 555-0147
+That was a good ride, said the little girl.
+whatever tired yours
+It contained two things - a book and a sealed paper.
+Jane, Jacob, Ian
+I guess Hands and O'Brien turned soft.
+And then he turned again to the mutineers.
+Buy tape, apples and 4 lemons.
+Tuesday 5 at 2:10 am
+Now, said he, there's your friends, sure enough.
+except need out
+dear liked common
+Total: $229.38 (13 items)
 The 1990s went by so fast.
 Visiting hours are 2 to 4 daily.
-Smee had been waiting for it.
-Are you lost to every feeling of propriety and delicacy?
-So I tried to walk after them.
-Sit you down and hear the news.
+And, Wendy, there are mermaids.
+Elizabeth answered only by a slight bow.
+I shall be glad to have your company, said Dorothy.
+Camp in a bog, would you?
 He bought the radio in the 1950s.
-Pittsburgh, Sofia, Phoenix
-Michael, Connor, Henry
-draw its given
-Holmes cut the cord and removed the transverse bar.
-At this dark and hopeless moment an inspiration burst upon him!
+Sally, Sean, George
+Ingrid, Angela, Doug
+No, I never heard of her using it.
+How can I cross the desert?
 The shop is open from 9:00 to 5:30.
-Wichita, Cincinnati, Sofia
-Don't you cross a sperrit.
-comes notice thousand
-Has a white splash of acid upon his forehead.
-Phone: (633) 211-0674
+Stuttgart, Bombay, Amsterdam
+Just wheer you found him today.
+The Horse consented and allowed the man to mount him.
+She told me to ask you.
+living corner door
 Lock the shed and bring in the hose.
-You dragged them from the Serpentine?
-down laid is
-When at last they awoke, it was already dark night.
-head escape most
-Buy coffee, apples and 11 oats.
-Very well, answered the little man; I will get it for you.
-So we know you are a friendly witch.
-Friday 5 at 11:30 am
+It is not a common experience among employers in this age.
 returned near are
-You always know after you are two.
+Next morning the king came to inquire after him.
+what open two
+Buy coffee, apples and 11 oats.
+To be sure they could, cried the Scarecrow.
+story body mother
+What if he means us, Huck!
+This is no bird, he said in a scared voice.
 9/28/65 - 74% done, 12 left
-7/5/48 - 16% done, 20 left
-Lima, Oslo, Rio de Janeiro
-her purpose myself
-The clanging bell had been calling for half an hour.
-How happy my mother will be!
-No signal came that night.
-His companion followed with quiet and easy step.
+Phone: (466) 211-2477
+Perth, Dallas, Vancouver
+388 River Court, Apt 38
+He said: Mayn't I go and play now, aunt?
+A king's son soon came.
+I'm not surprised that you are, returned Dorothy.
+The Wolf, looking up, said, Sirrah!
 Fix the squeaky hinge on the back door.
 These are theirs; those are ours.
-blow indeed felt
-The two brothers wanted to catch two, and roast them.
-Oh, anybody can run a tick down that don't belong to them.
-And now let us consider another point.
-Phoenix, Naples, Turin
-They opened their mouths, but the cheers would not come.
-red past angry
+girl house so
+You are a true friend!
+But, comrades, what shall we do now?
+Let us now see the letter.
+Phone: (621) 555-0193
+It made him quite helpless.
+The quicker the better - I'm all in a shiver.
 Trains were slower in the 1890s.
-The Lying Traveler replied, You seem to me a most mighty king.
+Children are not to be blamed for the faults of their parents.
 November 27, 2027
-You have made two blunders in as many minutes.
-surely end if
-What is it you mean?
-Not a man among us moved.
-Keep indoors, men, said the captain.
-Next morning the king came to inquire after him.
-My dearest child, she cried, I can think of nothing else.
-Why don't you fall yourself?
-Grandly, however, did Tootles respond.
-I had something else to think of.
-Not so much as a sorry-to-lose-you between them!
-up boys and
-We did visit her, said the Scarecrow.
+I love and am loved by a better man than he.
+together hat just
+Very well - and this offer of marriage you have refused?
+Well, it's all that you're to hear, my son, returned Silver.
+Thanky, George, replied the sea-cook.
+I have never seen it in print.
+She smiled, but made no answer.
+Cologne, Beijing, San Francisco
+Hook was not his true name.
+It saved me from ennui, he answered, yawning.
+Those of a devoted son, Wendy.
+ear forward birds
+We can try, answered the Lion.
 And then when we came away it was such fun!
 Which of them is yours?
-But they are ours, Peter, yours and mine.
-June 13, 2020
-Three were men and one a woman, and all were oddly dressed.
-What I can do, that I'll do, I said.
-January 2, 2030
-That is back through the house into Saxe-Coburg Square.
-The photograph becomes a double-edged weapon now.
-I do, she said, I so want a third child.
-The quicker the better - I'm all in a shiver.
+Of course we can, George, she cried.
+3/26/26 - 19% done, 1 left
+Well, said the Head, I will give you my answer.
+Suddenly a kind of brightness fell about me.
+Visit the bank by 6:15.
+Then I thought of the whistle.
+I wish to have a quiet word with you, Bradstreet.
+It was his hour of triumph.
+At last she gave in and hesitatingly whispered: Let me see it.
 Lunch is at 12:15 today.
-Hardly, said the Horse, can I resist kicking you with my heels.
-Dooty is dooty, to be sure.
-eight ill next
-Casablanca, Cambridge, Ankara
-Then he put his head on one side, and looked at me.
-ask asked round
-Riga, Toronto, Melbourne
-Had he ever showed any signs of having taken opium?
-Now the charm began to work.
-As I drew nearer, my heart was suddenly and greatly lightened.
-Did you think I'd forget?
-He replied, I learned it from the Ass, by witnessing his fate.
-November 3, 2015
-It is surrounded by too many dangers to please me.
-There is not half enough straw for them to lie on.
+One of them was young, and the other well advanced in years.
+And now, shipmates, this black spot?
+sat fall may
+Florence, Cleveland, Rotterdam
+You don't, you say, like this cruise.
+these below began
+Naples, Eugene, Oakland
+You may rely upon my doing all that I can.
+They walked carefully through the china country.
+But this is talk; this don't lead to anything.
+Children were anxiously questioned, and young teachers.
+Suppose this to be Rhodes, and leap for us.
+church neck watched
+Self-help is the best help.
+Those who seek to please everybody please nobody.
 I will leave him to himself.
-By the way, about the bird, we were compelled to eat it.
+Does not that strike you?
 463 River Lane, Apt 26
-Sofia, Columbus, Auckland
-She had sunk into a dreary apathy and would not be roused.
-hand doing half
-quick have give
-dog grew waited
-And you don't like Mr. Arrow?
-He was seeking bigger game.
+Luke, Jack, Tim
+January 2, 2030
+You were quite glad that the night-lights were on.
+I don't like your country, although it is so beautiful.
+Phone: (267) 211-3570
+That were his name for certain.
+Which was taller, Father or Mother?
 I paid $300 for the old piano.
-And where are you going?
-I will peck his eyes out.
-follow course chair
-Wichita, Quebec, Sofia
+And you promised to give me courage, said the Cowardly Lion.
+Los Angeles, Jakarta, Lagos
+Oakland, Riga, Dallas
 The prize went to the youngest player.
-Where did he live, then?
-I hear a voice, said he, a young voice.
-I want always to be a little boy and to have fun.
+Yes, but very small ones.
+We can't help that, Jim, now.
+Did you hear them say Peter Pan's from home?
 Buy stamps, tea and 6 string.
-And you, they said, how many sons have you at a birth?
-You may know the strict principles of her family.
+The good-natured Miller immediately took up his son behind him.
+They did not know how to look.
 The school opened in the 1970s.
 Return the library books on Thursday.
-Everything is ready but you, so come with me instantly.
-642 Oak Street, Apt 17
+I find myself, even as I am, better off than the Elephant.
+145 Mill Avenue, Apt 16
 Total so far: $48.75 for the week.
-Nor he weren't, neither - that's the words.
+You mind Allardyce, Tom Morgan?
 May I sit here, or am I in the way?
-The hateful telling broke out again.
-And now I have a very strange experience to tell you.
+Let us carry her down into the house, Curly suggested.
+I am Dr. Grimesby Roylott, of Stoke Moran.
 I owe Tom $15 for the concert.
-He was whistling Come, Lasses and Lads.
-Even if I wanted to, how could I kill the Wicked Witch?
-Toto shall not hurt you.
-Susan, Gloria, Tim
-Wellington, Havana, El Paso
-The squire has been talking, after all.
-The Ant, perceiving his design, stung him in the foot.
-The Workman claimed it and expressed his joy at its recovery.
-11/2/19 - 22% done, 15 left
-Bingley is most unaffectedly modest.
-Meantime, he ran on, little supposing he was overheard.
-Scatter and look for them.
-Elizabeth went away with her head full of him.
-later over knew
-The princess was angry, and she knew, of course, who did it.
-We can try, answered the Lion.
-Borrow a ladder from the Johnsons.
-Then I thought of the whistle.
-The parade starts at 10:30.
-New Orleans, Bangkok, London
+What I say is, when?
+Perhaps there are wild beasts in the forest now, said Dorothy.
+Anyone would know that, said Dorothy.
+4/2/71 - 89% done, 18 left
+Genoa, Osaka, Casablanca
+Who'll give me a hand up?
 The hero is brave in deeds as well as words.
-I cannot as yet see any connection.
-court take bright
-bed power order
-Tuesday 12 at 9:30 pm
-218 Bay Lane, Apt 6
+One story is good, till another is told.
+11/2/19 - 22% done, 15 left
+And what is your success?
+Dooty is dooty, to be sure.
+That is why there are night-lights.
+He could not speak a word for full ten minutes.
+Tom stood still, rather flustered by this onslaught.
+The Winged Monkeys had helped her do this.
+Can you tell us where the Emerald City is?
+Borrow a ladder from the Johnsons.
+Smart fellow, that, observed Holmes as we walked away.
+The parade starts at 10:30.
+Louisville, Dallas, Belfast
+How I have deceived myself!
+I think that I could be of assistance to you.
+1/10/33 - 5% done, 11 left
+show moment who
+Buy flour, lemons and 10 pens.
+Wednesday 13 at 10:30 am
 It rained all night, so the river is high.
-He would start the very next morning.
+green each truth
 But I will not repine.
-But above all he retained the passion for good form.
-Well, said the girl, let us go.
-bell piece journey
-The new arrangement was quite to my liking.
-A man is known by the company he keeps.
-Phone: (557) 555-0195
-She even tried to make her heart go softly.
-They were hopeless of remedy.
+Would your mother like you to be a pirate, Slightly?
+On the green lawn before it many men and women were dancing.
+Neil, Sally, Paul
+Now, about the honest hands?
+Our mere anticipations of life outrun its realities.
+Buy bread, flour and 3 lemons.
+Hook trod the deck in thought.
+Elizabeth was surprised, but said not a word.
 738 Pine Road, Apt 27
-He was gloomy and desperate.
-Phone: (348) 555-0168
-Chloe, Leslie, Jasmine
-No, lads, no, it's the girl.
-Text Ana by 8:00.
-There's money in this case, Watson, if there is nothing else.
-Richmond, Denver, Dallas
-I stood hazing long enough from one, added another.
-cold little second
-From their infancy, they have been intended for each other.
-They go on with their recollections.
+They're coming right toward the door.
+Sunday 17 at 1:30 am
+But Mary said, persuasively: Please, Tom - that's a good boy.
+courage room dropped
+Oh, kings have slathers of them.
 That was the name, style, and abode of my morning visitor.
-Tom moaned out: Oh, don't, Sid.
-There is nothing to be done, said the little woman calmly.
-The main-sail hung drooped like a banner.
-father ready about
-Then the Lion said: Something must be done to save us.
-He lives in the City of Emeralds.
-Hugo, Hassan, Maya
-364 River Court, Apt 11
-believe time fortune
-I have no arms, and carry nothing but this one brass trumpet.
-Much I care, returned the doctor.
-Friday 13 at 5:10 am
+Indianapolis, San Francisco, Lagos
+Well, he said with an oath, it's not forever.
+well could see
+To have his errors made public might ruin him for ever.
+Hullo, is it a new one?
+She is of a quiet nature.
+basket above others
+I am very grateful to you, and shall never forget your kindness.
+What I can do, that I'll do, I said.
+told short him
+Today, however, they were not playing.
+It was high and thick and of a bright green color.
+Counsel for the prosecution said: Take the witness.
+Puts it somewhere on every creature that comes from his hands.
+One could have heard a pin drop.
+Whatever you do, do with all your might.
+You save your witness, and he'll save your neck!
+Total: $83.41 (30 items)
 Most of the guests were in their 50s.
-Rosa, Nancy, Jasmine
+Sally, Quinn, Hannah
 Ask Kim by 1:50.
-Both of the performers appeared on the stage.
-Buy yogurt, oats and 5 lemons.
-Didn't you know water would be the end of me?
-Tuesday 5 at 2:10 am
-Did you take that medicine?
-The children, however, saw them coming from a distance.
-It's not them I mind; it's the round-shot.
-Saturday 1 at 1:20 am
-Reasons of his own; that's the mainstay; as between man and man.
-Then he unbarred the window.
-True; and nobody can ever be introduced in a ball-room.
-forced happened finished
-There is no place like home.
-they against steps
-Are you quite sure that you feel what you ought to do?
-I said I would, and I did.
-Who brought them here - and where are they gone?
-It means that it is all over, Holmes answered.
-Max fixed the bike chain in a minute.
-You will tell me if you have any news to-morrow.
-lifted laughed getting
-Friday 25 at 12:00 am
-Did you see Miss Doran on the day before the wedding?
-Then he went on ticking.
-Peter gave the signal, and the carrion was cast overboard.
-Iron Hans came, and already knew what had happened.
-203 Maple Court, Apt 10
-I have not slain a single man of your troop.
-Then she hurried away with her lover.
-Mexico City, Venice, Tokyo
-Misfortune tests the sincerity of friends.
-But the lion was an enchanted prince.
-All right, I reckon we better.
-If I die like a dog, I'll die in my dooty.
-Total: $116.27 (10 items)
-Better poverty without care, than riches with.
-Who are you and where are you going?
-It was not dark, yet.
-Are you not a Great Wizard?
-Wendy was so shocked that she exclaimed.
-Ask Kim by 4:50.
-by play less
-Dorothy looked, and gave a little cry of fright.
-I have had nothing since breakfast.
-Meet Sam by 3:15.
+Various public performers contended for the prize.
+132 Lake Road, Apt 26
 Where is the Emerald City?
-It's the glory of the sea that has turned my head.
-He replied, What you say is true.
-Accra, Anchorage, Genoa
-Did you hear that, John?
-He was looking tolerably mellow.
-But he does so need a mother.
-Yes, replied the old man.
+Manila, Leipzig, Tokyo
+Now, resumed Silver, here it is.
+When at last they awoke, it was already dark night.
+Now, I never meant you no harm, myself.
+Phone: (905) 555-0101
+Grey-coloured woods covered a large part of the surface.
+My old bones would rattle!
+I thank you again and again, for not going to the Lakes.
+remained small things
+When the little girl saw them coming she was afraid.
+distance after lovely
+You do not look well.
+I said I would, and I did.
+Valerie, Todd, Carlos
+Mr. Windibank gave a violent start and dropped his gloves.
+Max fixed the bike chain in a minute.
+And now let us consider another point.
+pocket length enough
+686 Cedar Road, Apt 13
+Did your wife hear all this?
+We'll fit in, sir, they assured him.
+What was the colour of Mother's eyes, and so on.
+The house-door stood wide open.
+203 Maple Court, Apt 10
+Better poverty without care, than riches with.
+Dorothy was ready to cry with disappointment.
+Phone: (367) 211-8044
+He who shares the danger ought to share the prize.
+One and all come help me, quick!
+account light because
+pleasant dress pulled
+sir judge woman
+The Dolphin gladly consented to this request.
+I am only a Scarecrow, stuffed with straw.
+I had a rotten bad dream last night - dreampt about rats.
+hold go thick
+Lots of little boys, sneered Liza.
+Houston, Johannesburg, Basel
+Ursula, Diego, Henry
+Oh, I see, said the Tin Woodman.
+No wind, and not a cloud in the sky.
+Meet Sam by 3:15.
+Glinda is a Good Witch, isn't she?
+He warn't no seaman anyhow.
+Example is more powerful than precept.
+Ankara, Pittsburgh, Havana
+It is lowering to our pride.
+Sounds like - like hogs grunting.
+Then her head nodded, oh, so gracefully.
+To be well prepared for war is the best guarantee of peace.
 Birds of a feather flock together.
-Tom pricked up his ears.
-Was not this some excuse for incivility, if I was uncivil?
-Thursday 19 at 4:10 am
+Come along with me, boys, you are keeping everybody waiting.
+She was ashamed to think how much.
+Phone: (678) 211-0517
 Pick up the photos from the shop.
 Her ease and good spirits increased.
 Their manners are not equal to his.
 April 28, 2013
-Shanghai, Eugene, Tampa
-Why, John, you're not afraid?
-And we have been told that Oz is a good Wizard.
-Berlin, Quebec, Sydney
-Ah, you may be sure of yourself in old John's ship.
-And this also was given with a will.
-Then he looked round and saw a great bed in the corner.
-Total: $89.91 (23 items)
-That was one of my tricks, answered Oz.
-The Winged Monkeys had helped her do this.
-Anna, Joyce, Dylan
-Soon the water will be over it.
-You are nothing but a big coward.
-Buy batteries, milk and 11 oats.
+Spokane, Cleveland, Hamburg
+Well, here it is, said Silver.
+Never mind the patch, exclaimed the happy Woodman.
+Friday 25 at 12:00 am
+Whether he were injured much or little, none could ever tell.
+So far there was no great harm.
+Won't you tell me a story, while we are resting?
+Samantha, Rachel, Valerie
+One, much bigger than the others, seemed to be their leader.
+Yes, and a quick way out of our troubles, replied the Lion.
+Lucas, Wendy, Patricia
+Hide her, they whispered, and gathered hastily around Wendy.
+Don't try, my dear, he answered.
+quick have give
 Gate B7, boarding at 2:25.
-Richard, Caroline, Karl
-settled for finally
-Buy tape, apples and 4 lemons.
-hold go thick
+Isabel, Grace, Colin
+upon smile sure
+Total: $93.04 (4 items)
+eight ill next
 Neither could she deny the justice of his description of Jane.
-A Fox came across him, and being very hungry ate him up.
-Thomas, Florence, Naomi
-The Lion cheerfully assented to the proposal.
-What do they care for but money?
-Theer's where I killed my first goat.
-Email the bank by 4:40.
-Youth's first duty is reverence to parents.
-Houston, Tokyo, Madison
-Print the tickets before we leave.
-Then there was the peculiar dying reference to a rat.
-Please, Becky - I'll whisper it, I'll whisper it ever so easy.
-She was ashamed to think how much.
-Well, what did you say they did, for?
-Sherlock Holmes clapped his hands softly together and chuckled.
-965 Oak Avenue, Apt 15
-away shut low
+He is wise who is warned by the misfortunes of others.
 Ian, Dorothy, Richard
-Did you hear them say Peter Pan's from home?
-Total: $129.48 (9 items)
+Now he declares that I am healed.
+You're a pushing lad, to be sure.
+None of them dare, however, to deny the merits of the ship.
+Email the bank by 4:40.
+For in what does your strength consist?
+Prague, Baltimore, Cambridge
+Print the tickets before we leave.
+It is very kind of you.
+Only if you get married I'll be more lonesomer than ever.
+She had gained her point, and had time to consider of it.
+He said: Do you love rats?
+Such a charge is absurd to anyone who really knows him.
+965 Oak Avenue, Apt 15
+reach gate none
+Wendy, Walter, Eva
+Very touching was his deference to Nana.
+284 River Avenue, Apt 37
 Write down the plate number: KXJ 482.
-See what you have done!
-Yvonne, Phoebe, Arthur
-I reckon we can get along without him, per'aps.
-fair nor kind
-773 River Court, Apt 37
-Omaha, Kyoto, Santiago
-I never saw a more inexorable face in my life.
-ears become side
-I do not often get such a chance as this.
-You are learning something every day.
-The temptation was very strong.
+He leaned on his axe and thought a moment.
+Luke, Beatrice, Rosa
+But that bid for glory was a failure.
+hill wife dare
+You just wait and you'll see!
+And what of Irene Adler?
+The windows of the three rooms open out upon the lawn.
+There, in the sight of the Eagle, the Fox gobbled them up.
+Can't you give me brains?
+Too late he divined her drift.
 Check in at the front desk first.
-pass cut everybody
-July 19, 2026
-Phone: (801) 211-3382
+human slept in
+Buy soap, apples and 3 coffee.
+eat forgot words
 Buy flour, soap and 5 bread.
-If words suffice not, blows must follow.
-Well, that's for Ben Gunn!
-talk lying poor
+Use serves to overcome dread.
+It occurred to me at once to go ashore.
+pity fast form
 Pay the electric bill by the 20th.
-The sun and wind had changed her, too.
-Elizabeth shook her head over this letter.
-Ay, James Hook, came the stern answer, it is all my doing.
-Suppose we call the field mice, she suggested.
+The King of Beasts shouldn't be a coward, said the Scarecrow.
+Lydia, my love, ring the bell.
+Then, silently, he let himself go into the unknown.
+My, but we're rich, Tom!
 The five boxing wizards jump quickly.
 Ask Ben whether the van is free.
-Barbara, Ian, Isaac
-March 27, 2013
-The Wolf, coming up, inquired the cause of his lameness.
-Lagos, Reykjavik, Rotterdam
-Total: $97.24 (25 items)
-You never think of anything but your own selfishness.
-6/20/41 - 17% done, 5 left
-No mere ferule will answer for this offence.
-Columbus, Turin, Belfast
-Joyce, Fatima, Maya
-I am always glad to get a young person well placed out.
-On Saturday he came again.
-These are all contented with the endowments allotted to them.
-Do you not see us?
-Water boils at 100 degrees Celsius.
-When she got to the cellar stairs she saw what had happened.
-Dorothy, Keith, Vera
-Tom pretended not to see her.
-It would not be safe to admit him to the sheepfold.
-Just a trifle more, I fancy, Watson.
-Ursula, Amy, Maria
-8/15/58 - 72% done, 14 left
-Zeal should not outrun discretion.
-Pretty well, I thank ye, says you.
-Hanoi, Winnipeg, Jerusalem
-Eva, Angela, Maya
-Huckleberry Finn was there, with his dead cat.
-The Thief sat down beside him and talked with him.
-It occurred to me at once to go ashore.
-Hook trod the deck in thought.
-Tom, it don't make no difference.
-Oxford, Basel, Santa Fe
-Pleasure bought with pains, hurts.
-Give me your coat and umbrella, said Holmes.
-How is half such a sum to be repaid?
-But neither could get an advantage.
-He saw very well that he could not escape death.
-When I am in company with him, I will not be wishing.
-Vera, Sandra, Dorothy
-They must be dreadful beasts.
-May I?
-Oh, it's ever so gay!
-I ask no questions, nor I won't let others.
-February 9, 2024
-645 Cedar Lane, Apt 33
-Little does my lady dream Rumpelstiltskin is my name!
-sweet disappeared again
-She went into the room to the bed.
-That, said Slightly, is what I was thinking.
-I wasn't crying about mothers, he said rather indignantly.
-You have liked many a stupider person.
-Why will you think so?
-What did they say, then, of the disappearance of these gems?
-I reckon I better go and find it.
-Yes, but very small ones.
-The third task was the hardest.
-Zip the bag so nothing falls out.
-ran heavy better
-Oakland, Riga, Dallas
-Him that wants shall get it.
-What right had the friendless to complain?
-Hook was not his true name.
-What can I do for you?
-Your duties, as far as the child is concerned, are very light.
-There is no indignity so abhorrent to their feelings.
-Basel, Brussels, Rio de Janeiro
-Monday 2 at 5:05 am
-Our distress, my dear Lizzy, is very great.
-My mistress told me that you were likely to call.
-They bound him with cords, and led him away to the castle.
-Slightly cried instantly, The Wendy lady lives.
-Ruth, Bianca, Kelly
-Mrs. Bennet could certainly spare you for another fortnight.
-4/11/24 - 17% done, 11 left
-Total: $143.12 (30 items)
-I shall write again as soon as anything more is determined on.
-Phone: (298) 211-0865
-831 Pine Road, Apt 29
-We need 6 chairs and 2 more tables.
-Sylvia, Harold, Juan
-Brussels, Oakland, Brisbane
-Visit the bank by 6:15.
-Buy oats, apples and 5 coffee.
-Buy string, soap and 7 yogurt.
-The pause was to Elizabeth's feelings dreadful.
-hour gone got
-They ran to it and found it was the dwarf.
-Sophie, Lucy, Valerie
-man led without
-Singapore, Montreal, Atlanta
-Mr. Windibank gave a violent start and dropped his gloves.
-True, the Tin Woodman returned.
-The memory of a good deed lives.
-Finally she picked up her basket.
-Feed the fish once a day, not more.
-I reckon I could find it - but then the bats.
-immediately neither love
-They're always beautiful and rich, and awfully scared.
-Toledo, Detroit, Athens
-I guess Hands and O'Brien turned soft.
-Jill, Dominic, Molly
-At which the Mouse said, The great do not always prevail.
-Did he ask for me?
-Who might have done that, I wonder?
-The man has had a stroke, as I warned him.
-Baltimore, Reno, Kansas City
-want tall probably
-The quick brown fox jumps over the lazy dog.
-You know if I say it's nice, it is nice.
-Mutiny, it was plain, hung over us like a thunder-cloud.
-Third, you wouldn't let us go at them upon the march.
-Sally, Sean, George
-One, much bigger than the others, seemed to be their leader.
-My locker number is 1015.
-I could manage it better if I were alone.
-4/4/41 - 88% done, 1 left
-But I must be prompt over this matter.
-What sort of a girl is Miss Darcy?
-together hat just
-he towards forth
-Why, of course it is.
-Wendy was sure of it.
-Antwerp, Florence, Madrid
-Osaka, Bergen, Delhi
-Now you - what do you call yourself, mate?
-The night was far spent.
-Naples, Eugene, Oakland
-He took an active part in public affairs.
-Email Sam by 4:15.
-continued anxious country
-If I could but see you as happy!
-I had a rotten bad dream last night - dreampt about rats.
-had died here
-Now he has got his well-deserved punishment.
-Various public performers contended for the prize.
-idea stay remember
 Buy milk, oats and 3 coffee.
-My dear, do not give way to such gloomy thoughts.
-It was twenty-five minutes past four.
-But the reason is very obvious.
-Which were very well justified, observed Holmes.
-He no longer took an interest in war, nor even in piracy.
-Don't keep coughing so, Kitty, for heaven's sake!
-Buy batteries, coffee and 6 candles.
-Miami, Brighton, Baltimore
-And do you like her?
-The rock was very small now; soon it would be submerged.
-One of them was young, and the other well advanced in years.
-She was much pleased, and bowed beautifully to him from the bed.
-It was tattooed in several places.
 Phone: (652) 555-0164
-My lady's maid couldn't miss.
-In a moment he was out of sight.
-She shall hear my opinion.
-Then he spat into the spring.
-Aye, aye, sir, cried the cook, in the passage.
-It was then that Mrs. Darling began playing again.
+Self-interest alone moves some men.
+Columbus, Turin, Belfast
+4/11/61 - 61% done, 1 left
+Tom said it might be Sunday, now - maybe Monday.
+Don't they come after it any more?
+Stockholm, Cape Town, Jakarta
+Patricia, Hazel, Edith
+My fingers wait your orders.
+On Saturday he came again.
+The Lying Traveler replied, You seem to me a most mighty king.
+Thank you, he answered gratefully.
+Water boils at 100 degrees Celsius.
+Have you the cheek to ask how I am getting on?
+Quentin, Chloe, Maya
+Sometimes I dream it's me that done it.
+The more honour the more danger.
+Holmes cut the cord and removed the transverse bar.
+Barbara, Adam, Umar
+652 Park Road, Apt 12
+I am not yet come to my full size.
+The anchorage is on the south, behind an islet, I fancy?
+Damascus, Glasgow, Bristol
+Frank, Bridget, Patricia
+Every eye sank under his gaze.
+The Wolf, however, did truly come at last.
+And where mought you have come from?
+Not the pain of this but its unfairness was what dazed Peter.
+They're always beautiful and rich, and awfully scared.
+Glasgow, Buenos Aires, Memphis
+Mercury soon appeared and said to him, O thou most base fellow?
+I could manage it better if I were alone.
+How is half such a sum to be repaid?
+You needn't ever turn your hand over.
+Now there was once a maiden whose name was Jorinda.
+When I am in company with him, I will not be wishing.
+Buy lemons, envelopes and 9 jam.
+Dorothy looked, and gave a little cry of fright.
+May I?
+It's your turn to watch.
+Who might have done that, I wonder?
+Total: $52.59 (25 items)
+Email Sam by 4:15.
+So on they went till they came to a rapid stream.
+sort seem says
+Rapunzel grew into the most beautiful child under the sun.
+They had been flying apart, but they huddled close to Peter now.
+But won't they think us rather a handful?
+I beg you will not go.
+I do not remember her name among the ladies at court.
+I have been at work upon it all day.
+But she found nothing there to comfort her.
+A little too much so.
+When Tom found they were gone, he came out of his hiding-place.
+Zip the bag so nothing falls out.
+settled for finally
+Edinburgh, Naples, Kyoto
+So that's the toon, is it?
+Well, what did you say they did, for?
+Is it quite good form to be distinguished at anything?
+Very well, answered Oz meekly.
+Good-bye, and God help you in your undertaking.
+Indeed I have, sir, was her answer.
+10/23/95 - 31% done, 8 left
+engaged come pretty
+He has heartily forgiven me now.
+How did your mother take the matter?
+The shoe is too small, and not made for you!
+How Slightly longed to say it.
+Joyce, Edith, Yvonne
+But do not imagine that he is always here so often.
+sorry send our
+Oscar, Nancy, Phoebe
+What congratulations will then flow in!
+Total: $27.12 (10 items)
+February 9, 2024
+We need 6 chairs and 2 more tables.
+Monica, Joel, Arthur
+pass cut everybody
+5 Main Road, Apt 17
+Buy oats, tea and 10 rice.
+4/11/24 - 17% done, 11 left
+You both did as much as you could in planning the marriage.
+Rosa, Molly, Greg
+So she shook two dishes of peas into the ashes.
+Cologne, El Paso, Milwaukee
+Ask Kim by 3:10.
+Antwerp, Seoul, Kansas City
+You see, but you do not observe.
+I can't come back, my dear, called Oz from the basket.
+I envy you your beauty and your perfume.
+The Winged Monkeys had also helped her in doing this.
+Feed the fish once a day, not more.
+It and Tom's persuasions presently carried the day.
+tied bring food
+He was gloomy and desperate.
+Wichita, Quebec, Sofia
+And you, lads, back into cover.
+Jill, Mei, Ella
+You are a capital bird at telling the time of day.
+Did he ask for me?
+There was a great, smooth swell upon the sea.
+Tomorrow I start for Bristol.
+Oslo, Toledo, Moscow
+that carried call
+The quick brown fox jumps over the lazy dog.
+vain conversation heads
+It don't make much odds, do it, now?
+At last Merry seemed to think a speech might help matters.
+Frances, Judith, Bianca
+How did you happen to be here?
+My locker number is 1015.
+Where did he live, then?
+6/23/30 - 75% done, 3 left
+I have had nothing since breakfast.
+From Elizabeth's thoughts it was never absent.
+seems way know
+Sho, there's ticks a plenty.
+I've got it now, Wendy!
+Durban, San Diego, Damascus
+Hanoi, Winnipeg, Jerusalem
+So far there was not a hitch.
+Tom, it don't make no difference.
+draw its given
+Counsel without help is useless.
+824 Oak Road, Apt 37
+Are you quite sure that you feel what you ought to do?
+If I could but see you as happy!
+The clanging bell had been calling for half an hour.
+fallen pleasure threw
+comes notice thousand
+It is true, O Jupiter!
+Total: $248.13 (14 items)
+My dear, do not give way to such gloomy thoughts.
+Now, what did you gather from that woman's appearance?
+We can do nothing until seven o'clock.
+But how about Mr. Hosmer Angel?
+And Sid would have come and done it, too.
+Elizabeth shook her head over this letter.
+Buy batteries, coffee and 6 candles.
+Phoenix, Hamburg, Delhi
+Mrs. Bennet could certainly spare you for another fortnight.
+I almost agree with her, Wendy snapped.
+Hypocritical speeches are easily seen through.
+I shall have such fun, said Peter, with eye on Wendy.
+The bowsprit was over my head.
+Buy oats, apples and 5 coffee.
+I didn't mean to; no, not till you spoke up.
+I have been making believe.
+Yes - if Darcy does not put it off again.
+Did he take that medicine, men?
+Silver, as he sat, took certain bearings with his compass.
+Wendy's heart went flutter with a sudden thrill.
+Eva, Angela, Maya
+Jennifer, Jasmine, Hugo
+The next day the wife said to the shoemaker.
+April 21, 2023
+They must stay there and wait until the searchers came.
+Oh, shiver my soul, he cried, if I had eyes!
 Nicholas, Chris, Gina
-Anita, Barbara, Victor
-So he turned his horse and brought her also back again.
-Simon, Sally, Kevin
-I'm supposed to be a Great Wizard.
-That was how it were, now, weren't it, Hawkins?
-Ursula, Charles, Elizabeth
 Only 11 of the 101 seats are left.
-Out there fell a cascade of children's bricks.
-Fine feathers don't make fine birds.
-My courage always rises with every attempt to intimidate me.
-I never saw anyone so shocked.
-Stupid men are the only ones worth knowing, after all.
-275 Main Street, Apt 8
-The quiz has 25 short questions.
-Why are those needles and pins sticking out of your head?
-The Weasels were always the victors.
-We have already a clue.
-The tears will fall on your green silk gown and spot it.
-through surprised knows
-Do not attempt too much at once.
-My dear, said my mother suddenly, take the money and run on.
-Wendy, sing the kind of house you would like to have.
-Or send me back to Kansas, said Dorothy.
-Many men have been hanged on far slighter evidence, I remarked.
-This is a great comfort, he said.
+Oh, she has turned all the men's heads down in that part.
+He asked him sharply: Why do you stand there gaping?
+In future, I hope we shall be always of one mind.
+Our distress, my dear Lizzy, is very great.
+You can't find the treasure.
+And if so, where were the men?
+doubt several try
+I'm so glad to be at home again!
+A shake of the head.
+Oh, yes, said the girl, and he is a great coward, too.
+He ticked superbly, but with one unforeseen result.
+Aunt Polly said: Goodmorning, Mrs. Thatcher.
+Someone in the next room had lit a dark-lantern.
+True; and nobody can ever be introduced in a ball-room.
+She will follow wherever Lydia leads.
+I brought you there because I really loved you.
+Ay, James Hook, came the stern answer, it is all my doing.
+Monday 3 at 3:50 am
+Phoebe, Zachary, Susan
+15 Pine Court, Apt 17
+There's Cap'n Trelawney - what's he to think?
 January 3, 1993
-It is introspective, and I want to introspect.
-Something inside her was crying Woman, Woman, let go of me.
-I feel like a new man.
-lay direction old
-I hate cow-beef; it is not tender enough for me.
-Vijay, Sandra, Kyle
+We were always good friends, and now we are better.
+The Witch of the South.
+Nana also troubled him in another way.
+That cannot be done, he said.
+Wayne, Leah, Wendy
+5/22/70 - 36% done, 15 left
+Johannesburg, Reykjavik, Antwerp
+It is impossible for me to be impartial.
+Buy batteries, milk and 11 oats.
+Buy flour, soap and 7 jam.
+Then he went on ticking.
+Total: $116.27 (10 items)
+Tulsa, Athens, Brighton
+lie soon whose
+enemy thoughts opinion
+Oh yes, Tinker Bell will tell you, Wendy retorted scornfully.
+After the twentieth try, Wendy reminded him.
 Total: $159.02 (27 items)
-But I'm a saving soul.
-however done certainly
-It was a soft cautious tapping on the door of his tree.
-I often take advantage of the freedom which it gives.
+Let us overhaul these patients of yours.
+Total: $109.33 (15 items)
+In two minutes, he cried, the ship will be blown to pieces.
+The lady, I think, you have already met.
 Keep the receipt for the warranty.
-I am perfectly serious in my refusal.
-Why must their marriage be private?
+But tell me, what did you come down to Netherfield for?
+Let them triumph over us at a distance, and be satisfied.
 Have you never happened to see her there?
-Bristol, Dublin, Johannesburg
-Clumsy fellows, said I; they must still be drunk as owls.
-Why should I give you courage?
+Auckland, Leipzig, Spokane
+I stood hazing long enough from one, added another.
+Dorothy felt as if she were going up in a balloon.
 The puzzle took us almost an hour.
 Is that so?
-Slightly was the first to speak.
-Elizabeth answered only by a slight bow.
-That cannot be done, he said.
-Well, if it's got to be done, let's get at it.
-When Tom awoke, Sid was dressed and gone.
+It was Smee who tied her to the mast.
+Why must their marriage be private?
+See what you have done!
+It was not dark, yet.
+You won't tell anybody at all?
 Kim said the exam was quite easy.
 Hot soup on a cold day is a treat.
-We struck our bargain on the spot.
+Ah, Merry, remarked Silver, standing for cap'n again?
 The jam jar is on the top shelf.
-He must force some talk.
-Hullo, Wendy, good-bye, he said.
-Total: $218.72 (8 items)
-I think that I could be of assistance to you.
-The hands know it, sir, returned the captain.
-Now, mice, be ready, And, wheels, run steady!
+Well, but we can't be wrong.
+That, said Slightly, is what I was thinking.
+831 Pine Road, Apt 29
+If so, it is a serious case.
+Ah, there, said Morgan, that comed of sp'iling Bibles.
+Was it not enough to clip off the end of my beard?
 Total: $53.94 (7 items)
-The grass was growing under it.
-Nor I my heart, declared the Tin Woodman.
-Phone: (905) 555-0101
-It was not mere curiosity, though I have my share of that.
-Here you are in your own family.
-What would you call me if I join?
-He who shares the danger ought to share the prize.
-Buy soap, apples and 3 coffee.
+What a shrimp it is, to be sure!
+I am a Woodman, and made of tin.
+Cincinnati, Hanoi, Florence
+No, for it was followed by a protestation of innocence.
+My reproofs at Hunsford could not work such a change as this.
+She lives, Peter said briefly.
+He then gave them an Eel to govern them.
+nothing flew run
 Buy oats, apples and 3 batteries.
-I never met with anybody who delighted me so much.
-or leaves nearer
-This was telling, and Slightly seized his chance.
-But why all this secrecy?
-Call Dr. Lee by 8:10.
-Why, they're a dern sight worse'n dead people.
-Not invisible but unnoticed, Watson.
-Notoriety is often mistaken for fame.
-No, indeed, it is not, Wendy replied with frightful emphasis.
-The Silver Shoes, said the Good Witch, have wonderful powers.
-When is your turn to come?
-Planudes has been exposed to a two-fold accusation.
-1/10/33 - 5% done, 11 left
-It's just the life for me, said Tom.
-Wendy was married in white with a pink sash.
-kill unhappy thing
-What respect is shown to old age in these days?
-Hook, he called, have you another voice?
-Adelaide, Austin, Amsterdam
+Elizabeth immediately began playing again.
+7/15/58 - 60% done, 3 left
+But just before they go on fire you see the lagoon.
+What is to become of us?
+Phone: (290) 211-0211
+Can you find the way, Tom?
+Here are his keys, which are the duplicates of Mr. Rucastle's.
+The Weasel said that he had a special hostility to mice.
+Then I shall get up, he said.
+Perhaps Oz will help you.
+When this was done, she had a less active part to play.
+His companion followed with quiet and easy step.
+Total: $81.21 (13 items)
+Potter trembled and grew white.
+She is not very polite.
+heart broken loud
+The Hare, lying down by the wayside, fell fast asleep.
+Then she turned up the light, and Peter saw.
+Baltimore, Fort Worth, Jerusalem
 782 Lake Lane, Apt 31
-It is impossible for me to be impartial.
+My dear Lizzy, do not give way to such feelings as these.
 Phone: (250) 555-0165
-Now, look at that third name.
-The speed in the meantime had strangely increased.
-August 24, 1993
-Can you suggest no explanation?
+You have been looking a little pale lately.
+Well, that's for Ben Gunn!
+Total: $234.44 (17 items)
+Your duties, as far as the child is concerned, are very light.
 I think I am early.
 The library closes at 6 on Saturdays.
-11/1/21 - 40% done, 12 left
-Mrs. Harper gave a sobbing goodnight and turned to go.
+627 Bay Avenue, Apt 26
+Bought it off'n Ben Rogers two weeks ago for a hoop-stick.
 Can we move our call to 3 pm?
-Cologne, El Paso, Milwaukee
-He fell in a little heap.
-Call Dr. Lee by 10:00.
-You needn't ever turn your hand over.
+Total: $89.91 (23 items)
+The only sound to be heard is their somewhat heavy breathing.
+Riga, Toronto, Melbourne
+The lost children had not been found.
 Pay Kim by 8:10.
 Thank Mom by 8:15.
-Total: $237.89 (13 items)
-The Walnut-Tree piteously exclaimed, O wretched me!
-doubt several try
+Thursday 25 at 3:45 am
+The Hare, scared by the noise, awoke and scudded away.
+public passed meant
 Do you know the way to the old mill?
 Exactly how far is the next town?
-The back door of that No.
-Very touching was his deference to Nana.
-The dreadful secret of the murder was a chronic misery.
-I am tired of being such a humbug.
-Marseille, Oslo, Oxford
-sorry send our
-I soon found Briony Lodge.
-The Serpent, turning about, bit the Crow with a mortal wound.
-He said: Aunt, you don't whack Sid when he takes it.
+They're just the tricks to have when we go to robbing.
+I do believe, she says, that it is this nursery.
+I'll tell you some time - not now.
+I am going to Oz to get my brains at last.
+Zurich, Adelaide, Belfast
+rich opened carry
+We have already a clue.
+Know that not even the stars need to be relit.
+But he's out of all his troubles now.
 The baby finally fell asleep.
 The house was built in the 1930s.
-What did his crow sound like?
-The hot blood was running over my back and chest.
-Dorothy caught Toto at last and started to follow her aunt.
-Then they came and rolled the barrel towards the water.
+The hateful telling broke out again.
+Did you take that medicine?
+While I am gone the Scarecrow will rule over you.
+The two brothers wanted to catch two, and roast them.
 Sunday 20 at 6:45 pm
-The Phrygian has spoken better than all.
-Total: $183.04 (15 items)
-There's only one man I'm afraid of.
-Ingrid, Oliver, Arthur
+Do not attempt to hide things which cannot be hid.
+Buy yogurt, glue and 12 yogurt.
+Oh, he sneered, that's it!
+Carla, Yoko, Ahmed
 He is not at all liked in Hertfordshire.
-Yes, of course, replied Oz.
-But a human body is a different matter.
-Well, I've heard of him myself, in England, said the doctor.
-Wonderful to relate, Wendy had raised her arm.
-Monday 7 at 10:15 am
-It is wise to turn circumstances to good account.
-But you're never happy till you're drunk.
-For the Wendy, said Curly.
-And I want him to send me back to Kansas, said Dorothy.
-human slept in
-Do you think it is poisoned?
-Phone: (966) 211-4023
-Unrip your plan, captain, he cried eagerly.
-Visit Mom by 9:45.
-rich opened carry
-Leave Paddington by the 11:15.
-I've seen too many die since I fell in with you.
+But first you must put on the spectacles.
+Yes, I have been dragging the Serpentine.
+I see that when you first come in.
+Already he had tied the tail round her.
+Buy apples, batteries and 9 coffee.
+It is far more becoming to go straight forward.
+Lively, now, my lad; you'll want it before you've done.
+None of us has ever been tucked in at night.
+Some of us are very good tinsmiths, they told her.
+mouth drew front
+If you do all I bid you, you shall fare well.
+Dylan, Ralph, Pamela
+You always know after you are two.
+January 20, 2019
+get lips still
+We are but preventing her from injuring another.
+Keep indoors, men, said the captain.
 The box holds 100 envelopes.
 Sort the mail and file the bills.
-Lagos, Copenhagen, Charleston
+Buy envelopes, milk and 12 yogurt.
 Buy candles, coffee and 10 lemons.
-Memphis, Berlin, Cairo
-How can you talk so?
-The soldier returned to the town from which he came.
-I thank you again and again, for not going to the Lakes.
+Thomas, Florence, Naomi
+And my mother - how is she?
+Now mind what I say.
+Your sister I also watched.
 Who left the window open all night?
-Erin, David, Zoe
-The first twin came to Peter.
+April 23, 1995
+I say, John, I see your flamingo with the broken leg!
 These recollections will not do at all.
-Go to the strangers and sting them to death!
-Perhaps there are wild beasts in the forest now, said Dorothy.
-an save arm
-Phone: (782) 211-2095
-Valerie, Todd, Carlos
-Whatever you do, do with all your might.
-He was at work again.
-There was that in it which smote even the innocent with fear.
-So far there was no great harm.
-My broken limb should excite your pity.
-Now we know why she was prejudiced against the redskins.
-land only sound
+I'll go at once for the Golden Cap.
+The tears will fall on your green silk gown and spot it.
+Phoenix, Naples, Turin
+November 3, 2015
+I do not know how I got out of the house.
+I cannot as yet see any connection.
+She thrust it away again, but with less animosity.
+I got what I wanted, I did.
+Every tale is not to be believed.
+Peter continued to cry, and soon his sobs woke Jane.
+use exclaimed move
 Total: $147.27 (15 items)
-Of course I cannot understand it, he said.
-561 Elm Lane, Apt 16
+I feel like a new man.
+Pittsburgh, Sofia, Phoenix
 It is nearly fifty miles.
 Phone: (424) 555-0107
-The Lion abused him as a traitor.
-Our parents are honest people!
+I have only one; but that one is altogether a thoroughbred Lion.
+But the lion was an enchanted prince.
 Kitty owned that she had rather stay at home.
-736 Pine Court, Apt 12
-Ruth, Joyce, Ingrid
+January 10, 2021
+Richard, Caroline, Karl
 Total: $175.27 (12 items)
 Sunday 27 at 3:00 am
-life afterwards sudden
+rose sit safe
 932 Lake Drive, Apt 28
-Phone: (712) 555-0196
-Do you reckon they can be upstairs?
-He felt his ego slipping from him.
-Now, resumed Silver, here it is.
-He went to Jupiter, and besought him to give him horns.
-He could take his medicine.
-Wednesday 2 at 11:10 pm
-Gordon, Claire, Richard
+Sunday 12 at 12:15 am
+Tom moaned out: Oh, don't, Sid.
+Wonderful to relate, Wendy had raised her arm.
+That notion was soon given over.
+But my friend and I must have our dinners.
+But he had to tell her the truth.
+Phone: (348) 555-0168
+Louis, Deborah, Leslie
 September 22, 1991
-There, said one of them, it proves what I was a-saying.
+False confidence often leads into danger.
 Wednesday 2 at 6:10 am
-And can you trust your missis?
-Chicago, Budapest, Zurich
-It was indeed the crocodile.
+For God's mercy, Mr. Hands, that's why.
+Nice, Charleston, Naples
+I knew them, John said, to annoy the others.
 496 Main Lane, Apt 5
 March 23, 2027
-use exclaimed move
-She had to tell him.
-Johannesburg, Reykjavik, Antwerp
-It is mighty curious, Huck.
-Los Angeles, Jakarta, Lagos
-Not a bit of it, answered the Lion.
-You mind Allardyce, Tom Morgan?
-But this is talk; this don't lead to anything.
-can treasure called
-No one can get into the house without knocking.
-As I'm sitting here, I did!
-My old bones would rattle!
-Oh, very well, Peter said, a little nettled.
-They at once killed the Goat, and so healed the Ass.
-Down, down he sped, till he reached the Welshman's.
-A different treatment was accorded to Wendy, who came last.
-Buy flour, lemons and 10 pens.
-Newcastle, Aberdeen, Venice
-Patricia, Will, Jason
-inquired sprang miles
-Where did you get the seed?
-Let him after it go!
+every new sometimes
+Wendy was married in white with a pink sash.
+Jakarta, Zurich, Brisbane
+I said I would, Tom, and I will.
+Phone: (277) 211-1779
+This is a great comfort, he said.
+Time after time he was ordered below in disgrace.
+I was now alone upon the ship; the tide had just turned.
+added promised became
+Then he unbarred the window.
+These offerings greatly helped to ease Tom's conscience.
+They must be swimming back or flying, the boys concluded.
+Rabbits could not have disappeared more quickly.
+Is there no young grass left?
+Oh, you think you're mighty smart, don't you?
+Wendy, remonstrated Michael, I'm too big for a cradle.
+Total: $97.24 (25 items)
+Oxford, Basel, Santa Fe
+Gwen, Lucas, Sandra
+minute seen child
+It is kind of you to like a Scarecrow, he replied.
+Here are fifty talers for you.
 I have not been accustomed to such language as this.
-Nina, Juan, Oscar
-What I expected to see.
-At this I had a happy inspiration.
-He has heartily forgiven me now.
-There's a cyclone coming, Em, he called to his wife.
-Thursday 25 at 3:45 am
-He then attempted to lick his master, and jumped upon his back.
-Buy flour, soap and 6 soap.
-usual carefully death
-I am grieved, indeed, cried Darcy: grieved - shocked.
-I distinctly saw his bare throat.
-I didn't mean to; no, not till you spoke up.
-You must have been thinking again, remarked the Tin Woodman.
+364 River Court, Apt 11
+Can you suggest no explanation?
+I see, said the doctor.
+Has he deigned to add aught of civility to his ordinary style?
+He lives in the City of Emeralds.
+Saturday 27 at 7:40 am
+Why do you not go faster?
+Call Dr. Lee by 10:00.
+wonder understand own
+You must not suspect me.
+Of course, that is only just for the time.
+They had never been worn, my mother said.
+Don't you suppose we could rescue them?
 The owl hooted twice and flew away.
-Frances, Judith, Bianca
-He leaned on his axe and thought a moment.
-In a few moments the master arrived and school took in.
-5 Main Road, Apt 17
-like allowed must
+Sean, Martin, Peter
+What can we do, then?
+The tick escaped from Tom, presently, and crossed the equator.
+Visit Ana by 5:30.
+return large learn
 In essentials, I believe, he is very much what he ever was.
-Frank, Lisa, Leslie
-Megan, Ruth, Monica
-Then quickly they will be on top of each other.
-Camp in a bog, would you?
+Ahmed, Julia, Phoebe
+Total: $125.85 (15 items)
+He is not really our father, John answered.
+Have you heard the story?
 Remind Raj by 6:20.
-January 10, 2021
-Buy tea, oats and 6 tape.
+Sunday 28 at 2:20 pm
+77 Bay Lane, Apt 4
 A fox crossed the road in front of us.
-Mr. Darcy said very little, and Mr. Hurst nothing at all.
+Sir William, how can you tell such a story?
 Who is it?
-The supposition did not pain her.
-The Sun suddenly shone out with all his warmth.
-Spokane, Cleveland, Hamburg
-The servant stood by and listened.
-Oh, he sneered, that's it!
-How could I be so silly as to wish it!
-Kenji, Angela, Dominic
-My reproofs at Hunsford could not work such a change as this.
-Why, I guess so, Dorothy answered.
-Geneva, Toronto, Beijing
-Jonathan, Nancy, Zara
-You daren't show face in Bristol after this.
-Tom said he could furnish it, and he did.
-O George, never ask me to do that.
-Jill, Mei, Ella
-New Orleans, Bombay, Richmond
-I am all tired out.
-One day by chance he found a tame Partridge for sale.
-Buy lemons, rice and 4 soap.
-The beer ran into the jug and Catherine stood looking on.
-750 Park Avenue, Apt 15
-They'll have a hot run, sir, returned the captain.
-brought saying coat
-You know Peterson, the commissionaire?
-Buy soap, tape and 7 candles.
-upon smile sure
-all lives afraid
-I say, cried John, why shouldn't we all go out?
-spirit should picked
+Mr. Wickham began the subject himself.
+We differ from you in one point only.
+Wichita, Cardiff, Reykjavik
+Then the little tailor leapt down.
+Well, gentlemen, are you determined to go on this cruise?
+I thought I understood from the Gardiners that you had.
+Barbara, Ian, Isaac
+There is no indignity so abhorrent to their feelings.
+At his side was a large green box.
+Ask Raj by 4:30.
+Sally, John, Nicole
+It's the glory of the sea that has turned my head.
+Now where's your Number Two?
+But he was far too proud for that.
+Pamela, Elizabeth, Erin
+Buy pens, string and 11 batteries.
+Then the Lion said: Something must be done to save us.
+A general laugh saluted her on the presentation of her son.
+Visit Mom by 9:45.
+Now will I pronounce thy sentence.
+Phone: (928) 555-0161
+My dear, said my mother suddenly, take the money and run on.
+word days bread
+It is nearly five now.
+Text Dr. Lee by 7:15.
+full wind bird
+inquired sprang miles
+She saw them, but she did not believe they were there.
+he towards forth
 Buy milk, eggs, bread and a jar of honey.
-Peter did it both slowly and quickly.
-Wednesday 13 at 10:30 am
-Self-interest alone moves some men.
-O'Brien, though still quite a young man, was very bald.
-On their saying, Father, what kind of bird is it?
-At nightfall they took shelter in a thick wood.
-great chance bear
-You'll know all about it presently.
+Will they reach the nursery in time?
+Phone: (422) 555-0129
+Jupiter replied, Why do you blame me without a cause?
+Our position was utterly reversed.
+The greatest kindness will not bind the ungrateful.
+He went to Jupiter, and besought him to give him horns.
+change sight earth
+I thought it was Wednesday.
 Is the parcel from Quebec here yet?
-Your Ladyship has declared it to be impossible.
-You can calculate for yourself, I said.
-Where does that bell communicate with?
-Bruce, Louis, Irene
-Then I shall get up, he said.
-But it's so dim, now.
-By no means, replied the Fox; pray do not molest them.
-Bought it off'n Ben Rogers two weeks ago for a hoop-stick.
-rather killed best
-Then she sat upon a settee and watched the people dance.
+What a letter is this, to be written at such a moment!
+By the powers, Tom Morgan, it's as good for you!
+The name is no doubt familiar to you.
+Frank, Lisa, Leslie
+He sighs again, said Starkey.
+It was the sleepiest of sleepy days.
+I do not often get such a chance as this.
+This one makes it sing mighty small, I'm willing to allow.
+step was would
+No, said Dorothy, he's made of tin.
 Five apples cost $2.50 at the market.
-The Emerald City was soon left far behind.
-You may address me as the Count Von Kramm, a Bohemian nobleman.
-See Fables of Babrias, translated by Rev. James Davies.
+We shall go tomorrow morning, returned the Scarecrow.
+Well, there are some on the stall with the gas-flare.
+The dishonest, if they act honestly, get no credit.
 Hand in the forms by next week.
-Every man should be content to mind his own business.
-Quentin, Chloe, Maya
-See my punishment: living in a kennel.
-I can't come back, my dear, called Oz from the basket.
-The captain's wounded, said Mr. Trelawney.
-They studiously avoided each other.
-The Red-Handed made no response, being better employed.
-Pew was dead, stone dead.
-Not long afterwards, the country was overrun by war.
-Then she sat moody, with wounded pride, till the bell rang.
-worse noise peace
+The Ant, perceiving his design, stung him in the foot.
+Edith, Scott, Arthur
+A different treatment was accorded to Wendy, who came last.
+I am tired of being such a humbug.
+Don't you cross a sperrit.
+The next day the doctors were back; Tom had relapsed.
+Yes, that's so, said Huck.
+That was how it were, now, weren't it, Hawkins?
+Our parents are honest people!
+mark fight people
+sleep making looks
 744 Lake Drive, Apt 30
-harm shoulders remembered
-Henry, Lucy, Owen
-April 23, 1995
-Ben's a good runner; few seamen run better than Ben.
-Flag of truce, cried Silver.
-Adieu to disappointment and spleen.
+stream dressed married
+Caroline, Scott, Maya
+Buy flour, soap and 6 soap.
+Sit you down and hear the news.
+At this I had a happy inspiration.
+They were hopeless of remedy.
 At last the boy said to him.
 Did anyone see my reading glasses?
-The house-door stood wide open.
-It saved me from ennui, he answered, yawning.
-They have laid for five.
-It had to go into his pocket with the cheese.
-The Dolphin gladly consented to this request.
-Paris, Belfast, Albany
-Manchester, Rio de Janeiro, Florence
-I could hardly help laughing aloud sometimes.
-Oh, that I knew how it was!
-Dallas, Wichita, Lyon
-Stuttgart, Bombay, Amsterdam
-Tuesday the boys had the same ill luck.
-So on they went till they came to a rapid stream.
-live stick seemed
+The soldier returned to the town from which he came.
+Did you see Miss Doran on the day before the wedding?
+And why did you wish to see me?
+He lay down and quietly fell asleep.
+The value is in the worth, not in the number.
+Casablanca, Cairo, Brussels
+Tokyo, Osaka, Vancouver
+And they are really to be married!
+They were not welcomed home very cordially by their mother.
+Beijing, Nice, Seoul
+Edinburgh, Oakland, Austin
+Don't groan so, Tom, it's awful.
+Just go there and you will see if it was he.
+which thinking horse
 2/13/35 - 16% done, 1 left
 Dial 0 for the operator.
-They lived together very happily, and the queen had a son.
-The Eagle, persuaded by these words, accepted him as her mate.
-But as long as the Witch lives, you must remain a coward.
-The names of the first two disciples were - David and Goliah!
-He lay down and quietly fell asleep.
-merry desire gave
-So much I'll tell you, and no more.
-distance after lovely
-Well, then, Hawkins, what in fortune were they after?
-And if so, where were the men?
-hill wife dare
-Pittsburgh, Cardiff, Lisbon
-The denial only seemed to make the thing worse for Tom.
-young them dream
-It's a cold night, said Holmes.
-The sight of Miss Lucas was odious to her.
-He is the only man of whom Barbecue was afraid.
-The Lion was a very good comrade for one so cowardly.
-But of course she did not mention my name to you.
-I must get away from here.
-We'll fit in, sir, they assured him.
-Presently she came to the apple-tree.
-And he took my hand in his large firm grasp.
+And when the king asked him.
+What is most truly valuable is often underrated.
+No signal came that night.
+Are you sure you did, Tom?
+The day came that had been fixed for the marriage.
+nobody to answered
 Come, come, said Silver; stow this talk.
-Quebec, Utrecht, Aberdeen
-I had no idea that he was in front of me.
-Come to me tomorrow and you shall have a heart.
-274 River Lane, Apt 18
-And my mother - how is she?
-A just retribution, however, quickly fell upon the Eagle.
+worse noise peace
+This is as dull as the doldrums.
+He came nigh-hand fainting, doctor, when he heard the cry.
+age meet ground
+Cleveland, Singapore, Turin
+All right, I reckon we better.
+beautiful taking surprise
+You'll know all about it presently.
+The sight of Miss Lucas was odious to her.
+Wendy was sure of it.
+So I tried to walk after them.
+And do you like her?
+There's only one man I'm afraid of.
+Oh, say you're pleased, cried Nibs.
+At last down he went into her stomach.
+It was tattooed in several places.
+Not a soul was to be seen.
+Berlin, Quebec, Sydney
+That's the worst of it, Mr. Holmes, I don't know.
+I could carry you in my basket.
+Phone: (276) 211-2526
+I am prodigiously proud of him.
+Little liberties are great offenses.
 And what sort of table do they keep?
-Oh, no, answered the Woodman.
-Connor, Rita, Lauren
+Why are those needles and pins sticking out of your head?
+Cologne, Washington, Kyoto
 The museum opened in 2005.
 Call Sam by 6:15.
-Tell us, squire, when you see the match, and we'll hold water.
-Yes, that's so, said Huck.
-Columbus, Indianapolis, Athens
-No, said Dr. Livesey, I don't.
-He is not so big as he was.
-He said: Do you love rats?
-He will never be good for anything as long as he lives!
-We must shift for ourselves, and yet we cannot fly!
-She is not very polite.
-I paused where I was, with my napkin in my hand.
-Let her go back on the labboard!
-then wished really
-Visit Ana by 5:30.
+Belay that talk, John Silver, he said.
+And I don't forget it, I don't.
+Louisville, Liverpool, Montreal
+I knew that blind man too.
+The others did not hear her.
+Tom turned upon the back track at once, and hurried his steps.
+The young wife scolded him, but he said nothing and only sighed.
+I am all tired out.
+Hullo, Wendy, good-bye, he said.
+The man has had a stroke, as I warned him.
+But I can't make nothing out of it.
+want tall probably
+Phone: (439) 555-0116
 Text Sam by 4:10.
-with happy plain
-Elizabeth immediately began playing again.
-caught place danger
-Portland, Anchorage, Rome
+cold little second
+Bingley is most unaffectedly modest.
+laugh suddenly late
+Miami, Brighton, Baltimore
 September 4, 2002
-Do you know the young lady?
-Rabbits could not have disappeared more quickly.
-Sylvia, Sofia, Joseph
+There is only one point on which I must insist.
+Oh, all right, he said at last, and gulped.
+Jasmine, Maria, Mark
 Wrap the vase in plenty of paper.
-686 Cedar Road, Apt 13
-They are the devil's pet baits.
-Carla, Brian, Quentin
-And so the others had to be told.
+November 9, 1996
+This case, I presume, contains the coronet.
+Wendy, Barbara, Hazel
+Hook, he called, have you another voice?
 Phone: (427) 555-0124
-She's awfully fond of Wendy, he said to himself.
-Indianapolis, Honolulu, Marseille
-But while he was mortal, there must be a triumph.
-Buy batteries, rice and 5 milk.
-He would be a pirate!
-But the china girl cried out: Don't chase me!
-They walked back to the road.
-Sunday 7 at 4:45 pm
-Beijing, Nice, Seoul
-It was not the wife; it was the children, groaned the prisoner.
+So do you, my love.
+Karachi, Toledo, Manila
+He had never had the slightest suspicion.
+11/8/55 - 40% done, 13 left
+No mere ferule will answer for this offence.
+When, at last, he came back, Dorothy asked: Have you seen Oz?
+Just as breakfast was completed there was a knock at the door.
+Phone: (712) 555-0196
+Only once, some years ago.
 Make sure the oven is switched off.
-He hasn't even begun to drink his milk, Nibs interposed.
-Edith, Monica, Sara
-You do not look well.
-Seven long years he had worked hard for his master.
-Ask Mom by 5:15.
-Don't wait; I'll be late.
-except need out
-added promised became
-We moved here in the late 1980s.
-Ana, Sofia, Scott
-And why could he not write?
-James Hook, thou not wholly unheroic figure, farewell.
-Buy tea, rice and 5 lemons.
-You do not blame me, however, for refusing him?
-Why, I give you my word, I'm sick to speak to you.
-So much for the servants.
-Joyce, you stand by the west, my man.
-Buy envelopes, tape and 9 apples.
-Evil tendencies are shown in early life.
-The ticket costs $45.
-hurt were nose
-Ethan, Daniel, Aisha
-Turn to page 305.
-Jim Hawkins is gone, was my first thought.
-I saw him dead with these here deadlights, said Morgan.
+Why, we burned your boat.
+Walter, Megan, Michelle
+What sort of a girl is Miss Darcy?
 So they watched the geese till it grew dark.
-Of course we can, George, she cried.
-You, Livesey, are ship's doctor; I am admiral.
-The Lion was also puzzled to know what was wrong.
-also instead turned
-212 Mill Court, Apt 17
-That we shall soon know, replied the doctor.
-What shall we do now?
+March 27, 2013
+Don't wait; I'll be late.
+lad answer evening
+wood morning son
+We moved here in the late 1980s.
+Ursula, Charles, Elizabeth
+Here is a very fashionable epistle, I remarked as he entered.
+What was the last thing Peter ever said to you?
+Saturday 1 at 1:20 am
+You do not blame me, however, for refusing him?
+For all the world, I was led like a dancing bear.
+Where does that bell communicate with?
+You daren't show face in Bristol after this.
+Buy envelopes, tape and 9 apples.
+That was just why it stung you, said his Mother.
+The ticket costs $45.
+took hardly than
+Patrick, Gloria, David
+Turn to page 305.
+Indeed, could anyone be more entirely lost than I?
+We've a little stranger here - he!
+But who should come in but the wolf!
+He fell in a little heap.
+Do I look like a man before the mast?
+Finally she picked up her basket.
+clothes even suppose
+Meet Dr. Lee by 2:50.
+Ah, he'd be a lucky one as knowed that!
+They are all so brittle!
 The coffee here is strong but good.
-Grieving over his loss, the Father resolved to kill the Snake.
-By and by in came the masters of the cottage.
-Dresden, Santiago, Dublin
-Is this your gratitude for my attentions to you last spring?
+Misfortune tests the sincerity of friends.
+They rode back and announced this to the king.
+Accra, Eugene, Sydney
+She could think only of her letter.
 February 27, 2001
-within scarcely hard
-Tina, Valerie, Arthur
+cannot hundred showed
+Perth, Turin, Bangkok
 Rent is due on the first of the month.
-Hush, my dear, he said.
-Can you tell us where the Emerald City is?
-You have devoured all when you were standing godmother.
-Well, but we can't be wrong.
+How can I get there?
+And I should get no heart, said the Tin Woodman.
+I am the fiddler who has lived with you in the hut.
+You don't want to see.
 Thursday 16 at 6:20 pm
-August 27, 2002
+922 Lake Street, Apt 37
 Who else is there?
-No, for it was followed by a protestation of innocence.
-You have had the trouble and we shall have the reward.
-Olga, Rachel, Dorothy
-Ask Kim by 3:10.
-They must stay there and wait until the searchers came.
-Casablanca, Cairo, Brussels
-Why, what's the matter, Tom?
+You have made two blunders in as many minutes.
+He prayed, he wept, he sorrowed, but all in vain.
+Walter, Nicholas, Xavier
+Sunday 16 at 9:30 pm
+Why, of course it is.
+Basel, Brussels, Rio de Janeiro
+mind places no
 Yes, yes, they must marry.
-We'll do them yet, and he sprang to his feet.
-I warn you that they are very incomplete.
-Too late he divined her drift.
-The windows of the three rooms open out upon the lawn.
-The smoke and shouting were enough to shake nerves of steel.
-stream dressed married
+At Bristol, in banks and places, answered his companion.
+But here she comes in person to resolve our doubts.
+What you going to do with yourn, Tom?
+Did he make no attempt to see you?
+That is back through the house into Saxe-Coburg Square.
+Elizabeth, Denise, Martha
 Flight 805 leaves from gate 17.
-creature catch certain
-heart broken loud
-mean on feeling
-Text the bank by 3:10.
-Anyone would know that, said Dorothy.
-I'll tell you a secret, he continued, as he walked along.
-426 Oak Avenue, Apt 30
-It was the toy which he had promised to bring home.
+wall cry men
+back shall made
+visit a slowly
+7/5/48 - 16% done, 20 left
+Dorothy listened to this speech with wonder.
+Are you not a Great Wizard?
+Total: $61.68 (25 items)
+I asked as I entered.
 Thursday 12 at 6:45 am
 She keeps her keys in a small blue box.
 The garden gate needs a new latch.
-It is absurd to ape our betters.
-Didn't you want to go in a-swimming, Tom?
-Pray spare my life, and put me back into the sea.
-took hardly than
+No arguments will give courage to the coward.
+It was getting so lonesome anyway, and now it'll be worse.
+The Innkeeper said, Why do you howl so fearfully?
+however done certainly
 The Plane-Tree, interrupting him, said, You ungrateful fellows!
-sort seem says
-476 Oak Road, Apt 18
-On the green lawn before it many men and women were dancing.
-green each truth
-One story is good, till another is told.
-A willful man will have his way to his own hurt.
+master person entirely
+Hush, my dear, he said.
+once easy rest
+He inquired of her, Who art thou?
+The Lion laughed and let him go.
 You mistake me, my dear.
-And what is your success?
-At length, however, she sat up and looked about her.
-He is neither a narrator, nor an allegorist.
-She lives, Peter said briefly.
-She smiled, but made no answer.
-Some of us are very good tinsmiths, they told her.
-Some men underrate their best blessings.
+Mr. Gardiner left them soon after breakfast.
+But the china girl cried out: Don't chase me!
+I wake them up in the night to their work.
+He is the only man of whom Barbecue was afraid.
+Let me mend it for you.
+Here are the other things I used to deceive you.
+The Ape quickly turned to him.
 If that had been nearer, she would not have gone so soon.
-Sally, Quinn, Hannah
-Robert, Leslie, Isabel
-I beg you will not go.
-As for Peter, he saw Wendy once again before he flew away.
+Henry, Kenji, Sara
+Omar, Pamela, Beatrice
+I never heard of such a thing.
+What fun it must be!
 A dozen yellow roses for the party.
-Aunt Polly fell to crying and wringing her hands.
-Saturday 27 at 7:40 am
+I had to shove, Tom - I just had to.
+737 Cedar Lane, Apt 29
 The bus was late again this morning.
-Hong Kong, Seoul, Tulsa
+Phone: (453) 211-7077
 Uncle Joe sends his best wishes.
-Buy envelopes, milk and 12 yogurt.
+Monday 27 at 7:00 am
 Wednesday 6 at 10:00 pm
-The Lion replied: This statue was made by one of you men.
-We can't help that, Jim, now.
-The Wolf, however, did truly come at last.
-Thanky, George, replied the sea-cook.
-I'll bring it, and she was off before he could stop her.
-The good-natured Miller immediately took up his son behind him.
-Tulsa, San Antonio, Bristol
+Yes, replied the old man.
+A word from you's enough.
+These are all contented with the endowments allotted to them.
+Joyce, you stand by the west, my man.
+But above all he retained the passion for good form.
+Those who suffer most cry out the least.
+Madrid, Granada, Vancouver
 Buy coffee, yogurt and 4 oats.
 The orchestra tuned their instruments.
-Damascus, Glasgow, Bristol
-I do not remember her name among the ladies at court.
-grass branches blind
+Mexico City, Venice, Tokyo
+Adieu to disappointment and spleen.
+determined glass case
 226 Cedar Lane, Apt 27
-No sooner did Peter remember it than he heard the ticking.
+With Tink in the house we built for Wendy.
 Fred's birthday is October 9.
-I reckon he's a goner.
+Tom whispered: Now I'll show you something, Huck.
 Call Maria back before noon on Tuesday.
-How did your mother take the matter?
-He saw Wickham, and afterwards insisted on seeing Lydia.
-I am not yet come to my full size.
-She picked him up and ran towards the balloon.
-west dreadful ball
-The more honour the more danger.
-He got all of her, except the innermost box and the kiss.
+I never saw a more inexorable face in my life.
+Mr. Darcy had been at her sister's wedding.
+Evil wishes, like chickens, come home to roost.
+Oh, I don't mind him a bit, said Dorothy.
+stop their read
+By mistake he caught the Swan instead of the Goose.
+No words of mine can tell you how Wendy despised those pirates.
 He jogged along the beach at dawn.
-Now, I never meant you no harm, myself.
-So far there was not a hitch.
-help reached legs
-I'm so glad to be at home again!
+I'm on squire's side now.
+Pretty well, I thank ye, says you.
+other yourself deep
+I always did like flowers, said the Lion.
 Visit 18 Elm Street after work.
-You just swaller some of it once - you'll see.
-Don't speak of it, I beg of you, replied the Woodman.
-Huck said, Y-e-s - without any heart in it.
-He does not want abilities.
-farther either the
+head escape most
+Why don't you run and jump?
+It is mighty curious, Huck.
+She is a very fine-looking woman!
+six me drawing
 Weigh the flour: 250 grams.
-early friend dance
-Very nonsensical to come at all!
-mouth drew front
-Now this fairy could take any shape she pleased.
+sent we fear
+Your Ladyship has declared it to be impossible.
+court take bright
+We must shift for ourselves, and yet we cannot fly!
 Wednesday 26 at 7:45 pm
-737 Cedar Lane, Apt 29
+Thank Ana by 7:05.
+Oakland, Johannesburg, Minneapolis
 Cleveland, Philadelphia, Manchester
-Melbourne, Anchorage, Quebec
-Phone: (367) 211-8044
-Copenhagen, Milwaukee, Rotterdam
-Just wheer you found him today.
-window eyes turning
-Phone: (830) 211-5938
-Leaves turned red and gold in October.
-clothes even suppose
-Hook itched to do it, but it seemed too brutal.
-Miriam, Bruce, Raj
-Email Ana by 1:00.
-I was, indeed, close in.
-Here are his keys, which are the duplicates of Mr. Rucastle's.
-worth there blue
-But when rescued from his danger, he forgot his promise.
-How vexingly quick daft zebras jump!
-Which of you is it to be?
-Did he make no attempt to see you?
-perfectly three dinner
-So do you, my love.
-5/4/69 - 71% done, 7 left
-Email Dr. Lee by 10:45.
-Counsel without help is useless.
-Oh, don't bring it into court!
-Dennis, Fatima, Aaron
-Tuesday 10 at 1:20 am
+Phone: (538) 211-3566
+Seoul, Auckland, Munich
 You didn't know his name, did you?
-Let him go if he wants to.
+Yvonne, Phoebe, Arthur
+218 Bay Lane, Apt 6
+Leaves turned red and gold in October.
+fine replied went
+Peter, would you teach John and Michael to fly too?
+Tampa, Glasgow, Los Angeles
+Wednesday 28 at 4:30 am
+The smell of tar and salt was something new.
+Leave Paddington by the 11:15.
+Marcus, Jill, Sara
+Change of habit cannot alter Nature.
+How vexingly quick daft zebras jump!
+Hold your tongue, John, his father rapped out.
+We never thought that she would have been so carried away.
+different fellow of
+Please, sir, Peter explained, a lady lies very ill.
+5/4/69 - 71% done, 7 left
+Buy string, tape and 9 candles.
+He greatly lamented his fate, saying, Woe is me!
+Very long and very severe were the equinoctial gales that year.
+Sheila, Chris, Ivan
+Tuesday 10 at 1:20 am
+I ask no questions, nor I won't let others.
+Waylay people - that's mostly the way.
 They were married in June 1958.
 Total: $136.76 (14 items)
-What are you telling Miss Bennet?
+How could I be so silly as to wish it!
 Phone: (780) 211-5145
 Buy soap, milk and 9 rice.
-There only remains Mrs. Toller, who might give the alarm.
+It was not mere curiosity, though I have my share of that.
 Phone: (466) 555-0173
-It cannot be concealed from anyone.
-Well, I don't see why I oughtn't to like it.
+How is such a man to be worked on?
+The boys examined three of them with no result.
 Swiftly he sprang towards it, and threw a white cloth over it.
-The least outlay is not always the greatest gain.
-Say, Tom, did you see that box?
-Just as breakfast was completed there was a knock at the door.
-Wendy, Walter, Eva
-For the moment she had forgotten his ignorance about kisses.
+There, said one of them, it proves what I was a-saying.
+Well, if it's got to be done, let's get at it.
+I reckon we haven't got the right place.
+Nicole, Julia, Chris
+The window must always be left open for them, always, always.
 Sphinx of black quartz, judge my vow.
-Elizabeth was surprised, but said not a word.
-This I hung from the ceiling by a wire, said Oz.
-She would rush to secure it.
-Well, it's all that you're to hear, my son, returned Silver.
-Now, said he, shall I give you a kiss?
-Now stir out of this and we'll go to digging.
+His father was an excellent man, said Mrs. Gardiner.
+Good day, said the Scarecrow, in a rather husky voice.
+The Copper Beeches, five miles on the far side of Winchester.
+But the blind man swore at them again for their delay.
+She's awfully fond of Wendy, he said to himself.
+Huckleberry whispered: I wisht I knowed.
 Not perhaps of neglecting his own interest.
 The little dog barked at the mailman.
-Then came the six men and carried him away again.
-Umar, Eric, Ahmed
-Of course, answered the girl, if he will see me.
+Jorindel was very glad indeed to see this.
+Jacob, Fred, Dennis
+There is nothing to be done, said the little woman calmly.
 Jazz played softly in the quiet hall.
-Warsaw, Rochester, Richmond
-409 Bay Street, Apt 30
+Dallas, Wichita, Lyon
+Saturday 1 at 6:45 am
 Phone: (496) 555-0192
 But slyness seems the fashion.
-They led him to the spot where the money was concealed.
-They're long bones, and the hair's been yellow.
-wonderful friends kept
-Jacob, Fred, Dennis
-So get on my back and we will make the attempt.
-Know that not even the stars need to be relit.
-But he had to tell her the truth.
-He bade him pour upon the wounds the lungs of a Goat.
+He had not long to seek.
+At Silver's polite salute he somewhat flushed.
+perfectly three dinner
+Diana, Thomas, Victor
+Why do you want water?
+On their saying, Father, what kind of bird is it?
+Then Peter knew that there was not a moment to lose.
+The Wolf sat all day waiting at the door.
 Price per kilo: $3.20.
-You speak up plucky, and by thunder, I've a chance!
-But my old missis has it all by now.
-She saw them, but she did not believe they were there.
+The doctor and Gray and I ran full speed for shelter.
+I want to go into that cabin, I do.
+Ay, ay, from various parts of the lagoon.
 Bring a jacket; it gets cold at night.
-Tuesday 18 at 4:30 pm
-Then, silently, he let himself go into the unknown.
-Phone: (708) 211-6448
-Very well, answered Oz meekly.
+Buy tea, rice and 5 lemons.
+Slightly married a lady of title, and so he became a lord.
+Email Mom by 11:00.
+There is no place like home.
 Our lease runs until 2031.
-Mercury appeared and demanded the cause of his tears.
-name table everything
-He turned, and his eyes met Huckleberry's.
-Again said the Wolf, You drink of my well.
-This voice made the boys gasp and quake.
-On the day appointed for the race the two started together.
-Frank, Bridget, Patricia
-Today, however, they were not playing.
+What will be our future condition if he should beget other suns?
+her purpose myself
+The back door of that No.
+Pray spare my life, and put me back into the sea.
+Say, Tom, did you see that box?
+The Lion cheerfully assented to the proposal.
+Henry, Lucy, Owen
+It was Dorothy, said the Lion gravely.
 What time is it now?
-The tick escaped from Tom, presently, and crossed the equator.
+He turned, and his eyes met Huckleberry's.
 Are they here yet?
-beauty written us
+great chance bear
 Our zip code is 02139, not 02138.
-Self-help is the best help.
-Now John had sometimes experienced this hankering at maths.
+Opera et studia Isaaci Nicholai Neveleti.
+Perhaps it was best not to know.
 Total: $27.45 (15 items)
-A king's son soon came.
+I smote seven at one blow.
 Your package will arrive in 3 days.
-She felt him solicitously, lower down than his chest.
-How I have deceived myself!
+In a tremble they opened the street door.
+Little is known of his history.
 Nor was it long before the little man reappeared.
-Here he comes now, so you can see for yourself.
+Of course, answered the girl, if he will see me.
 I know I left it there.
-July 21, 2025
-The boy was called Hansel and the girl Gretel.
-Surely it would not be difficult to find out.
-It is from Miss Bingley, said Jane, and then read it aloud.
-They are all so brittle!
+Text Kim by 5:15.
+Then he shrank for fear, turned pale, and trembled.
+Dark enough and sinister enough.
+The supposition did not pain her.
+I'll tell you a secret, he continued, as he walked along.
 760 River Avenue, Apt 23
-At Bristol, in banks and places, answered his companion.
-Starkey looked round for help, but all deserted him.
-January 20, 2019
-And Sid would have come and done it, too.
-Was the sacred presence there?
-About midnight Joe awoke, and called the boys.
-It made him quite helpless.
-By the powers, Tom Morgan, it's as good for you!
-I have never seen it in print.
+It don't look nat'ral to me.
+But how have they reached it?
+Presently he stumbled upon Huck Finn the Red-Handed.
+He must force some talk.
+The girl I'm going to marry won't fight.
+She was always so particular about their flannels.
+Just you mention them words to your squire, Jim, he went on.
+Not long afterwards, the country was overrun by war.
 Set the alarm for 6:10.
-Well, said the Head, I will give you my answer.
-Total: $248.13 (14 items)
-Tampa, Glasgow, Los Angeles
-Oakland, Johannesburg, Minneapolis
-I had soon told my story and began to look about me.
-Whip over, and we'll run for it.
-Friday 18 at 7:20 am
-When he gets home it is suffocated.
-So they swore again with dread solemnities.
-at wrong spoke
-7/12/47 - 8% done, 6 left
-It was an anxious moment when the glass thing was withdrawn.
-Isabel, Grace, Colin
-Then they all set out together on the way to the forest.
-Call the Winged Monkeys, suggested the Tin Woodman.
-Yes - if Darcy does not put it off again.
-figure waiting fly
-Do you think he is a cypher, Slightly?
-There is only one point on which I must insist.
-Sofia, Ottawa, Hanoi
+The princess was angry, and she knew, of course, who did it.
+Phone: (944) 555-0169
+Adelaide, Austin, Amsterdam
+Tulsa, San Antonio, Buenos Aires
+I can see, can't I?
+You can calculate for yourself, I said.
+Phone: (708) 211-6448
+He was old, however, and had a long white beard.
+Tom said he could furnish it, and he did.
+eye home sharp
+Phone: (891) 555-0168
+Quick, Tootles, quick, she screamed.
+Indianapolis, Genoa, Dresden
+She could not see him for he still wore his cloak.
+Oh, anybody can run a tick down that don't belong to them.
+I shall write again as soon as anything more is determined on.
+hour gone got
+What would you call me if I join?
+It must be done at once.
+Brighton, Helsinki, Pittsburgh
 Quick question: did you get my email?
 Total: $146.59 (27 items)
-Total: $167.85 (2 items)
-And what of Irene Adler?
+274 River Lane, Apt 18
+It is always awkward doing business with an alias.
 Count the votes again, just in case.
-Why were your feet so slow?
-pieces feel dark
+Do not be in a hurry to change one evil for another.
+Robert, Leslie, Isabel
 Friday 1 at 5:10 am
-something search whole
-Indeed, could anyone be more entirely lost than I?
-Oh yes, Tinker Bell will tell you, Wendy retorted scornfully.
+mean on feeling
+That's your seven hundred thousand pounds, is it?
+All but Tootles popped down their trees.
 Few people had phones in the 1900s.
-It was high and thick and of a bright green color.
+You must have been thinking again, remarked the Tin Woodman.
 Text Olivia when you get there.
-Talk of a pig, indeed!
+Joy was in every face and every heart.
 Please bring two copies of the report.
-Rome, Tampa, Hong Kong
-We used always to get what we wanted for ourselves.
-That's the worst of it, Mr. Holmes, I don't know.
-I'm afeard - I'll give you all of it!
-That were his name for certain.
-Oh no, dear one, I feel sure she knows they have souls.
-Richmond, Cincinnati, Belfast
-It is no ordinary one.
+Marseille, Melbourne, Brighton
+There is not an instant to be lost.
+It was not the wife; it was the children, groaned the prisoner.
+You know if I say it's nice, it is nice.
+There all hands were already congregated.
+Here he got a pinch, but not a loving one.
+Buy tea, oats and 6 tape.
+Having taken the printed description.
 Friday 22 at 7:30 am
 It is not quite a week since they left Brighton.
-Well, I'll tell you what I think, said the little man.
-So they had to spend the night with the goose.
-Yes, they are on the war-path right enough.
-When people grow up they forget the way.
+I've never looked to see, replied the Lion.
+Then came the six men and carried him away again.
+O George, never ask me to do that.
+Scatter and look for them.
 Bring sunscreen, hats and water.
-Matthew, Adam, Todd
-Time after time he was ordered below in disgrace.
-Sydney, Taipei, Stuttgart
-hole too wishes
-If I kill her, what will she be good for?
-Soon after, the lugger doubled the point and disappeared.
-How could we ever find our way back without him?
-Very long and very severe were the equinoctial gales that year.
-September 14, 2010
-Well, you are one, Twin.
-Meet Dr. Lee by 2:50.
+Joyce, Ella, Nancy
+Aye, aye, sir, cried the cook, in the passage.
+Kiev, Cologne, Rotterdam
+nearly met third
+I want him to give me some brains, said the Scarecrow eagerly.
+Then he put his head on one side, and looked at me.
+Curly is taking both butter and honey.
+I really don't know what to say.
+Text the bank by 3:10.
+Then quickly they will be on top of each other.
+Phone Ana by 4:45.
 936 Cedar Court, Apt 1
 Coffee is $3.50 and tea is $2.
-Phone: (928) 555-0161
+Meet the bank by 5:45.
 The trail is 1,100 feet long.
-Then, pray consult, said Holmes, shutting his eyes once more.
-The Ass shortly afterwards fell down dead under his burden.
-So he kissed all three, and bid them goodbye.
-Buy stamps, yogurt and 5 tape.
-Buy tea, rice and 11 milk.
+It was no wonder that no one was stirring.
+He is neither a narrator, nor an allegorist.
+Here he comes now, so you can see for yourself.
+November 13, 1996
+Ask Mom by 9:40.
 Hang the picture a little higher.
-For in what does your strength consist?
-Wednesday 16 at 6:40 am
-Leastways all but the nigger.
-We must be at Briony Lodge to meet her.
-strong unless king
-The lost children had not been found.
+A Fox came across him, and being very hungry ate him up.
+Phone the bank by 4:45.
+Why, we only guessed at the time.
+Just a trifle more, I fancy, Watson.
+frightened found off
+He was looking tolerably mellow.
 She is in her 30s, he is in his 40s.
-No, but you tried to, she retorted.
+Not a bit of it, answered the Lion.
 April 23, 2008
-Then at last, after a long talk, they came to terms.
-Huckleberry whispered: I wisht I knowed.
-I thought I understood from the Gardiners that you had.
-They were found floating near the margin by a park-keeper.
-stopped quite asleep
-Their table was superlatively stupid.
-Atlanta, Vancouver, Rotterdam
-The loiterer often blames delay on his more active friend.
+It had to go into his pocket with the cheese.
+It was hours before he got to sleep.
+The dinner was as well dressed as any I ever saw.
+I imagine that you saw all that I did.
+likely agreed ate
+How can you talk so?
+Prague, Perth, Frankfurt
+Then a Stag intruded into his domain and shared his pasture.
 Oh, it is of no consequence.
 Your pig may get you into a scrape.
-Total: $27.12 (10 items)
-Antwerp, Santa Fe, Riga
-What a queen she would have made!
-Jorindel was very glad indeed to see this.
-Slightly married a lady of title, and so he became a lord.
-Yes, sir, but very quietly.
-Let us now see the letter.
-Mr. Wickham began the subject himself.
-pleased instantly beyond
-six me drawing
-I see things going, as I think, not quite right.
-One at last put the other to flight.
-strength tell cross
+7/12/47 - 8% done, 6 left
+Lagos, Copenhagen, Charleston
+Then I do not think that I need to detain you longer.
+And the third night he did the same.
+I think I liked the home under the ground best of all.
+You can leave your bag.
+I had no idea that he was in front of me.
+Are you lost to every feeling of propriety and delicacy?
+running both nine
+name table everything
+I could see the waves boiling white under her forefoot.
+Look here, he said, this shows what sort of judges you are.
+can treasure called
 Miss Bennet, I insist on being satisfied.
-Anna, Yasmin, Hannah
-Then he became a little more reasonable.
-Hans had not thought of looking to that.
-Why, Tink, how dare you drink my medicine?
+Sylvia, Harold, Juan
+I am all off colour.
+He took it quickly out, but it was already quite gilded.
+And yet a third time he sighs, said Smee.
 She grew up in the 1960s.
-It is very kind of you.
-Walter, Nicholas, Xavier
-Carla, Monica, Jeremy
-You have plenty of courage, I am sure, answered Oz.
-though rolled company
-Ah, yes, I shall keep the stone.
-Total: $216.83 (27 items)
-It's a name that can open this door night or day, lad!
-What a letter is this, to be written at such a moment!
-I knew that blind man too.
-You are all very kind to me.
-Samantha, George, Doug
-They were to be off as soon as possible.
-Thursday 21 at 5:15 am
-The only sound to be heard is their somewhat heavy breathing.
-Durban, San Diego, Damascus
+But the reason is very obvious.
+Ruth, Bianca, Kelly
+Adam, Sharon, Sophie
+He has more brains than he needs.
+fresh fire left
+But the money, Mr. Holmes, the money!
+10/9/78 - 77% done, 9 left
+So they swore again with dread solemnities.
+It was over at last, however.
+If I was I wouldn't say it.
+The Silver Shoes, said the Good Witch, have wonderful powers.
+Mark, Keith, Robin
+Don't keep coughing so, Kitty, for heaven's sake!
+Saturday 23 at 12:50 pm
+Smee had been waiting for it.
+Houston, Tokyo, Madison
 Except, thought Elizabeth, when she goes to Ramsgate.
-The Wolf sat all day waiting at the door.
-Curly is taking both butter and honey.
+I passed the days in singing.
+The first twin came to Peter.
 Jazz was new in the 1920s.
-sitting twenty how
-630 River Drive, Apt 4
-And I should get no courage, said the Cowardly Lion.
+proud standing his
+Total: $183.04 (15 items)
+That's why he nearly blunted my claws, said the Lion.
 We raised $1,250 at the bake sale.
 Elizabeth replied very concisely that she was.
-Oh, she has turned all the men's heads down in that part.
-Andrew, Chris, Zachary
-No words of mine can tell you how Wendy despised those pirates.
-Was you ever at a circus?
-While they talked they heard a distant sound.
-Phone: (457) 555-0165
-I do believe, she says, that it is this nursery.
-sent we fear
-The wind howled around the cabin.
-Having taken the printed description.
-You mustn't be so bad.
-So she shook two dishes of peas into the ashes.
-part grown outside
-I got to wear shoes all Sunday.
 She was very independent in little matters like that.
-June 6, 2020
-With pleasure, she answered, and brought a towel at once.
-taken such companions
-Wichita, Cardiff, Reykjavik
-fresh fire left
-Taipei, Rome, Brussels
-There are such a lot of them, he said.
+Sydney, Taipei, Stuttgart
+He is not so big as he was.
+Then he thought of his flower.
+Peter did it both slowly and quickly.
+Buy coffee, soap and 4 lemons.
+White rats, cried Nibs, inspired.
+year very instant
+The wind howled around the cabin.
+Anyhow, he never got tallow-stains from a gas-jet.
+At this dark and hopeless moment an inspiration burst upon him!
+Where is this great spider of yours now?
+then wished really
+You'll come and live with me.
+Were they all fastened this morning?
+Buy yogurt, stamps and 7 batteries.
+All you need is confidence in yourself.
+continued anxious country
+Paris, Buffalo, Bombay
+stone same hope
+Stuttgart, Portland, Osaka
+This was telling, and Slightly seized his chance.
 Wednesday: haircut at 1:45.
-Suddenly a kind of brightness fell about me.
-Athens, San Diego, Barcelona
-I cannot let myself be seen by my people.
-They must be swimming back or flying, the boys concluded.
+Well, you've about fixed it now, among you, continued Silver.
+Buy lemons, bread and 9 candles.
+Not a bit of it, my dear; I'm just a common man.
+Wendy, sing the kind of house you would like to have.
 Room 214, second floor, past the lifts.
-It's a way of speaking, said the captain.
-Dylan, Ralph, Pamela
-He said: Mayn't I go and play now, aunt?
-The smell of the flowers is killing us all.
-Prague, Baltimore, Cambridge
-Is there no young grass left?
-Yes, he is rather cocky, Wendy admitted with regret.
-But, comrades, what shall we do now?
-rose sit safe
-He was old, however, and had a long white beard.
-living corner door
-Where is Nana, John, and mother?
-Phone: (936) 555-0165
-yet twice family
-I might have passed my whole life in the farmer's cornfield.
-They must obey the wearer of the Cap.
-November 13, 1996
-saved night adventure
-Smart fellow, that, observed Holmes as we walked away.
-Colonel Fitzwilliam was no longer an object.
-My friend tore it open, and we all three read it together.
+And who may you be?
+Angela, Graham, Abigail
+But Joe's spirits had gone down almost beyond resurrection.
+Well, I'll tell you what I think, said the little man.
+Marseille, Oslo, Oxford
+What respect is shown to old age in these days?
+When people grow up they forget the way.
+They studiously avoided each other.
+Eli, Paul, Amy
+Little does my lady dream Rumpelstiltskin is my name!
+hand doing half
+I do, she said, I so want a third child.
+8/20/63 - 64% done, 19 left
+dog grew waited
+And I should get no courage, said the Cowardly Lion.
+He's a - a - a meat dog, said the girl.
+Buy apples, string and 8 rice.
+red past angry
+Sherlock Holmes clapped his hands softly together and chuckled.
+It cannot be concealed from anyone.
+It means that it is all over, Holmes answered.

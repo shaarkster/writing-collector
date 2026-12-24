@@ -37,7 +37,7 @@ how it was written.
 |---|---|
 | `src/` | the app, in NewtonScript, and its icon |
 | `prompts.txt` | the sentences; made by `makeprompts.py`, not edited by hand |
-| `own-sentences.txt`, `words/` | what `makeprompts.py` uses besides the books |
+| `own-sentences.txt`, `words/` | what `makeprompts.py` uses besides the books; `words/not-to-ask.txt` lists what nobody is asked to write |
 | `build.py`, `newton/` | makes the package: a NewtonScript compiler and a package writer |
 | `fromlog.py` | reads samples from mails, notes, logs and copied soups |
 | `demo/`, `demo_check.py` | the app used by a script, in newton-re (optional); `demo/guide.py` makes the guide's pictures |

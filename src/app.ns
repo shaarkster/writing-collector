@@ -49,7 +49,9 @@ hcBase := {_proto: @protoApp, appSymbol: '|HWCollect:cmrichmond|, title: "Handwr
   kLicence: "CC BY 4.0",
   kSession: 20,
   kDataClass: '|samples:HWCollect:cmrichmond|,
-  kBatch: 10,
+  // samples at a time, and their ink's bytes, four a point (one sample may
+  // be more): ten with a tablet's fine pen are too much for the memory
+  kBatch: 10, kBatchInk: 16000,
   soup: nil, settings: nil, strokes: nil, startTime: nil, endTime: nil, written: 0,
   strokeTimes: nil, shapes: nil,
   // print, cursive or mixed: chosen each time the application is opened
@@ -222,19 +224,31 @@ hcBase := {_proto: @protoApp, appSymbol: '|HWCollect:cmrichmond|, title: "Handwr
   // when all have been sent, the last kBatch again; nil when there are none
   Batch: func(fallBack)
     begin
-      local all := [], fresh := [];
-      local c := soup:Query({validTest: func(e) e.kind = 'sample});
-      local e := c:Entry();
-      while e do
+      // one entry at a time, and only those wanted kept: 37 samples of a
+      // tablet's fine pen at once were more than the Newton's memory holds
+      local chosen := [], ink := 0;
+      local Fits := func(e)
         begin
-          AddArraySlot(all, e);
-          if not e.sent then AddArraySlot(fresh, e);
+          foreach s in e.strokes do ink := ink + Length(s);
+          Length(chosen) = 0 or (Length(chosen) < kBatch and ink <= kBatchInk);
+        end;
+      local c := soup:Query({validTest: func(e) e.kind = 'sample and not e.sent});
+      local e := c:Entry();
+      while e and call Fits with (e) do
+        begin
+          AddArraySlot(chosen, e);
           e := c:Next();
         end;
-      local chosen := if Length(fresh) > 0 then fresh else if fallBack then all else [];
-      if Length(chosen) > kBatch then
-        chosen := if Length(fresh) > 0 then ArrayMunger([], 0, 0, chosen, 0, kBatch)
-                  else ArrayMunger([], 0, 0, chosen, Length(chosen) - kBatch, kBatch);
+      if Length(chosen) = 0 and fallBack then
+        begin
+          c := soup:Query({validTest: func(e) e.kind = 'sample});
+          e := c:ResetToEnd();
+          while e and call Fits with (e) do
+            begin
+              ArrayMunger(chosen, 0, 0, [e], 0, 1);
+              e := c:Prev();
+            end;
+        end;
       if Length(chosen) = 0 then return nil;
       local samples := [], aliases := [];
       foreach e in chosen do
@@ -261,8 +275,8 @@ hcBase := {_proto: @protoApp, appSymbol: '|HWCollect:cmrichmond|, title: "Handwr
   CopyToNotepad: func(target, targetView)
     begin
       local notes := 0, copied := 0;
-      local t := :Batch(nil);
-      if not t then t := target;
+      // (the target is what Batch would give now, for the first note)
+      local t := target;
       while t do
         begin
           local text := routeFormat:Encode(t);
@@ -288,12 +302,20 @@ hcBase := {_proto: @protoApp, appSymbol: '|HWCollect:cmrichmond|, title: "Handwr
           local note := {viewStationery: 'paperroll, class: 'paperroll, height: height + 16,
                          timestamp: Time(), title: title, _version: 2,
                          data: [{viewStationery: 'para, viewBounds: SetBounds(0, 0, 230, height), text: text}]};
-          GetUnionSoup("Notes"):AddToDefaultStoreXmit(note, 'paperroll);
+          // (nobody told yet: the open Notepad would load each note and keep
+          // it, twice its text's size, until the memory was gone)
+          GetUnionSoup("Notes"):AddToDefaultStoreXmit(note, nil);
+          EntryUndoChanges(note);
           routeFormat:MarkSent(t.aliases);
           notes := notes + 1;
           copied := copied + Length(t.samples);
+          // (this note's memory let go before the next one's samples are read)
+          text := nil;
+          note := nil;
+          t := nil;
           t := :Batch(nil);
         end;
+      if notes > 0 then XmitSoupChange("Notes", appSymbol, 'whatThe, nil);
       Print("hwcollect: copied " & copied & " samples into " & notes & " notes");
       GetRoot():Notify(kNotifyAlert, "Writing Collector",
         if notes = 0 then "There is no writing to copy yet."
@@ -975,17 +997,23 @@ hcFormat := {_proto: @protoFrameFormat, symbol: '|samplesFormat:HWCollect:cmrich
       text;
     end,
 
+  // (told once, at the end: a change told of keeps its entry in memory
+  // until the whole action is over)
   MarkSent: func(aliases)
     if aliases then
-      foreach a in aliases do
-        begin
-          local e := ResolveEntryAlias(a);
-          if e then
-            begin
-              e.sent := Time();
-              EntryChangeXmit(e, '|HWCollect:cmrichmond|);
-            end;
-        end,
+      begin
+        foreach a in aliases do
+          begin
+            local e := ResolveEntryAlias(a);
+            if e then
+              begin
+                e.sent := Time();
+                EntryChangeXmit(e, nil);
+                EntryUndoChanges(e);		// (it is stored: its memory is let go)
+              end;
+          end;
+        XmitSoupChange("HWCollect:cmrichmond", '|HWCollect:cmrichmond|, 'whatThe, nil);
+      end,
 
   Encode: func(target)
     begin

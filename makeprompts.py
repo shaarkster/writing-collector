@@ -9,7 +9,8 @@ Purpose
     - short sentences of public-domain books (Project Gutenberg plain-text
       files given with --book): five to twelve words, plain letters, digits
       and . , ; : ' ! ? - only, no dialect spellings (a word cut with an
-      apostrophe at its start or end), none sharing four words in a row with
+      apostrophe at its start or end), none with a word of words/not-to-ask.txt
+      (the books are old: slurs, killing, insults), none sharing four words in a row with
       a --leave-out text (the recognizer's test passages);
     - groups of words: three of the books' own most common words (counted
       here), three first names, three cities (words/, written for this);
@@ -34,8 +35,11 @@ Invocation
 import argparse, os, random, re, sys
 from collections import Counter
 
+from build import not_to_ask
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHORT = re.compile(r"\b(Mr|Mrs|Ms|Messrs|Dr|St|Esq|Capt|Col|Gen|Lieut|Rev|Hon|Prof|Jr|Sr|Vol|viz|etc|[A-HJ-Z])\. ")
+NEVER = not_to_ask()
 ALLOWED = re.compile(r"^[A-Za-z0-9 .,;:'!?\-]+$")
 
 
@@ -84,7 +88,8 @@ def book_sentences(path, leave, per_book, rng):
         found.append(s)
     found = sorted(set(found))
     rng.shuffle(found)
-    return found[:per_book]
+    # (after the shuffle: a word more to leave out then changes no other sentence)
+    return [s for s in found if not NEVER.search(s)][:per_book]
 
 
 def common_words(paths, count):
@@ -111,7 +116,8 @@ def word_groups(rng, books):
     city = words_of(os.path.join(HERE, "words", "cities.txt"))
     out = []
     rng.shuffle(common)						# (every common word once, in threes)
-    out += [" ".join(common[i:i + 3]) for i in range(0, len(common) - 2, 3)]
+    groups = [" ".join(common[i:i + 3]) for i in range(0, len(common) - 2, 3)]
+    out += [g for g in groups if not NEVER.search(g) and not re.search(r"\b(black|white)\b", g)]	# (chance makes odd neighbours)
     out += [", ".join(rng.sample(first, 3)) for _ in range(150)]
     out += [", ".join(rng.sample(city, 3)) for _ in range(150)]
     return out

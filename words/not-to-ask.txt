@@ -1,0 +1,15 @@
+# What nobody is asked to write: no prompt may have one of these words.  makeprompts.py leaves
+# such sentences out of the old books and such words out of the word groups; build.py builds no
+# package with one.  A * stands for any ending.
+# slurs, and the old books' words for peoples
+nigg* negro* injun* indian indians redskin* squaw* savage* heathen* gips* gyps* jew jews jewess* hebrew* mulatto* halfbreed* half-breed* darkey* darkie* coon coons chinaman* chinamen* turk turks arab arabs moor moors blacks blackamoor* cannibal* slave slaves slavery cripple* dwarf* hunchback* lunatic* idiot* imbecile* monomaniac* mad madman* queer* gay hussy hussies wench* harlot* whore* slut* bastard* bitch* fag* dyke*
+# killing, wounds and death
+kill* murder* slay* slain hanged hanging gallows die dies died dying dead death* corpse* coffin* grave graves blood* bleed* wound wounded wounds stab* strangl* suffocat* throttl* poison* drown* suicid* execution* shot shoot shooting gun guns pistol* revolver* musket* cutlass* dagger* knife knives sword* throat* whip* beat beats beating flog* thrash* whack* torture* devour* brutal* brute* tyran*
+# insults and what is crude, or taken so
+ass asses stupid* fool* ugly fat liar* scoundrel* rascal* villain* wretch* hell damn* devil* curse* cocky prick* cock cocks lick* molest* naked breast* bosom* rape* ravish* undress* spat spit spits spitting expectorat* vomit* dung lover lovers mistress* strumpet* virgin virgins kiss* bed beds lasses maid maids
+# drink and drugs
+drunk* rum opium cocaine morphine brandy whisky whiskey gin tavern* tobacco
+# single sentences that a reading found (2026-12-24): mocking, crude, or violent without such a word
+hurt hurts suck* female* beggar* wring crying scalp* tribe* wigwam* lame lameness
+# phrases (_ stands for a space)
+hunting-grounds war-path proper_spirit eyes_out hair's_been lower_down_than sit_with_the_girls unusual_in_a_young_girl ape_our good_lay laid_for butt_away touched_him

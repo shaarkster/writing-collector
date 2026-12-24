@@ -59,12 +59,12 @@ Please write as you normally do. Neat, careful writing teaches a reader less abo
 
 ## The sentences
 
-The app holds **2,909 sentences and notes**, all short enough for a Newton's screen:
+The app holds **2,884 sentences and notes**, all short enough for a Newton's screen:
 
 | Kind | How many | Example or source |
 |---|---|---|
-| From old books | 1,680 | *Peter Pan*, *Treasure Island*, *The Wizard of Oz*, *Sherlock Holmes* and others that are free of copyright |
-| Groups of words | 586 | Common words, first names and cities |
+| From old books | 1,668 | *Peter Pan*, *Treasure Island*, *The Wizard of Oz*, *Sherlock Holmes* and others that are free of copyright |
+| Groups of words | 573 | Common words, first names and cities |
 | Everyday notes | 400 | Times, dates, phone numbers, prices and shopping lists |
 | Written for the app | 243 | "Meet Jack at the station at 4:15 pm." |
 
